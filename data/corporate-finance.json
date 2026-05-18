@@ -7,12 +7,12 @@
       "type": "mc",
       "prompt": "Which of the following best defines a company's Weighted Average Cost of Capital (WACC)?",
       "choices": [
-        "The required return on the firm's common equity only (in some treatments)",
-        "The blended after-tax cost of all sources of capital, weighted by their market values",
-        "The after-tax interest expense divided by total debt (most often cited) (in practice)",
-        "The implied return demanded by senior secured lenders — broadly speaking"
+        "The after-tax interest expense divided by total debt (alternative framing) (in practice)",
+        "The required return on the firm's common equity only, as broadly characterized in the literature",
+        "The implied return demanded by senior secured lenders (in some treatments) (rough framing)",
+        "The blended after-tax cost of all sources of capital, weighted by their market values"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "WACC = (E/V)·Re + (D/V)·Rd·(1−t). It is the blended after-tax cost across debt and equity, weighted by their respective market values in the capital structure.",
       "reference": "Rosenbaum & Pearl, Ch. 3 — Discounted Cash Flow Analysis"
     },
@@ -22,12 +22,12 @@
       "type": "mc",
       "prompt": "Under CAPM, the cost of equity is calculated as:",
       "choices": [
-        "Rf + β · (Rm − Rf)",
-        "Rf + (Rm − Rf) / β",
         "Rm − β · Rf",
-        "Rf · β + Rm"
+        "Rf · β + Rm",
+        "Rf + β · (Rm − Rf)",
+        "Rf + (Rm − Rf) / β"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "CAPM: Re = Rf + β·ERP, where ERP = Rm − Rf. β captures systematic risk relative to the broad market.",
       "reference": "Rosenbaum & Pearl, Ch. 3"
     },
@@ -48,12 +48,12 @@
       "type": "mc",
       "prompt": "You are unlevering a peer's beta. Hamada's formula (no preferred, constant debt) gives unlevered beta as:",
       "choices": [
-        "βU = βL · (1 + (1 − t) · D/E)",
         "βU = βL / (1 + (1 − t) · D/E)",
+        "βU = βL − (1 − t) · D/E",
         "βU = βL / (1 + D/E)",
-        "βU = βL − (1 − t) · D/E"
+        "βU = βL · (1 + (1 − t) · D/E)"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Unlevered (asset) beta strips out the effect of leverage: βU = βL / [1 + (1 − t)·(D/E)]. You re-lever using the target's capital structure.",
       "reference": "Rosenbaum & Pearl, Ch. 3 — Calculating WACC"
     },
@@ -83,12 +83,12 @@
       "type": "mc",
       "prompt": "Why is the cost of debt multiplied by (1 − t) in WACC?",
       "choices": [
-        "To reflect default risk on debt, as broadly characterized in the literature",
-        "Because interest expense is tax-deductible, generating a tax shield (in practice)",
         "To convert nominal to real rates, subject to the usual qualifying assumptions",
-        "To adjust for inflation, as commonly framed in introductory treatments"
+        "To adjust for inflation — under the conventions used in most contexts",
+        "Because interest expense is tax-deductible, generating a tax shield",
+        "To reflect default risk on debt, as broadly characterized in the literature"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Interest is tax-deductible in most jurisdictions; the after-tax cost of debt captures the tax shield value to the firm.",
       "reference": "Rosenbaum & Pearl, Ch. 3"
     },
@@ -98,10 +98,10 @@
       "type": "mc",
       "prompt": "Which of the following items would NOT appear in the Net Working Capital line of an operating model?",
       "choices": [
-        "Accounts Receivable (as commonly cited across introductory references)",
-        "Inventory, under the simplifying assumptions typically applied (in practice)",
-        "Cash and cash equivalents, subject to the usual qualifying assumptions",
-        "Accounts Payable (in the framework typically presented in textbooks) (rough framing)"
+        "Inventory, under the simplifying assumptions typically applied",
+        "Accounts Payable in the form most commonly presented in textbooks",
+        "Cash and cash equivalents, as broadly characterized in the literature",
+        "Accounts Receivable — under the conventions used in most contexts"
       ],
       "answer": 2,
       "explanation": "Operating NWC excludes cash and short-term debt. NWC = Current operating assets − current operating liabilities. Cash is treated separately (non-operating).",
@@ -113,12 +113,12 @@
       "type": "mc",
       "prompt": "A $100 increase in depreciation, holding all else equal, will change cash flow by approximately (assume 25% tax rate):",
       "choices": [
-        "+$25",
-        "+$75",
-        "−$25",
-        "0"
+        "0 (as commonly cited across introductory references) (one common view)",
+        "+$25, under the simplifying assumptions typically applied (in practice)",
+        "−$25 in the framing most often associated with the topic (per convention)",
+        "+$75 (in the framework typically presented in textbooks) (rough framing)"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Depreciation is a non-cash expense but reduces taxable income. Tax savings = $100 · 25% = $25. CFO rises by $25. Net income falls by $75 but depreciation is added back.",
       "reference": "Rosenbaum & Pearl, Ch. 3"
     },
@@ -130,8 +130,8 @@
       "choices": [
         "Cost of equity is independent of leverage (alternative framing) (in practice)",
         "WACC declines monotonically with leverage until bankruptcy costs dominate",
-        "Cost of equity declines as leverage rises (in some treatments) (rough framing)",
-        "Firm value is unchanged by capital structure choices (one common view)"
+        "Firm value is unchanged by capital structure choices (most often cited)",
+        "Cost of equity declines as leverage rises (in some treatments) (rough framing)"
       ],
       "answer": 1,
       "explanation": "With taxes, debt's tax shield lowers WACC as leverage rises; in practice, financial distress and agency costs eventually offset the tax benefit (trade-off theory).",
@@ -143,12 +143,12 @@
       "type": "mc",
       "prompt": "EBIT minus taxes (at the marginal rate), plus D&A, less CapEx, less Δ NWC equals:",
       "choices": [
-        "Net Income, under the simplifying assumptions typically applied (in practice)",
-        "Free Cash Flow to Equity — under the conventions used in most contexts",
-        "Unlevered Free Cash Flow (FCFF), as broadly characterized in the literature",
-        "EBITDA in the framing most often associated with the topic (rough framing)"
+        "EBITDA in the framing most often associated with the topic (in practice)",
+        "Unlevered Free Cash Flow (FCFF), subject to the usual qualifying assumptions",
+        "Net Income, under the simplifying assumptions typically applied",
+        "Free Cash Flow to Equity, as broadly characterized in the literature"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "UFCF = EBIT·(1 − t) + D&A − CapEx − ΔNWC. It represents cash available to all capital providers before financing decisions.",
       "reference": "Rosenbaum & Pearl, Ch. 3"
     },
@@ -158,12 +158,12 @@
       "type": "mc",
       "prompt": "When linking the three statements, an increase in Accounts Receivable on the Balance Sheet corresponds to which Cash Flow item?",
       "choices": [
-        "+ in operating cash flow",
-        "− in operating cash flow",
         "+ in investing cash flow",
-        "+ in financing cash flow"
+        "+ in financing cash flow",
+        "+ in operating cash flow",
+        "− in operating cash flow"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Rising AR means revenue was booked but cash not yet collected; CFO declines by the change. It's a use of cash.",
       "reference": "Rosenbaum & Pearl, Ch. 3 (Three-Statement Linkages)"
     },
@@ -184,12 +184,12 @@
       "type": "mc",
       "prompt": "Which of the following is the most appropriate proxy for the risk-free rate when valuing a long-duration US-based business?",
       "choices": [
-        "Fed Funds rate",
-        "3-month T-Bill yield",
-        "10-year US Treasury yield",
-        "30-year corporate AAA yield"
+        "30-year corporate AAA yield — under the conventions used in most contexts",
+        "10-year US Treasury yield, as broadly characterized in the literature",
+        "3-month T-Bill yield, subject to the usual qualifying assumptions",
+        "Fed Funds rate (as commonly cited across introductory references)"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Convention is to match the duration of the cash flows. For long-lived equity, the 10-year UST is the standard proxy. The 30-year is sometimes used for very long-duration assets, but the 10-year is the IB default.",
       "reference": "Rosenbaum & Pearl, Ch. 3"
     },
@@ -199,12 +199,12 @@
       "type": "mc",
       "prompt": "Which of the following actions, holding operating performance constant, would MOST LIKELY change a company's enterprise value (ignoring the debt tax shield)?",
       "choices": [
-        "Issuing new debt and using the proceeds to repurchase shares (leveraged recap)",
-        "Paying a one-time special dividend funded by cash on hand",
         "Acquiring a competitor in an all-stock deal at a premium to its standalone EV",
-        "Repurchasing shares for cash on the balance sheet"
+        "Repurchasing shares for cash on the balance sheet (alternative framing) (in practice)",
+        "Paying a one-time special dividend funded by cash on hand (in some treatments)",
+        "Issuing new debt and using the proceeds to repurchase shares (leveraged recap)"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Pure capital-structure or cash-distribution actions leave EV unchanged (ignoring the tax shield): a leveraged recap, special dividend, or cash buyback simply rotate equity into net debt by the same amount. An M&A deal at a premium adds the target's standalone EV plus the premium paid (goodwill), so the combined EV rises.",
       "reference": "Rosenbaum & Pearl, Ch. 1 — Enterprise Value"
     },
@@ -225,12 +225,12 @@
       "type": "mc",
       "prompt": "Operating leases under ASC 842 / IFRS 16: which adjustment is now generally less necessary when calculating Enterprise Value?",
       "choices": [
+        "Adjusting for the deferred tax associated with leases (in some treatments)",
         "Adding back the capitalized lease asset to debt (alternative framing) (in practice)",
         "Removing lease expense from EBITDA, as broadly characterized in the literature",
-        "Both are no longer required since leases are now on-balance-sheet liabilities",
-        "Adjusting for the deferred tax associated with leases (per convention)"
+        "Both are no longer required since leases are now on-balance-sheet liabilities"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Under the new standards, operating leases sit on the balance sheet as right-of-use assets and lease liabilities. Many practitioners therefore include lease liabilities directly in net debt and use reported EBITDA without an additional rent-capitalization adjustment — though approaches still vary, so be consistent across comps.",
       "reference": "Rosenbaum & Pearl, Ch. 1 (post-ASC 842 update)"
     },
@@ -240,12 +240,12 @@
       "type": "mc",
       "prompt": "Which is the most direct measure of operating profitability before non-cash charges?",
       "choices": [
-        "Gross Profit",
-        "EBIT",
-        "EBITDA",
-        "Net Income"
+        "EBITDA (in the framework typically presented in textbooks) (rough framing)",
+        "Net Income (as commonly cited across introductory references)",
+        "Gross Profit, under the simplifying assumptions typically applied",
+        "EBIT in the framing most often associated with the topic (in practice)"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "EBITDA strips out D&A (non-cash) and is the workhorse profitability metric for IB analysis as it is capital-structure and depreciation-policy neutral.",
       "reference": "Rosenbaum & Pearl, Ch. 1"
     },
@@ -256,11 +256,11 @@
       "prompt": "Diluted share count typically reflects:",
       "choices": [
         "Only common shares outstanding, as broadly characterized in the literature",
-        "Common + all options/warrants regardless of strike (most often cited) (in practice)",
-        "Common + in-the-money options/warrants/convertibles (textbook framing)",
-        "Common + preferred shares converted at par (alternative framing) (rough framing)"
+        "Common + preferred shares converted at par (alternative framing)",
+        "Common + all options/warrants regardless of strike (rough framing)",
+        "Common + in-the-money options/warrants/convertibles (in practice)"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Diluted shares use the treasury stock method for ITM options/warrants and the if-converted method for convertible securities. Out-of-the-money instruments are excluded.",
       "reference": "Rosenbaum & Pearl, Ch. 1"
     },
@@ -281,10 +281,10 @@
       "type": "mc",
       "prompt": "Which is NOT typically considered part of a company's capital structure for WACC?",
       "choices": [
-        "Common equity",
-        "Long-term debt",
-        "Preferred stock",
-        "Accounts payable"
+        "Long-term debt (as commonly cited across introductory references)",
+        "Preferred stock in the form most commonly presented in textbooks",
+        "Common equity in the framing most often associated with the topic",
+        "Accounts payable under the assumptions used in standard practice"
       ],
       "answer": 3,
       "explanation": "Operating liabilities like AP are part of working capital, not the firm's capital structure. Capital sources = debt, equity, preferred.",
@@ -296,12 +296,12 @@
       "type": "mc",
       "prompt": "If a firm raises capital but cannot beat its cost of capital, value creation is:",
       "choices": [
-        "Always positive",
-        "Always negative",
-        "Zero or negative",
-        "Independent of returns earned"
+        "Zero or negative under the assumptions used in standard practice",
+        "Always negative (as commonly cited across introductory references)",
+        "Always positive in the form most commonly presented in textbooks",
+        "Independent of returns earned, as broadly characterized in the literature"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Value is created only when returns on invested capital exceed WACC; otherwise capital is destroyed.",
       "reference": "Rosenbaum & Pearl, Ch. 1–3"
     },
@@ -311,12 +311,12 @@
       "type": "mc",
       "prompt": "Which is the most appropriate measure of operating profitability for cross-sector comparisons in capital-intensive industries?",
       "choices": [
-        "Net Income, under the simplifying assumptions typically applied (in practice)",
-        "Gross Profit in the framing most often associated with the topic (rough framing)",
-        "EBITDA (in the framework typically presented in textbooks) (per convention)",
+        "EBITDA in the framing most often associated with the topic (in practice)",
+        "Gross Profit (in the framework typically presented in textbooks)",
+        "Net Income, under the simplifying assumptions typically applied",
         "EBIT after non-recurring items, as broadly characterized in the literature"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "EBITDA normalizes for D&A and capital-structure differences.",
       "reference": "Rosenbaum & Pearl, Ch. 1–3"
     },
@@ -326,12 +326,12 @@
       "type": "mc",
       "prompt": "Which one will INCREASE Free Cash Flow to the Firm, all else equal?",
       "choices": [
-        "A rise in CapEx, under the simplifying assumptions typically applied (in practice)",
-        "A rise in working capital, subject to the usual qualifying assumptions",
-        "A rise in non-cash D&A (tax shield), as broadly characterized in the literature",
-        "A rise in interest expense — under the conventions used in most contexts"
+        "A rise in non-cash D&A (tax shield) (alternative framing) (in practice)",
+        "A rise in working capital, as broadly characterized in the literature",
+        "A rise in CapEx in the form most commonly presented in textbooks",
+        "A rise in interest expense, subject to the usual qualifying assumptions"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Higher D&A creates a tax shield that increases after-tax FCFF. Interest expense doesn't affect FCFF (it does affect FCFE).",
       "reference": "Rosenbaum & Pearl, Ch. 1–3"
     },
@@ -341,12 +341,12 @@
       "type": "mc",
       "prompt": "Which best describes the trade-off theory of capital structure?",
       "choices": [
-        "More debt always lowers WACC indefinitely (alternative framing) (in practice)",
         "Tax shield benefits of debt vs. financial-distress costs determine optimal leverage",
-        "Capital structure is irrelevant in all worlds (in some treatments) (rough framing)",
-        "Equity is always cheaper than debt, as broadly characterized in the literature"
+        "Capital structure is irrelevant in all worlds, subject to the usual qualifying assumptions",
+        "Equity is always cheaper than debt in the form most commonly presented in textbooks",
+        "More debt always lowers WACC indefinitely, as broadly characterized in the literature"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Trade-off theory: optimal leverage balances tax shield against expected distress/agency costs.",
       "reference": "Rosenbaum & Pearl, Ch. 1–3"
     },
@@ -356,12 +356,12 @@
       "type": "mc",
       "prompt": "A levered firm's cost of equity, relative to its unlevered counterpart, is:",
       "choices": [
-        "Higher because equity holders bear residual claim on a leveraged base (in practice)",
         "Lower because debt reduces risk, as broadly characterized in the literature",
-        "Identical, under the simplifying assumptions typically applied (rough framing)",
-        "Unrelated to leverage in the form most commonly presented in textbooks"
+        "Unrelated to leverage under the assumptions used in standard practice",
+        "Identical, under the simplifying assumptions typically applied (in practice)",
+        "Higher because equity holders bear residual claim on a leveraged base"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Leverage amplifies equity-holder risk; cost of equity rises with leverage (MM Prop II).",
       "reference": "Rosenbaum & Pearl, Ch. 1–3"
     },
@@ -371,12 +371,12 @@
       "type": "mc",
       "prompt": "Pecking-order theory predicts firms prefer to fund investment using:",
       "choices": [
-        "External equity, then external debt, then internal cash (in practice) (rough framing)",
+        "Whichever is cheapest in a given quarter, as broadly characterized in the literature",
+        "External equity, then external debt, then internal cash (alternative framing)",
         "Internal cash, then debt, then equity (issued last due to adverse-selection costs)",
-        "Equity in all cases (as commonly cited across introductory references)",
-        "Whichever is cheapest in a given quarter (alternative framing) (per convention)"
+        "Equity in all cases, under the simplifying assumptions typically applied (in practice)"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Pecking order (Myers/Majluf): firms use retained earnings first, then debt, then equity, to avoid adverse-selection costs.",
       "reference": "Rosenbaum & Pearl, Ch. 1–3"
     },
@@ -386,12 +386,12 @@
       "type": "mc",
       "prompt": "Which line item is generally INCLUDED in Net Debt?",
       "choices": [
-        "Customer deposits, under the simplifying assumptions typically applied",
+        "Goodwill (in the framework typically presented in textbooks)",
+        "Customer deposits under the assumptions used in standard practice",
         "Operating lease liabilities (post ASC 842/IFRS 16, often) (in practice)",
-        "Inventory (in the framework typically presented in textbooks) (rough framing)",
-        "Goodwill in the framing most often associated with the topic (per convention)"
+        "Inventory, under the simplifying assumptions typically applied"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Many practitioners include operating lease liabilities in net debt now that they're on-balance-sheet.",
       "reference": "Rosenbaum & Pearl, Ch. 1–3"
     },
@@ -402,11 +402,11 @@
       "prompt": "Which item is typically a 'cash equivalent' on the balance sheet?",
       "choices": [
         "3-year corporate bond holding, as broadly characterized in the literature",
-        "Money-market funds with original maturity ≤ 90 days — broadly speaking",
-        "Mortgage receivable (as commonly cited across introductory references)",
-        "Customer prepayment in the framing most often associated with the topic"
+        "Mortgage receivable — under the conventions used in most contexts",
+        "Money-market funds with original maturity ≤ 90 days (in practice)",
+        "Customer prepayment, subject to the usual qualifying assumptions"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Cash equivalents are highly liquid investments with original maturity ≤ 90 days.",
       "reference": "Rosenbaum & Pearl, Ch. 1–3"
     },
@@ -417,9 +417,9 @@
       "prompt": "The 'sustainable growth rate' g* approximates:",
       "choices": [
         "ROE × retention ratio",
-        "Sales growth × dividend yield",
+        "Operating margin × asset turnover × leverage",
         "WACC − inflation",
-        "Operating margin × asset turnover × leverage"
+        "Sales growth × dividend yield"
       ],
       "answer": 0,
       "explanation": "g* = ROE · b, where b is the retention ratio (1 − dividend payout).",
@@ -431,12 +431,12 @@
       "type": "mc",
       "prompt": "Operating leverage measures sensitivity of:",
       "choices": [
+        "FCF to working capital, as broadly characterized in the literature",
+        "EPS to changes in interest rates (alternative framing) (rough framing)",
         "EBIT to changes in revenue, driven by fixed-cost intensity (in practice)",
-        "EPS to changes in interest rates, as broadly characterized in the literature",
-        "FCF to working capital under the assumptions used in standard practice",
-        "Net income to taxes (as commonly cited across introductory references)"
+        "Net income to taxes — under the conventions used in most contexts"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "DOL = %ΔEBIT / %ΔRevenue. Higher fixed costs → higher DOL.",
       "reference": "Rosenbaum & Pearl, Ch. 1–3"
     },
@@ -446,12 +446,12 @@
       "type": "mc",
       "prompt": "Combined (total) leverage equals:",
       "choices": [
+        "DOL − DFL",
         "DOL + DFL",
-        "DOL × DFL",
         "DFL / DOL",
-        "DOL − DFL"
+        "DOL × DFL"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "DTL = DOL · DFL = (%ΔEPS / %ΔRevenue).",
       "reference": "Rosenbaum & Pearl, Ch. 1–3"
     },
@@ -461,12 +461,12 @@
       "type": "mc",
       "prompt": "EBITDA−CapEx is sometimes used as a proxy for:",
       "choices": [
-        "Free Cash Flow before working capital, taxes, and interest (in practice)",
-        "Operating Cash Flow (as commonly cited across introductory references)",
-        "Net Income, under the simplifying assumptions typically applied (rough framing)",
-        "Owners' Earnings (in the framework typically presented in textbooks) (per convention)"
+        "Owners' Earnings in the form most commonly presented in textbooks",
+        "Operating Cash Flow — under the conventions used in most contexts",
+        "Net Income, under the simplifying assumptions typically applied",
+        "Free Cash Flow before working capital, taxes, and interest (in practice)"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "EBITDA−CapEx approximates the cash a business produces from operations before WC and financing.",
       "reference": "Rosenbaum & Pearl, Ch. 1–3"
     },
@@ -476,12 +476,12 @@
       "type": "mc",
       "prompt": "Which is a non-operating item typically excluded from operating NWC?",
       "choices": [
-        "Accrued payroll, under the simplifying assumptions typically applied (in practice)",
-        "Inventory (in the framework typically presented in textbooks) (rough framing)",
-        "Short-term debt (and current portion of LT debt) (alternative framing)",
-        "Accounts payable in the framing most often associated with the topic (per convention)"
+        "Accounts payable under the assumptions used in standard practice",
+        "Short-term debt (and current portion of LT debt) (per convention)",
+        "Inventory, under the simplifying assumptions typically applied",
+        "Accrued payroll in the form most commonly presented in textbooks"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Short-term debt is part of financing/net debt, not operating NWC.",
       "reference": "Rosenbaum & Pearl, Ch. 1–3"
     },
@@ -491,12 +491,12 @@
       "type": "mc",
       "prompt": "Pre-tax cost of debt is typically estimated using:",
       "choices": [
-        "Coupon rate on the most recent bond issue (alternative framing) (in practice)",
-        "Yield-to-maturity on outstanding bonds, or a synthetic rating spread + risk-free rate",
-        "Net interest expense / total assets, as broadly characterized in the literature",
-        "Effective tax rate × debt, as commonly framed in introductory treatments"
+        "Effective tax rate × debt, under the simplifying assumptions typically applied (in practice)",
+        "Coupon rate on the most recent bond issue, as broadly characterized in the literature",
+        "Net interest expense / total assets in the form most commonly presented in textbooks",
+        "Yield-to-maturity on outstanding bonds, or a synthetic rating spread + risk-free rate"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Cost of debt should reflect current market yields, not historical coupons. Use YTMs or synthetic spread methods.",
       "reference": "Rosenbaum & Pearl, Ch. 1–3"
     },
@@ -506,12 +506,12 @@
       "type": "mc",
       "prompt": "Which is the standard market risk premium (ERP) construct?",
       "choices": [
-        "Expected return on the market minus risk-free rate (forward-looking (in practice)",
-        "Historical CPI, under the simplifying assumptions typically applied (rough framing)",
-        "Treasury bill yield (as commonly cited across introductory references)",
-        "Levered beta times unlevered beta, as broadly characterized in the literature"
+        "Treasury bill yield in the framing most often associated with the topic (rough framing)",
+        "Levered beta times unlevered beta (in the framework typically presented in textbooks)",
+        "Historical CPI, under the simplifying assumptions typically applied — broadly speaking",
+        "Expected return on the market minus risk-free rate (forward-looking, often 5–6% in US)"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "ERP = E(Rm) − Rf. Practitioners use historical realized premia or implied (DCF-derived) premia.",
       "reference": "Rosenbaum & Pearl, Ch. 1–3"
     },
@@ -522,11 +522,11 @@
       "prompt": "Why might bankers add a 'size premium' to small-cap cost of equity?",
       "choices": [
         "IRS requirement, under the simplifying assumptions typically applied (in practice)",
-        "To capture documented historical excess returns of small caps (Banz/Fama-French)",
-        "To reduce DCF complexity — under the conventions used in most contexts",
-        "Always required by GAAP, as commonly framed in introductory treatments"
+        "Always required by GAAP (in the framework typically presented in textbooks)",
+        "To reduce DCF complexity in the framing most often associated with the topic",
+        "To capture documented historical excess returns of small caps (Banz/Fama-French)"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Many practitioners add a size premium (Ibbotson/Duff & Phelps tables) for smaller targets.",
       "reference": "Rosenbaum & Pearl, Ch. 1–3"
     },
@@ -536,12 +536,12 @@
       "type": "mc",
       "prompt": "Levered FCF (FCFE) is typically discounted at:",
       "choices": [
-        "WACC",
-        "Pre-tax cost of debt",
-        "Cost of equity",
-        "Risk-free rate"
+        "WACC, under the simplifying assumptions typically applied (in practice)",
+        "Cost of equity (as commonly cited across introductory references)",
+        "Pre-tax cost of debt, subject to the usual qualifying assumptions",
+        "Risk-free rate (in the framework typically presented in textbooks)"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "FCFE goes to equity holders; discount at cost of equity to derive equity value directly.",
       "reference": "Rosenbaum & Pearl, Ch. 1–3"
     },
@@ -551,12 +551,12 @@
       "type": "mc",
       "prompt": "Which is true of dividend policy under Modigliani-Miller (no taxes/frictions)?",
       "choices": [
-        "Dividend policy is irrelevant to firm value",
-        "Higher dividends always lower firm value",
-        "Dividends fully determine firm value",
-        "Only payout ratio matters"
+        "Higher dividends always lower firm value (in some treatments)",
+        "Dividends fully determine firm value (most often cited) (in practice)",
+        "Dividend policy is irrelevant to firm value (alternative framing)",
+        "Only payout ratio matters, as broadly characterized in the literature"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "MM: in perfect markets, dividends and retained earnings are perfect substitutes; investors can replicate any payout.",
       "reference": "Rosenbaum & Pearl, Ch. 1–3"
     },
@@ -566,12 +566,12 @@
       "type": "mc",
       "prompt": "Negative goodwill (bargain purchase) is:",
       "choices": [
-        "Recognized as a deferred liability, as broadly characterized in the literature",
-        "Recognized immediately in earnings on the acquisition date (in practice)",
-        "Amortized over 10 years, as commonly framed in introductory treatments",
+        "Recognized immediately in earnings on the acquisition date (rough framing)",
+        "Recognized as a deferred liability (alternative framing) (in practice)",
+        "Amortized over 10 years, as broadly characterized in the literature",
         "Capitalized into intangibles, subject to the usual qualifying assumptions"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Under ASC 805, negative goodwill (bargain purchase) is recognized as a gain in earnings on the acquisition date.",
       "reference": "Rosenbaum & Pearl, Ch. 1–3"
     },

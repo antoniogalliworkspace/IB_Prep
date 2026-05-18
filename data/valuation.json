@@ -7,12 +7,12 @@
       "type": "mc",
       "prompt": "Which of the following is generally NOT one of the three primary valuation methodologies covered in Rosenbaum?",
       "choices": [
-        "Comparable Companies Analysis, as broadly characterized in the literature",
-        "Precedent Transactions under the assumptions used in standard practice",
-        "Discounted Cash Flow (as commonly cited across introductory references)",
-        "Liquidation Value, under the simplifying assumptions typically applied"
+        "Precedent Transactions, subject to the usual qualifying assumptions",
+        "Liquidation Value under the assumptions used in standard practice",
+        "Discounted Cash Flow — under the conventions used in most contexts",
+        "Comparable Companies Analysis, as broadly characterized in the literature"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "The big three are Trading Comps, Precedent Transactions and DCF, often supplemented by LBO analysis. Liquidation value is used in special situations (e.g., distressed) but is not part of the core trio.",
       "reference": "Rosenbaum & Pearl, Ch. 1–3"
     },
@@ -22,12 +22,12 @@
       "type": "mc",
       "prompt": "On a 'football field' valuation chart, which methodology typically produces the WIDEST range?",
       "choices": [
-        "Trading Comps",
-        "Precedent Transactions",
-        "DCF (with sensitivity)",
-        "52-week trading range"
+        "Trading Comps (in the framework typically presented in textbooks)",
+        "Precedent Transactions, as broadly characterized in the literature",
+        "52-week trading range — under the conventions used in most contexts",
+        "DCF (with sensitivity), subject to the usual qualifying assumptions"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "DCF is highly sensitive to terminal value, growth rate, and WACC assumptions; sensitizing those inputs typically yields the widest range on the football field.",
       "reference": "Rosenbaum & Pearl, Ch. 1 — Football Field"
     },
@@ -37,12 +37,12 @@
       "type": "mc",
       "prompt": "Precedent Transactions typically yield HIGHER multiples than Trading Comps. Why?",
       "choices": [
-        "Control premium and synergies paid by acquirers (alternative framing) (in practice)",
+        "Use of pro-forma EBITDA — under the conventions used in most contexts",
+        "Control premium and synergies paid by acquirers (one common view)",
         "Lower discount rates used in M&A, as broadly characterized in the literature",
-        "Acquirers always overpay — under the conventions used in most contexts",
-        "Use of pro-forma EBITDA, as commonly framed in introductory treatments"
+        "Acquirers always overpay, subject to the usual qualifying assumptions"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Buyers in M&A typically pay a control premium (often 20–40%) reflecting strategic synergies and control rights. Trading comps reflect minority public-market values.",
       "reference": "Rosenbaum & Pearl, Ch. 2 — Precedents"
     },
@@ -52,10 +52,10 @@
       "type": "mc",
       "prompt": "Which is the most appropriate multiple for a capital-intensive, mature business with high D&A?",
       "choices": [
-        "P/E",
-        "EV / EBITDA",
         "EV / Sales",
-        "P/Book"
+        "EV / EBITDA",
+        "P/Book",
+        "P/E"
       ],
       "answer": 1,
       "explanation": "EV/EBITDA neutralizes capital structure and depreciation policy differences, which matters in capital-intensive sectors where D&A heavily distorts EBIT and earnings.",
@@ -68,11 +68,11 @@
       "prompt": "You are valuing a high-growth software company with negative EBITDA but strong revenue growth. The MOST defensible primary multiple is:",
       "choices": [
         "EV / EBITDA",
+        "EV / Book Value",
         "EV / Forward Revenue (often paired with Rule of 40)",
-        "P/E",
-        "EV / Book Value"
+        "P/E"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "When EBITDA is negative, EV/Revenue is standard, ideally forward and adjusted for growth and margins (Rule of 40 = revenue growth % + FCF margin %).",
       "reference": "Rosenbaum & Pearl, Ch. 1 — Choosing Multiples"
     },
@@ -83,11 +83,11 @@
       "prompt": "A 'control premium' refers to:",
       "choices": [
         "The premium paid for voting shares vs non-voting (alternative framing)",
+        "The premium paid for synergies only, as broadly characterized in the literature",
         "The premium over the unaffected share price paid by an acquirer for control",
-        "The discount for minority interests in a holding company (in practice)",
-        "The premium paid for synergies only, as broadly characterized in the literature"
+        "The discount for minority interests in a holding company — broadly speaking"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Control premium is the % paid above the unaffected (pre-leak) share price for acquiring control of the target.",
       "reference": "Rosenbaum & Pearl, Ch. 2"
     },
@@ -109,9 +109,9 @@
       "prompt": "Calendarization in comps refers to:",
       "choices": [
         "Adjusting fiscal-year-end mismatches so all comps reflect the same period",
-        "Annualizing partial-year results, as broadly characterized in the literature",
+        "Reconciling stock-based comp across years (in some treatments) (rough framing)",
         "Inflation adjustment of historical multiples (alternative framing) (in practice)",
-        "Reconciling stock-based comp across years (in some treatments) (rough framing)"
+        "Annualizing partial-year results, as broadly characterized in the literature"
       ],
       "answer": 0,
       "explanation": "Calendarization aligns metrics across peers that have different fiscal year ends so that LTM/NFY figures cover comparable periods.",
@@ -123,10 +123,10 @@
       "type": "mc",
       "prompt": "All else equal, which adjustment INCREASES a target's EBITDA used in valuation?",
       "choices": [
-        "Stripping out a one-time legal settlement gain",
-        "Adding back stock-based compensation",
-        "Including discontinued operations",
-        "Reclassifying COGS to opex"
+        "Stripping out a one-time legal settlement gain (most often cited)",
+        "Adding back stock-based compensation (alternative framing) (in practice)",
+        "Including discontinued operations (in some treatments) (rough framing)",
+        "Reclassifying COGS to opex, as broadly characterized in the literature"
       ],
       "answer": 1,
       "explanation": "Many sell-side and IB practitioners add back SBC to compute adjusted EBITDA, though buy-side analysts increasingly treat SBC as a true economic cost. Adding it back raises EBITDA; the legal-gain removal would lower EBITDA.",
@@ -138,12 +138,12 @@
       "type": "mc",
       "prompt": "Why are bankers careful to use FORWARD EBITDA when comparing fast-growing peers?",
       "choices": [
-        "Forward EBITDA is more accurate than LTM (alternative framing) (in practice)",
+        "Tax laws apply only to forward periods, subject to the usual qualifying assumptions",
+        "Forward EBITDA is more accurate than LTM, as broadly characterized in the literature",
         "Forward multiples better capture expected growth, making peers more comparable",
-        "Tax laws apply only to forward periods (in some treatments) (rough framing)",
-        "Auditors require forward EBITDA, as broadly characterized in the literature"
+        "Auditors require forward EBITDA, as commonly framed in introductory treatments"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "When growth differs widely, LTM multiples can be misleading. Forward multiples (NFY, NFY+1) align valuation with expected forward performance.",
       "reference": "Rosenbaum & Pearl, Ch. 1"
     },
@@ -153,12 +153,12 @@
       "type": "mc",
       "prompt": "An EV/EBITDA multiple of 8.0x means:",
       "choices": [
-        "Investors are willing to pay $8 for each $1 of EBITDA on an enterprise basis",
-        "It would take 8 years of EBITDA to pay back equity holders (in practice)",
-        "The company has 8x more debt than equity (alternative framing) (rough framing)",
-        "Earnings grow 8% per year, subject to the usual qualifying assumptions"
+        "It would take 8 years of EBITDA to pay back equity holders (one common view)",
+        "Earnings grow 8% per year (as commonly cited across introductory references)",
+        "The company has 8x more debt than equity, as broadly characterized in the literature",
+        "Investors are willing to pay $8 for each $1 of EBITDA on an enterprise basis"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "EV/EBITDA = X means EV is X times annual EBITDA. It can be loosely interpreted as years of EBITDA needed to pay back the entire enterprise (ignoring growth and reinvestment).",
       "reference": "Rosenbaum & Pearl, Ch. 1"
     },
@@ -179,12 +179,12 @@
       "type": "mc",
       "prompt": "Which metric in comps should match the corresponding multiple's numerator definition?",
       "choices": [
-        "Always use net income with EV multiples (alternative framing) (in practice)",
-        "EV-based multiples pair with pre-interest metrics (EBITDA, EBIT, Revenue)",
         "P/E should pair with EBITDA, as broadly characterized in the literature",
-        "There is no consistency requirement, subject to the usual qualifying assumptions"
+        "Always use net income with EV multiples (alternative framing)",
+        "There is no consistency requirement (in some treatments) (in practice)",
+        "EV-based multiples pair with pre-interest metrics (rough framing)"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Numerator and denominator must be consistent: EV multiples use cash flows available to all capital providers; equity multiples use only equity-holder claims.",
       "reference": "Rosenbaum & Pearl, Ch. 1"
     },
@@ -194,10 +194,10 @@
       "type": "mc",
       "prompt": "Why would EV/Sales be preferred over P/Sales?",
       "choices": [
-        "P/Sales is easier to calculate, under the simplifying assumptions typically applied (in some treatments)",
+        "P/Sales is easier to calculate, under the simplifying assumptions typically applied, as broadly characterized in the literature",
         "EV/Sales is capital-structure-neutral; P/Sales mixes equity value with a top-line that's available to all capital providers",
-        "P/Sales accounts for taxes in the framing most often associated with the topic (alternative framing) (in practice)",
-        "There is no difference (in the framework typically presented in textbooks) (most often cited) (rough framing)"
+        "P/Sales accounts for taxes in the framing most often associated with the topic, subject to the usual qualifying assumptions",
+        "There is no difference (in the framework typically presented in textbooks) in the form most commonly presented in textbooks"
       ],
       "answer": 1,
       "explanation": "Revenue accrues to the whole firm, so it should be compared to EV, not equity value. P/Sales is conceptually inconsistent.",
@@ -209,12 +209,12 @@
       "type": "mc",
       "prompt": "In a sum-of-the-parts valuation, the conglomerate discount is BEST explained by:",
       "choices": [
-        "Higher tax rates on conglomerates, as broadly characterized in the literature",
-        "Inefficient capital allocation, lack of pure-play comparability (in practice)",
-        "Lower revenue growth across all segments (alternative framing) (rough framing)",
-        "Higher cost of debt due to size, subject to the usual qualifying assumptions"
+        "Inefficient capital allocation, lack of pure-play comparability",
+        "Lower revenue growth across all segments (in some treatments)",
+        "Higher cost of debt due to size, as broadly characterized in the literature",
+        "Higher tax rates on conglomerates (alternative framing) (in practice)"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Diversified conglomerates often trade at a discount to the sum of standalone segment valuations due to capital allocation concerns, complexity premium, and the difficulty of analysis.",
       "reference": "Rosenbaum & Pearl, Ch. 1 — SOTP"
     },
@@ -224,10 +224,10 @@
       "type": "mc",
       "prompt": "In an IPO context, the 'IPO discount' typically refers to:",
       "choices": [
-        "The discount investment bankers earn on syndicate fees (rough framing)",
-        "The 10–20% gap between offer price and intrinsic / first-day fair value",
-        "Reduced filing fees with the SEC, as broadly characterized in the literature",
-        "A discount applied to the float vs. fully diluted shares (in practice)"
+        "A discount applied to the float vs. fully diluted shares, as broadly characterized in the literature",
+        "The 10–20% gap between offer price and intrinsic / first-day fair value, intended to attract demand",
+        "Reduced filing fees with the SEC, under the simplifying assumptions typically applied (in practice)",
+        "The discount investment bankers earn on syndicate fees, subject to the usual qualifying assumptions"
       ],
       "answer": 1,
       "explanation": "Underwriters price IPOs at a discount to expected fair value to motivate institutional demand and ensure a successful first-day pop.",
@@ -239,12 +239,12 @@
       "type": "mc",
       "prompt": "Which valuation method is most appropriate for an early-stage venture with no revenue?",
       "choices": [
-        "DCF using 5-year projection, as broadly characterized in the literature",
-        "Trading comps on P/E (as commonly cited across introductory references)",
         "Scenario-weighted, milestone-based valuation or comparable-stage venture multiples",
-        "Liquidation value, under the simplifying assumptions typically applied"
+        "Trading comps on P/E (in the framework typically presented in textbooks) (in practice)",
+        "DCF using 5-year projection, under the simplifying assumptions typically applied",
+        "Liquidation value in the framing most often associated with the topic (rough framing)"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Pre-revenue: traditional methods fail. Use staged/milestone-weighted DCF, venture comps by stage, or BSM real-options frameworks.",
       "reference": "Rosenbaum & Pearl, Ch. 1–2"
     },
@@ -254,12 +254,12 @@
       "type": "mc",
       "prompt": "EV / (EBITDA − CapEx) is sometimes preferred to EV/EBITDA when:",
       "choices": [
+        "Maintenance CapEx is large and varies across peers (rough framing)",
         "Tax rates vary across peers, as broadly characterized in the literature",
-        "Maintenance CapEx is large and varies across peers (textbook framing) (in practice)",
-        "EBITDA is volatile (in the framework typically presented in textbooks)",
-        "Companies have different fiscal year-ends (alternative framing) (rough framing)"
+        "Companies have different fiscal year-ends (alternative framing)",
+        "EBITDA is volatile, as commonly framed in introductory treatments"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "EBITDA can flatter capital-intensive businesses. EBITDA − CapEx (or its proxies) bring you closer to true free cash flow.",
       "reference": "Rosenbaum & Pearl, Ch. 1–2"
     },
@@ -270,9 +270,9 @@
       "prompt": "Implied 'football field' construction order conventionally:",
       "choices": [
         "Trading comps and precedents at the bottom; DCF and 52-week range above",
-        "DCF at the bottom, trading comps at the top (alternative framing) (in practice)",
         "Ordered by methodology recency, as broadly characterized in the literature",
-        "Alphabetical, under the simplifying assumptions typically applied (rough framing)"
+        "Alphabetical, under the simplifying assumptions typically applied",
+        "DCF at the bottom, trading comps at the top (alternative framing)"
       ],
       "answer": 0,
       "explanation": "Convention varies, but common practice puts methodology ranges in the chart with similar magnitudes adjacent; DCF often plotted with the widest range due to sensitivities.",
@@ -284,12 +284,12 @@
       "type": "mc",
       "prompt": "A 'minority discount' applies when:",
       "choices": [
-        "A controlling block is being acquired (alternative framing) (in practice)",
+        "A controlling block is being acquired, subject to the usual qualifying assumptions",
+        "The target has minority subsidiaries — under the conventions used in most contexts",
         "A non-controlling stake is being valued (often 15–30% discount to a control basis)",
-        "The target has minority subsidiaries, as broadly characterized in the literature",
-        "Synergies are quantified — under the conventions used in most contexts"
+        "Synergies are quantified, under the simplifying assumptions typically applied"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Minority discount reflects lack of control rights (vs. a control benchmark). The inverse of a control premium.",
       "reference": "Rosenbaum & Pearl, Ch. 1–2"
     },
@@ -299,12 +299,12 @@
       "type": "mc",
       "prompt": "Discount for Lack of Marketability (DLOM) applies most to:",
       "choices": [
-        "Highly liquid large-cap public stocks, as broadly characterized in the literature",
-        "Restricted stock, private-company equity, and illiquid positions (in practice)",
-        "Sovereign bonds, under the simplifying assumptions typically applied (rough framing)",
-        "ETFs in the framing most often associated with the topic (per convention)"
+        "Highly liquid large-cap public stocks (alternative framing)",
+        "ETFs, under the simplifying assumptions typically applied (in practice)",
+        "Sovereign bonds in the form most commonly presented in textbooks",
+        "Restricted stock, private-company equity, and illiquid positions"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "DLOM (typically 15–35%) reflects the friction in converting an asset to cash; relevant for private and restricted positions.",
       "reference": "Rosenbaum & Pearl, Ch. 1–2"
     },
@@ -314,12 +314,12 @@
       "type": "mc",
       "prompt": "Which is the strongest argument AGAINST relying primarily on Comparable Companies Analysis for a unique business?",
       "choices": [
-        "Multiples are too easy to compute, as broadly characterized in the literature",
-        "True comparables may not exist; idiosyncratic margins, growth (in practice)",
-        "Comps are too volatile day-to-day, subject to the usual qualifying assumptions",
-        "Multiples don't reflect debt — under the conventions used in most contexts"
+        "True comparables may not exist; idiosyncratic margins, growth",
+        "Multiples are too easy to compute (alternative framing) (in practice)",
+        "Comps are too volatile day-to-day (in some treatments) (rough framing)",
+        "Multiples don't reflect debt, as broadly characterized in the literature"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Comps demand a peer set; for highly differentiated businesses (e.g., dominant network effects, novel category) no clean comp exists.",
       "reference": "Rosenbaum & Pearl, Ch. 1–2"
     },
@@ -329,12 +329,12 @@
       "type": "mc",
       "prompt": "Which best describes the 'BUC' acronym in deal valuation?",
       "choices": [
-        "Basic underwriting cost, as commonly framed in introductory treatments",
-        "Bid Up to Compete — a buyer's willingness to pay reflecting strategic value",
-        "Bargain Unit Conversion — under the conventions used in most contexts (in practice)",
-        "Backstop Underwriter Commitment, as broadly characterized in the literature"
+        "Basic underwriting cost in the framing most often associated with the topic",
+        "Backstop Underwriter Commitment, as broadly characterized in the literature",
+        "Bargain Unit Conversion (in the framework typically presented in textbooks)",
+        "Bid Up to Compete — a buyer's willingness to pay reflecting strategic value"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "BUC reflects the gap between standalone value and bidder's strategic willingness-to-pay (synergies, defensive value).",
       "reference": "Rosenbaum & Pearl, Ch. 1–2"
     },
@@ -344,10 +344,10 @@
       "type": "mc",
       "prompt": "Forward vs. trailing multiples: forward multiples are usually:",
       "choices": [
-        "Higher because earnings will fall, as broadly characterized in the literature",
+        "Always negative in the framing most often associated with the topic",
         "Lower (mechanically) when earnings grow, since the denominator is larger",
         "Identical, under the simplifying assumptions typically applied (in practice)",
-        "Always negative in the framing most often associated with the topic (rough framing)"
+        "Higher because earnings will fall, as broadly characterized in the literature"
       ],
       "answer": 1,
       "explanation": "For growing businesses, forward earnings > trailing → forward multiples compress.",
@@ -359,12 +359,12 @@
       "type": "mc",
       "prompt": "Why are bankers cautious with 'normalized' EBITDA based on management adjustments?",
       "choices": [
+        "They always reduce EBITDA in the framing most often associated with the topic",
+        "Auditors forbid adjustments (in the framework typically presented in textbooks)",
         "Management has incentives to inflate adjustments; bankers stress-test add-backs",
-        "Auditors forbid adjustments, as broadly characterized in the literature",
-        "Adjustments are illegal, as commonly framed in introductory treatments",
-        "They always reduce EBITDA, subject to the usual qualifying assumptions"
+        "Adjustments are illegal, under the simplifying assumptions typically applied"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Management add-backs can be aggressive. IB analysts independently verify and often haircut.",
       "reference": "Rosenbaum & Pearl, Ch. 1–2"
     },
@@ -374,12 +374,12 @@
       "type": "mc",
       "prompt": "In valuing cyclical businesses, which approach is often most defensible?",
       "choices": [
-        "Spot-year multiples (as commonly cited across introductory references)",
-        "Mid-cycle EBITDA × normalized multiple (alternative framing) (in practice)",
-        "Peak-year only, under the simplifying assumptions typically applied (rough framing)",
-        "Trough-year only (in the framework typically presented in textbooks) (per convention)"
+        "Spot-year multiples — under the conventions used in most contexts",
+        "Peak-year only (as commonly cited across introductory references)",
+        "Trough-year only in the form most commonly presented in textbooks",
+        "Mid-cycle EBITDA × normalized multiple (alternative framing)"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Cyclicals deserve normalization to mid-cycle to avoid mispricing the peak or trough.",
       "reference": "Rosenbaum & Pearl, Ch. 1–2"
     },
@@ -389,10 +389,10 @@
       "type": "mc",
       "prompt": "Conglomerate discount can be addressed via:",
       "choices": [
-        "Sum-of-the-parts valuation, with potential spin-off catalysts (in practice)",
-        "Higher tax rates, under the simplifying assumptions typically applied (rough framing)",
-        "Increased D&A (in the framework typically presented in textbooks) (per convention)",
-        "Buying back debt in the framing most often associated with the topic (one common view)"
+        "Sum-of-the-parts valuation, with potential spin-off catalysts",
+        "Higher tax rates in the form most commonly presented in textbooks",
+        "Increased D&A in the framing most often associated with the topic",
+        "Buying back debt under the assumptions used in standard practice"
       ],
       "answer": 0,
       "explanation": "SOTP isolates segment-level value and supports activist arguments for spin-offs / break-ups.",
@@ -404,12 +404,12 @@
       "type": "mc",
       "prompt": "Which is a STRENGTH of trading comps?",
       "choices": [
-        "They incorporate control premia automatically (alternative framing) (in practice)",
+        "They are intrinsic and free of market noise (in some treatments) (in practice)",
+        "They incorporate control premia automatically (alternative framing)",
         "They reflect current market sentiment and are easy to update in real time",
-        "They are intrinsic and free of market noise (in some treatments) (rough framing)",
         "They directly value synergies, as broadly characterized in the literature"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Comps are market-driven, transparent, and update with the tape — but they import current sentiment whether warranted or not.",
       "reference": "Rosenbaum & Pearl, Ch. 1–2"
     },
@@ -419,12 +419,12 @@
       "type": "mc",
       "prompt": "Which is a WEAKNESS of precedent transactions?",
       "choices": [
+        "They use closed deal values in the framing most often associated with the topic (textbook framing)",
         "Data is hard to find for private deals; market conditions and synergies at each deal differ widely",
-        "They incorporate control premia (in the framework typically presented in textbooks)",
-        "They use closed deal values, under the simplifying assumptions typically applied (in practice)",
-        "They are too forward-looking in the framing most often associated with the topic (rough framing)"
+        "They are too forward-looking (in the framework typically presented in textbooks) (one common view)",
+        "They incorporate control premia, under the simplifying assumptions typically applied (in practice)"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Precedents suffer from limited disclosure (especially private targets), stale market context, and idiosyncratic synergy mixes.",
       "reference": "Rosenbaum & Pearl, Ch. 1–2"
     },
@@ -434,12 +434,12 @@
       "type": "mc",
       "prompt": "Which is conceptually closest to a DCF result?",
       "choices": [
-        "Trading comps, under the simplifying assumptions typically applied (in practice)",
-        "Precedent transactions under the assumptions used in standard practice",
-        "An LBO floor valuation (based on a sponsor's required IRR) (rough framing)",
-        "Book value in the framing most often associated with the topic (per convention)"
+        "Precedent transactions, as broadly characterized in the literature",
+        "Book value, under the simplifying assumptions typically applied",
+        "Trading comps (in the framework typically presented in textbooks)",
+        "An LBO floor valuation (based on a sponsor's required IRR) (in practice)"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "LBO models start from a target IRR (typically 20–25%) and solve for the entry price the sponsor can pay — providing a 'floor' anchored to required returns, analogous to a DCF discounted at the buyer's cost of capital.",
       "reference": "Rosenbaum & Pearl, Ch. 1–2"
     },

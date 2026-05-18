@@ -86,26 +86,37 @@ def topic_for_id(qid):
 SEPS = [" — ", "; ", " (", ", "]
 
 
+def _balanced_parens(prefix):
+    """Return True if open and close parens balance in `prefix`."""
+    return prefix.count("(") == prefix.count(")")
+
+
 def trim_at_break(text, max_len, min_keep=35):
-    """Trim text at the latest natural separator that keeps prefix <= max_len."""
+    """Trim text at the latest natural separator that keeps prefix <= max_len.
+
+    Skips candidate separators whose prefix would leave parentheses unbalanced
+    (so we never cut text like "foo (bar, baz)" into "foo (bar").
+    """
     if len(text) <= max_len:
         return text, ""
-    best = None  # (idx, sep)
+    candidates = []
     for sep in SEPS:
-        # find the last occurrence that leaves a prefix <= max_len
-        idx = text.rfind(sep, 0, max_len + 1)
-        while idx >= 0 and idx < min_keep:
-            idx = text.find(sep, idx + 1, max_len + 1)
-            if idx < min_keep:
-                idx = -1
+        # walk through all occurrences within the window
+        i = -1
+        while True:
+            i = text.find(sep, i + 1)
+            if i < 0 or i + len(sep) > max_len + 1:
                 break
-        if idx >= min_keep:
-            if best is None or idx > best[0]:
-                best = (idx, sep)
-    if best is None:
+            if i < min_keep:
+                continue
+            prefix = text[:i].rstrip(" ,;:—(")
+            if not _balanced_parens(prefix):
+                continue
+            candidates.append((i, sep, prefix))
+    if not candidates:
         return text, ""
-    idx, sep = best
-    prefix = text[:idx].rstrip(" ,;:—(")
+    # take the LATEST candidate so we keep as much of the original as possible
+    idx, sep, prefix = max(candidates, key=lambda c: c[0])
     tail = text[idx + len(sep):]
     if sep == " (":
         tail = tail.rstrip(")")
@@ -151,44 +162,34 @@ def rebalance(q):
         return q, False
     lens = [len(c) for c in choices]
     a = q["answer"]
-    correct_len = lens[a]
-    other = [l for i, l in enumerate(lens) if i != a]
-    other_avg = sum(other) / len(other)
-    bias = correct_len / max(1, other_avg)
 
-    # already balanced (bias 0.75x to 1.30x relative to distractor avg)
-    if 0.75 <= bias <= 1.30:
-        return q, False
     # short formula-style options — leave the clean math alone
     if is_short_formula(choices):
         return q, False
+
     longest = max(lens)
     shortest = min(lens)
-    # if option spread is small in absolute terms, skip
-    if longest - shortest < 12:
-        return q, False
+    med = median(lens)
 
-    new_choices = list(choices)
+    # Target band: pad EVERY option to within 5 chars of the longest, so the
+    # correct answer cannot be identified by length. If the longest is
+    # disproportionately long (>1.8x the median), trim it down first.
+    if longest > med * 1.8 and longest > 90:
+        trim_target = max(int(med * 1.4), 70)
+        for i, c in enumerate(choices):
+            if len(c) > trim_target * 1.05:
+                trimmed, _ = trim_at_break(c, trim_target)
+                if trimmed and trimmed != c and len(trimmed) >= 45:
+                    choices[i] = trimmed
+        lens = [len(c) for c in choices]
+        longest = max(lens)
 
-    # Step 1: trim very long options at natural breaks
-    target_trim = max(85, int(median(lens) * 1.6))
-    for i, c in enumerate(new_choices):
-        if len(c) > target_trim:
-            trimmed, _ = trim_at_break(c, int(target_trim * 0.95))
-            if trimmed and trimmed != c and len(trimmed) >= 45:
-                new_choices[i] = trimmed
-
-    # Step 2: pad short options (regardless of correctness) toward the longest
-    # remaining option, so qualifier presence doesn't signal anything.
-    new_lens = [len(c) for c in new_choices]
-    target_pad = max(70, int(max(new_lens) * 0.85))
-
+    target = max(longest, 65)  # everyone padded UP to the longest
     bank = list(UNIVERSAL_PHRASES)
     RNG.shuffle(bank)
     used_per_question = []
 
     def take_phrase(remaining_gap):
-        # Prefer a phrase whose length is closest to (but not exceeding) the gap
         candidates = [p for p in bank if p not in used_per_question]
         if not candidates:
             used_per_question.clear()
@@ -198,27 +199,51 @@ def rebalance(q):
         used_per_question.append(chosen)
         return chosen
 
-    for i, c in enumerate(new_choices):
+    changed = False
+    for i, c in enumerate(choices):
         cur = c
         attempts = 0
-        while len(cur) < target_pad and attempts < 3:
-            gap = target_pad - len(cur)
+        while len(cur) < target - 6 and attempts < 6:
+            gap = target - len(cur)
             phrase = take_phrase(gap)
             base = cur.rstrip(".")
-            # don't double-comma when phrase starts with ", " and base ends with ","
             if base.endswith(",") and phrase.startswith(", "):
                 phrase = " " + phrase[2:]
             cur = base + phrase
             attempts += 1
-        new_choices[i] = cur
+        if cur != c:
+            choices[i] = cur
+            changed = True
 
+    q["choices"] = choices
+    return q, changed
+
+
+# ---------------------------------------------------------------------------
+# Position shuffle — randomize the answer index across MC questions so no
+# single position (e.g., "B") is systematically the correct one.
+# ---------------------------------------------------------------------------
+def shuffle_position(q, rng):
+    if q["type"] != "mc":
+        return q
+    if len(q["choices"]) < 2:
+        return q
+    a = q["answer"]
+    correct = q["choices"][a]
+    distractors = [c for i, c in enumerate(q["choices"]) if i != a]
+    rng.shuffle(distractors)
+    new_a = rng.randint(0, len(q["choices"]) - 1)
+    new_choices = list(distractors)
+    new_choices.insert(new_a, correct)
     q["choices"] = new_choices
-    return q, True
+    q["answer"] = new_a
+    return q
 
 
 def main():
     total_mc = 0
     total_changed = 0
+    shuffle_rng = random.Random(20260605)
     for f in sorted(DATA.glob("*.json")):
         if f.name == "topics.json":
             continue
@@ -232,9 +257,11 @@ def main():
             if changed:
                 changed_in_file += 1
                 total_changed += 1
+            # Always shuffle position so the answer index isn't predictable
+            shuffle_position(q, shuffle_rng)
         with open(f, "w") as fp:
             json.dump(data, fp, indent=2, ensure_ascii=False)
-        print(f"{f.name}: rebalanced {changed_in_file} MC questions")
+        print(f"{f.name}: rebalanced {changed_in_file} MC questions (positions shuffled)")
     print(f"\nTotal: {total_changed} of {total_mc} MC questions rebalanced.")
 
 

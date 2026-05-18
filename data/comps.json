@@ -7,12 +7,12 @@
       "type": "mc",
       "prompt": "When selecting comparable companies, the MOST important criterion is generally:",
       "choices": [
-        "Same geographic headquarters, as broadly characterized in the literature",
+        "Same fiscal-year end (in the framework typically presented in textbooks) (in practice)",
+        "Same geographic headquarters, under the simplifying assumptions typically applied",
         "Business mix (industry, end-markets) and financial profile (size, growth, margins)",
-        "Same fiscal-year end (as commonly cited across introductory references)",
-        "Same auditor, under the simplifying assumptions typically applied (in practice)"
+        "Same auditor in the framing most often associated with the topic (one common view)"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Comparability hinges on business and financial profile: same industry, similar end-markets, growth, margins and scale. Geography and accounting calendar matter, but secondarily.",
       "reference": "Rosenbaum & Pearl, Ch. 1 — Identifying the Universe"
     },
@@ -22,12 +22,12 @@
       "type": "mc",
       "prompt": "Enterprise Value commonly equals:",
       "choices": [
-        "Equity value + Debt − Cash, as broadly characterized in the literature",
         "Equity value + Debt + Preferred + Minority Interest − Cash (in practice)",
-        "Market cap + Cash, under the simplifying assumptions typically applied",
-        "Market cap − Debt (in the framework typically presented in textbooks) (rough framing)"
+        "Market cap + Cash under the assumptions used in standard practice",
+        "Market cap − Debt in the form most commonly presented in textbooks",
+        "Equity value + Debt − Cash, as broadly characterized in the literature"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "EV = Equity + Debt + Preferred + Non-controlling Interest − Cash & equivalents. Some practitioners include lease liabilities and unfunded pensions in net debt.",
       "reference": "Rosenbaum & Pearl, Ch. 1 — EV"
     },
@@ -37,12 +37,12 @@
       "type": "mc",
       "prompt": "LTM (Last Twelve Months) EBITDA is typically calculated as:",
       "choices": [
-        "Most recent annual EBITDA, subject to the usual qualifying assumptions",
+        "Average of last three years under the assumptions used in standard practice",
+        "Most recent annual EBITDA (as commonly cited across introductory references)",
         "Most recent fiscal year EBITDA + YTD current period − YTD prior-year period",
-        "Average of last three years, as broadly characterized in the literature",
         "Trailing 4 quarters only when stub period exists (alternative framing)"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "LTM = Prior fiscal year + YTD interim − Prior-year YTD interim. This rolls forward one fiscal year into the most recent twelve months.",
       "reference": "Rosenbaum & Pearl, Ch. 1 — LTM"
     },
@@ -63,12 +63,12 @@
       "type": "mc",
       "prompt": "Which adjustment is typically NOT made when normalizing EBITDA for comps?",
       "choices": [
-        "Removing a one-time legal settlement",
-        "Adding back restructuring charges",
-        "Adjusting for ordinary maintenance capex",
-        "Adding back impairment of goodwill"
+        "Adjusting for ordinary maintenance capex (most often cited)",
+        "Removing a one-time legal settlement (alternative framing) (in practice)",
+        "Adding back restructuring charges (in some treatments) (rough framing)",
+        "Adding back impairment of goodwill (loose definition) (per convention)"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Maintenance capex is part of ongoing operations and is generally NOT added back. Non-recurring items (legal one-offs, restructuring, impairments) are typically normalized out.",
       "reference": "Rosenbaum & Pearl, Ch. 1"
     },
@@ -78,12 +78,12 @@
       "type": "mc",
       "prompt": "You're picking a peer with very high SBC (e.g., 8% of revenue). Best practice:",
       "choices": [
-        "Use reported EBITDA without adjustment (alternative framing) (in practice)",
-        "Add back SBC consistently across the entire peer set (one common view)",
-        "Either (a) keep SBC in both target and comps as an expense, or (rough framing)",
-        "Ignore SBC entirely; it's non-cash, as broadly characterized in the literature"
+        "Ignore SBC entirely; it's non-cash (in some treatments) (rough framing)",
+        "Add back SBC consistently across the entire peer set (in practice)",
+        "Use reported EBITDA without adjustment (alternative framing)",
+        "Either (a) keep SBC in both target and comps as an expense, or"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Consistency is the rule. Many bankers add back SBC to compute 'adjusted EBITDA' for sectors where it's a large item, but the target and all peers must be treated identically.",
       "reference": "Rosenbaum & Pearl, Ch. 1"
     },
@@ -93,12 +93,12 @@
       "type": "mc",
       "prompt": "Calendarization is necessary when:",
       "choices": [
-        "Comps have different fiscal-year ends from the target (per convention)",
-        "Comps report in different currencies, as broadly characterized in the literature",
-        "Comps use different auditors, subject to the usual qualifying assumptions",
-        "Comps have IPO'd recently — under the conventions used in most contexts"
+        "Comps use different auditors, as broadly characterized in the literature",
+        "Comps have different fiscal-year ends from the target (in practice)",
+        "Comps report in different currencies (alternative framing) (rough framing)",
+        "Comps have IPO'd recently, subject to the usual qualifying assumptions"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Calendarization standardizes peers' fiscal calendars so multiples reflect the same period (e.g., calendarize all to a Dec 31 fiscal year-end target).",
       "reference": "Rosenbaum & Pearl, Ch. 1"
     },
@@ -108,12 +108,12 @@
       "type": "mc",
       "prompt": "Which is generally the LEAST suitable multiple for comparing financial-services firms (banks, insurance)?",
       "choices": [
+        "EV/EBITDA (in the framework typically presented in textbooks)",
+        "Return on Tangible Equity, subject to the usual qualifying assumptions",
         "P/E, under the simplifying assumptions typically applied (in practice)",
-        "P/Tangible Book Value in the form most commonly presented in textbooks",
-        "EV/EBITDA in the framing most often associated with the topic (rough framing)",
-        "Return on Tangible Equity, subject to the usual qualifying assumptions"
+        "P/Tangible Book Value, as broadly characterized in the literature"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Banks and insurers don't have meaningful EBITDA (interest is core revenue/expense). P/TBV and P/E are the standard frameworks.",
       "reference": "Rosenbaum & Pearl, Ch. 1"
     },
@@ -134,12 +134,12 @@
       "type": "mc",
       "prompt": "In precedent transactions, why do bankers prefer ANNOUNCED deal value over CLOSED deal value?",
       "choices": [
-        "Announced value is always lower, under the simplifying assumptions typically applied (per convention)",
+        "Announced deals avoid antitrust review (in the framework typically presented in textbooks) (alternative framing) (in practice)",
+        "Announced value is always lower, under the simplifying assumptions typically applied, as broadly characterized in the literature",
         "Announced value reflects the market's contemporaneous read on synergies and premium; closed value can be later adjusted",
-        "Closed deals are confidential (in the framework typically presented in textbooks) (in some treatments)",
-        "Announced deals avoid antitrust review in the framing most often associated with the topic (in practice)"
+        "Closed deals are confidential in the framing most often associated with the topic, subject to the usual qualifying assumptions"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Announced deal value captures the deal as initially priced. Closed value may shift due to working-capital adjustments, breakage, earn-outs, or stock-price moves under collars.",
       "reference": "Rosenbaum & Pearl, Ch. 2"
     },
@@ -149,12 +149,12 @@
       "type": "mc",
       "prompt": "Trading comps tell you:",
       "choices": [
-        "What an acquirer would pay in M&A, as broadly characterized in the literature",
         "What public-market minority investors are paying for similar businesses today",
-        "Intrinsic value of the target, subject to the usual qualifying assumptions",
-        "Liquidation value, under the simplifying assumptions typically applied"
+        "What an acquirer would pay in M&A, as broadly characterized in the literature",
+        "Liquidation value, under the simplifying assumptions typically applied (in practice)",
+        "Intrinsic value of the target under the assumptions used in standard practice"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Trading comps give a current public-market read at the marginal share. They do not include a control premium.",
       "reference": "Rosenbaum & Pearl, Ch. 1"
     },
@@ -164,12 +164,12 @@
       "type": "mc",
       "prompt": "Which is typically more relevant for the BUY-SIDE in M&A: trading comps or precedent transactions?",
       "choices": [
-        "Trading comps, because they reflect minority value (as commonly cited across introductory references)",
-        "Precedent transactions, because they reflect what acquirers actually pay for control (including premiums and synergies)",
-        "Neither, under the simplifying assumptions typically applied, as broadly characterized in the literature",
-        "Both equally in the framing most often associated with the topic, subject to the usual qualifying assumptions"
+        "Both equally (as commonly cited across introductory references) in the form most commonly presented in textbooks (per convention)",
+        "Trading comps, because they reflect minority value, under the simplifying assumptions typically applied (rough framing)",
+        "Neither in the framing most often associated with the topic (in the framework typically presented in textbooks) (in practice)",
+        "Precedent transactions, because they reflect what acquirers actually pay for control (including premiums and synergies)"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Precedents anchor expectations for what control transactions look like. Both methodologies are used together, but precedents are the closer comparable for an acquisition.",
       "reference": "Rosenbaum & Pearl, Ch. 2"
     },
@@ -179,10 +179,10 @@
       "type": "mc",
       "prompt": "Which adjustment is needed when computing precedent-transaction EBITDA multiples for deals announced years ago?",
       "choices": [
-        "Adjust for inflation only, subject to the usual qualifying assumptions",
-        "Consider market conditions at announcement (interest rates (in practice)",
-        "Always discount old multiples by 50%, as broadly characterized in the literature",
-        "Use only deals from the last 12 months (alternative framing) (rough framing)"
+        "Adjust for inflation only, under the simplifying assumptions typically applied (in the framework typically presented in textbooks) (in practice)",
+        "Consider market conditions at announcement (interest rates, deal financing environment, sector cycles) when interpreting historical multiples",
+        "Always discount old multiples by 50% in the framing most often associated with the topic (as commonly cited across introductory references)",
+        "Use only deals from the last 12 months in the form most commonly presented in textbooks under the assumptions used in standard practice"
       ],
       "answer": 1,
       "explanation": "Precedents are point-in-time and reflect financing conditions, rates, and sector momentum at announcement. Always frame the time period when interpreting.",
@@ -194,12 +194,12 @@
       "type": "mc",
       "prompt": "P/E ratio reflects:",
       "choices": [
-        "Enterprise value relative to earnings, as broadly characterized in the literature",
-        "Equity value per share divided by earnings per share (one common view)",
-        "Net debt relative to earnings, subject to the usual qualifying assumptions",
-        "Future dividends per share — under the conventions used in most contexts"
+        "Net debt relative to earnings, as broadly characterized in the literature",
+        "Enterprise value relative to earnings (alternative framing)",
+        "Equity value per share divided by earnings per share (in practice)",
+        "Future dividends per share, subject to the usual qualifying assumptions"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "P/E uses equity numerator and after-interest, after-tax denominator. It is capital-structure dependent.",
       "reference": "Rosenbaum & Pearl, Ch. 1"
     },
@@ -220,10 +220,10 @@
       "type": "mc",
       "prompt": "LTM EBITDA includes:",
       "choices": [
-        "Future projections in the framing most often associated with the topic",
-        "Last 4 reported quarters of EBITDA, with appropriate adjustments (in practice)",
-        "Only the latest fiscal year, as broadly characterized in the literature",
-        "Year-to-date only, under the simplifying assumptions typically applied"
+        "Year-to-date only under the assumptions used in standard practice",
+        "Last 4 reported quarters of EBITDA, with appropriate adjustments",
+        "Future projections, as commonly framed in introductory treatments",
+        "Only the latest fiscal year, as broadly characterized in the literature"
       ],
       "answer": 1,
       "explanation": "LTM rolls the most recent four quarters. Computed as FY EBITDA + YTD interim − prior-year YTD interim.",
@@ -235,12 +235,12 @@
       "type": "mc",
       "prompt": "Median vs. mean in comps — which is more robust?",
       "choices": [
+        "Median (less influenced by outliers; standard in IB practice)",
+        "First-quartile only — under the conventions used in most contexts",
         "Mean (always uses more data), as broadly characterized in the literature",
-        "Median (less influenced by outliers; standard in IB practice) (in practice)",
-        "Mode, under the simplifying assumptions typically applied (rough framing)",
-        "First-quartile only (as commonly cited across introductory references)"
+        "Mode, under the simplifying assumptions typically applied (in practice)"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "IB convention favors median because peer sets often have a few outliers (illiquid micro-caps, distressed names).",
       "reference": "Rosenbaum & Pearl, Ch. 1–2"
     },
@@ -250,10 +250,10 @@
       "type": "mc",
       "prompt": "'Stub period' arises in comps when:",
       "choices": [
-        "Multiples are seasonal under the assumptions used in standard practice",
-        "The valuation date doesn't align with a fiscal-year end (rough framing)",
-        "Companies have different industries, as broadly characterized in the literature",
-        "EBITDA is negative (in the framework typically presented in textbooks)"
+        "Multiples are seasonal, as broadly characterized in the literature",
+        "The valuation date doesn't align with a fiscal-year end (in practice)",
+        "Companies have different industries (alternative framing) (rough framing)",
+        "EBITDA is negative, as commonly framed in introductory treatments"
       ],
       "answer": 1,
       "explanation": "Stub-period math allocates interim performance proportionally to the valuation date.",
@@ -265,12 +265,12 @@
       "type": "mc",
       "prompt": "Which is NOT a standard 'as-of' issue in comps?",
       "choices": [
-        "Share count as of the most recent 10-Q/K",
-        "Net debt as of the most recent balance sheet",
-        "Market cap using the closing price on the valuation date",
-        "Revenue using a 5-year forward forecast at valuation date"
+        "Net debt as of the most recent balance sheet (in some treatments)",
+        "Revenue using a 5-year forward forecast at valuation date (rough framing)",
+        "Share count as of the most recent 10-Q/K (alternative framing)",
+        "Market cap using the closing price on the valuation date (in practice)"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Standard comps use trailing (LTM) and one-year-forward (NFY) figures — not 5-year forecasts.",
       "reference": "Rosenbaum & Pearl, Ch. 1–2"
     },
@@ -280,12 +280,12 @@
       "type": "mc",
       "prompt": "Why is EV/EBITDA capital-structure-neutral?",
       "choices": [
-        "Tax rates cancel out in the form most commonly presented in textbooks (in practice)",
         "EV includes both debt and equity, and EBITDA precedes interest expense",
         "Multiples are normalized — under the conventions used in most contexts",
-        "Both EV and EBITDA are zero in equilibrium (alternative framing) (rough framing)"
+        "Both EV and EBITDA are zero in equilibrium (alternative framing)",
+        "Tax rates cancel out in the form most commonly presented in textbooks"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "EV captures total enterprise; EBITDA precedes financing costs. Both numerator and denominator are debt/equity neutral.",
       "reference": "Rosenbaum & Pearl, Ch. 1–2"
     },
@@ -295,12 +295,12 @@
       "type": "mc",
       "prompt": "'Calendarization adjustment factor' for a Sept-30 fiscal year peer relative to a Dec-31 target uses:",
       "choices": [
-        "3/12 of current year + 9/12 of prior year (alternative framing) (in practice)",
-        "9/12 of current year + 3/12 of next year (in some treatments) (rough framing)",
-        "1/12, under the simplifying assumptions typically applied (per convention)",
-        "Half each (in the framework typically presented in textbooks) (one common view)"
+        "9/12 of current year + 3/12 of next year (in some treatments)",
+        "3/12 of current year + 9/12 of prior year (alternative framing)",
+        "1/12, under the simplifying assumptions typically applied (in practice)",
+        "Half each (in the framework typically presented in textbooks)"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "To shift a Sept-30 fiscal year to a Dec-31 basis, weight 9 months from the current period and 3 months from the next.",
       "reference": "Rosenbaum & Pearl, Ch. 1–2"
     },
@@ -310,12 +310,12 @@
       "type": "mc",
       "prompt": "'NTM' (Next Twelve Months) differs from NFY (Next Fiscal Year) because:",
       "choices": [
-        "NTM is exactly 12 months from valuation date (mixing current and next fiscal year), NFY is the next fiscal year as reported",
-        "They are identical, under the simplifying assumptions typically applied, as broadly characterized in the literature",
-        "NTM is always longer in the framing most often associated with the topic (alternative framing) (in practice)",
-        "NTM uses different accounting (in the framework typically presented in textbooks) (in some treatments) (rough framing)"
+        "NTM uses different accounting in the form most commonly presented in textbooks, subject to the usual qualifying assumptions",
+        "They are identical, under the simplifying assumptions typically applied (in the framework typically presented in textbooks)",
+        "NTM is always longer in the framing most often associated with the topic (as commonly cited across introductory references)",
+        "NTM is exactly 12 months from valuation date (mixing current and next fiscal year), NFY is the next fiscal year as reported"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "NTM rolls forward 12 months from today; NFY aligns to the company's fiscal year-end. Subtle but important.",
       "reference": "Rosenbaum & Pearl, Ch. 1–2"
     },
@@ -325,10 +325,10 @@
       "type": "mc",
       "prompt": "Which sector typically uses EV/Subscriber as a primary multiple?",
       "choices": [
-        "Industrial conglomerates — under the conventions used in most contexts",
-        "Cable, telecom, and select consumer-subscription businesses (in practice)",
-        "Asset managers, under the simplifying assumptions typically applied (rough framing)",
-        "Oil & gas (in the framework typically presented in textbooks) (per convention)"
+        "Asset managers (as commonly cited across introductory references)",
+        "Cable, telecom, and select consumer-subscription businesses",
+        "Industrial conglomerates, as broadly characterized in the literature",
+        "Oil & gas, under the simplifying assumptions typically applied"
       ],
       "answer": 1,
       "explanation": "Per-unit multiples (per sub, per room, per bed) anchor valuation where capacity is the primary value driver.",
@@ -340,12 +340,12 @@
       "type": "mc",
       "prompt": "Asset managers are best valued on:",
       "choices": [
-        "EV/EBITDA, under the simplifying assumptions typically applied (in practice)",
-        "P/E and % of AUM (Assets Under Management), with mix of fee streams (rough framing)",
-        "P/B (in the framework typically presented in textbooks) (per convention)",
-        "EV/Sales in the framing most often associated with the topic (one common view)"
+        "P/B in the framing most often associated with the topic (in practice)",
+        "EV/Sales (in the framework typically presented in textbooks) (rough framing)",
+        "EV/EBITDA, under the simplifying assumptions typically applied",
+        "P/E and % of AUM (Assets Under Management), with mix of fee streams"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "AM peers use P/E plus % of AUM, recognizing fee composition (management vs. performance fees).",
       "reference": "Rosenbaum & Pearl, Ch. 1–2"
     },
@@ -356,9 +356,9 @@
       "prompt": "REITs are typically valued on:",
       "choices": [
         "P/E, under the simplifying assumptions typically applied (in practice)",
-        "AFFO (Adjusted Funds from Operations) multiple, NAV, and cap rate (rough framing)",
-        "EV/Revenue (in the framework typically presented in textbooks) (per convention)",
-        "P/B in the framing most often associated with the topic (one common view)"
+        "AFFO (Adjusted Funds from Operations) multiple, NAV, and cap rate",
+        "P/B (in the framework typically presented in textbooks) (rough framing)",
+        "EV/Revenue in the framing most often associated with the topic"
       ],
       "answer": 1,
       "explanation": "Real estate metrics: FFO/AFFO multiples, NAV approach, and implied cap rates dominate REIT analysis.",
@@ -370,12 +370,12 @@
       "type": "mc",
       "prompt": "Why do bankers SCREEN comps on size?",
       "choices": [
+        "Size affects multiples — micro-caps often trade at a discount",
+        "SEC filing requirements, subject to the usual qualifying assumptions",
         "Smaller firms have higher betas, as broadly characterized in the literature",
-        "Size affects multiples — micro-caps often trade at a discount (in practice)",
-        "SEC filing requirements, as commonly framed in introductory treatments",
-        "Audit costs, under the simplifying assumptions typically applied (rough framing)"
+        "Audit costs, under the simplifying assumptions typically applied"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Micro/small-cap discount is empirically observed; comparing similarly-sized firms enhances signal-to-noise.",
       "reference": "Rosenbaum & Pearl, Ch. 1–2"
     },
@@ -385,10 +385,10 @@
       "type": "mc",
       "prompt": "Adjusted Market Cap concept in comps:",
       "choices": [
-        "Market cap × beta, under the simplifying assumptions typically applied (in practice)",
+        "Market cap × beta, under the simplifying assumptions typically applied (loose definition)",
         "Diluted market cap using treasury-stock method on options and as-if-converted on converts",
-        "Market cap minus debt in the framing most often associated with the topic (rough framing)",
-        "Tangible market cap (in the framework typically presented in textbooks) (per convention)"
+        "Market cap minus debt (in the framework typically presented in textbooks) (rough framing)",
+        "Tangible market cap in the framing most often associated with the topic (one common view)"
       ],
       "answer": 1,
       "explanation": "Diluted market cap should reflect option dilution (treasury stock method) and convertible securities (if-converted).",
@@ -400,12 +400,12 @@
       "type": "mc",
       "prompt": "Which adjustment to EBITDA is most often debated?",
       "choices": [
+        "Routine income tax, as commonly framed in introductory treatments",
         "Recurring rent expense addback, as broadly characterized in the literature",
-        "Stock-based compensation addback, subject to the usual qualifying assumptions",
-        "Routine D&A addback (as commonly cited across introductory references)",
-        "Routine income tax (in the framework typically presented in textbooks)"
+        "Routine D&A addback — under the conventions used in most contexts",
+        "Stock-based compensation addback (alternative framing) (in practice)"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "SBC addback is hotly debated — many practitioners include it as a real economic cost; others add it back for cash-flow analysis. Be consistent.",
       "reference": "Rosenbaum & Pearl, Ch. 1–2"
     },
@@ -415,10 +415,10 @@
       "type": "mc",
       "prompt": "Which is a TRUE statement about precedent transactions?",
       "choices": [
-        "They show what a market-clearing public minority investor will pay (in practice)",
+        "They show what a market-clearing public minority investor will pay",
         "They reveal what acquirers (strategic + financial) have paid for control",
         "They include only friendly deals, as broadly characterized in the literature",
-        "They are always tax-free — under the conventions used in most contexts"
+        "They are always tax-free under the assumptions used in standard practice"
       ],
       "answer": 1,
       "explanation": "Precedents reflect control transactions — premium and synergy expectations embedded.",
@@ -430,12 +430,12 @@
       "type": "mc",
       "prompt": "Operating-lease capitalization (legacy approach) added what to debt?",
       "choices": [
-        "Future minimum lease payments (often capitalized at 6x or 8x rent) (in practice)",
-        "Inventory, under the simplifying assumptions typically applied (rough framing)",
-        "Goodwill (in the framework typically presented in textbooks) (per convention)",
-        "Stock-based comp in the framing most often associated with the topic (one common view)"
+        "Inventory, under the simplifying assumptions typically applied",
+        "Goodwill in the framing most often associated with the topic",
+        "Stock-based comp (as commonly cited across introductory references)",
+        "Future minimum lease payments (often capitalized at 6x or 8x rent)"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Pre-ASC 842, analysts capitalized rent at a multiple as a debt-equivalent. Now leases sit on the balance sheet directly.",
       "reference": "Rosenbaum & Pearl, Ch. 1–2"
     },

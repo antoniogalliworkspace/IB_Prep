@@ -194,7 +194,7 @@
       userAnswer = picked ? parseInt(picked.dataset.index, 10) : null;
       correct = userAnswer === q.answer;
     } else {
-      const val = parseFloat(document.getElementById("q-input").value);
+      const val = parseUserNumber(document.getElementById("q-input").value);
       if (Number.isNaN(val) && !timedOut) return;
       userAnswer = val;
       const tol = q.tolerance ?? 0.01;
@@ -284,6 +284,54 @@
     state.session = null;
     showView("view-results");
     renderStats();
+  }
+
+  // ---------- Number parsing ----------
+  // iOS shows "," as the decimal separator in some locales (Italian, German,
+  // French, etc.). Accept both "," and "." and reasonable thousands
+  // separators so the user's locale never penalizes them.
+  function parseUserNumber(raw) {
+    if (raw == null) return NaN;
+    let s = String(raw).trim();
+    if (!s) return NaN;
+    // strip whitespace, currency, percent, common units
+    s = s.replace(/[\s$€£¥%]/g, "");
+    // preserve a leading sign
+    let sign = "";
+    if (s.startsWith("-") || s.startsWith("+")) {
+      sign = s[0] === "-" ? "-" : "";
+      s = s.slice(1);
+    }
+    const lastDot = s.lastIndexOf(".");
+    const lastComma = s.lastIndexOf(",");
+    let normalized;
+    if (lastDot >= 0 && lastComma >= 0) {
+      // Both separators present — the rightmost one is the decimal
+      if (lastComma > lastDot) {
+        // European: "1.234,56" → 1234.56
+        normalized = s.replace(/\./g, "").replace(",", ".");
+      } else {
+        // US: "1,234.56" → 1234.56
+        normalized = s.replace(/,/g, "");
+      }
+    } else if (lastComma >= 0) {
+      // Only commas. If a single comma followed by exactly 3 digits and the
+      // input has no other separators ("1,000"), treat as thousands.
+      // Otherwise treat the (last) comma as the decimal separator.
+      const afterLast = s.length - lastComma - 1;
+      const commaCount = (s.match(/,/g) || []).length;
+      if (afterLast === 3 && commaCount === 1 && /^\d+,\d{3}$/.test(s)) {
+        normalized = s.replace(/,/g, "");
+      } else {
+        normalized = s.slice(0, lastComma).replace(/,/g, "") + "." + s.slice(lastComma + 1);
+      }
+    } else {
+      normalized = s;
+    }
+    // strip any residual non-numeric characters
+    normalized = normalized.replace(/[^0-9.]/g, "");
+    const out = parseFloat(sign + normalized);
+    return out;
   }
 
   // ---------- Misc ----------
