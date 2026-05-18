@@ -1,0 +1,53 @@
+{
+  "topics": [
+    {
+      "id": "corporate-finance",
+      "name": "Corporate Finance",
+      "icon": "🏛",
+      "description": "Capital structure, WACC, cost of equity, working capital, and core financial-statement linkages.",
+      "gradient": "linear-gradient(135deg, rgba(94,140,255,0.30), rgba(74,214,196,0.20))"
+    },
+    {
+      "id": "valuation",
+      "name": "Valuation",
+      "icon": "💼",
+      "description": "Valuation methodologies, the football field, control premiums and minority discounts.",
+      "gradient": "linear-gradient(135deg, rgba(177,108,255,0.30), rgba(94,140,255,0.20))"
+    },
+    {
+      "id": "ma",
+      "name": "M&A",
+      "icon": "🤝",
+      "description": "Accretion/dilution, synergies, deal structures, defenses, and merger consequences.",
+      "gradient": "linear-gradient(135deg, rgba(255,138,76,0.25), rgba(177,108,255,0.20))"
+    },
+    {
+      "id": "dcf",
+      "name": "DCF",
+      "icon": "📈",
+      "description": "Free cash flow, terminal value, mid-year and stub-period conventions, sensitivity.",
+      "gradient": "linear-gradient(135deg, rgba(74,214,196,0.30), rgba(94,140,255,0.18))"
+    },
+    {
+      "id": "comps",
+      "name": "Comparables",
+      "icon": "📊",
+      "description": "Trading and precedent multiples, calendarization, EV bridge, normalization.",
+      "gradient": "linear-gradient(135deg, rgba(94,140,255,0.30), rgba(177,108,255,0.18))"
+    },
+    {
+      "id": "macro",
+      "name": "Macroeconomics",
+      "icon": "🌐",
+      "description": "Rates, inflation, yield curve, recession indicators, and central-bank policy frameworks.",
+      "gradient": "linear-gradient(135deg, rgba(255,210,90,0.25), rgba(255,138,76,0.20))"
+    },
+    {
+      "id": "math",
+      "name": "Math & Econometrics",
+      "icon": "🧮",
+      "description": "Mental math, NPV/IRR, bond math, probability, regression and t-statistics.",
+      "gradient": "linear-gradient(135deg, rgba(74,214,196,0.30), rgba(255,210,90,0.20))"
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "topic": "corporate-finance",
+  "questions": [
+    {
+      "id": "cf-001",
+      "difficulty": "easy",
+      "type": "mc",
+      "prompt": "Which of the following best defines a company's Weighted Average Cost of Capital (WACC)?",
+      "choices": [
+        "The required return on the firm's common equity only",
+        "The blended after-tax cost of all sources of capital, weighted by their market values",
+        "The after-tax interest expense divided by total debt",
+        "The implied return demanded by senior secured lenders"
+      ],
+      "answer": 1,
+      "explanation": "WACC = (E/V)·Re + (D/V)·Rd·(1−t). It is the blended after-tax cost across debt and equity, weighted by their respective market values in the capital structure.",
+      "reference": "Rosenbaum & Pearl, Ch. 3 — Discounted Cash Flow Analysis"
+    },
+    {
+      "id": "cf-002",
+      "difficulty": "easy",
+      "type": "mc",
+      "prompt": "Under CAPM, the cost of equity is calculated as:",
+      "choices": [
+        "Rf + β · (Rm − Rf)",
+        "Rf + (Rm − Rf) / β",
+        "Rm − β · Rf",
+        "Rf · β + Rm"
+      ],
+      "answer": 0,
+      "explanation": "CAPM: Re = Rf + β·ERP, where ERP = Rm − Rf. β captures systematic risk relative to the broad market.",
+      "reference": "Rosenbaum & Pearl, Ch. 3"
+    },
+    {
+      "id": "cf-003",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A firm has $400 of equity at a 10% cost of equity and $600 of debt at a 6% pre-tax cost. Tax rate is 25%. What is the WACC (in %, one decimal)?",
+      "answer": 6.7,
+      "tolerance": 0.1,
+      "unit": "%",
+      "explanation": "After-tax Kd = 6% · (1 − 0.25) = 4.5%. WACC = 0.4·10% + 0.6·4.5% = 4.0% + 2.7% = 6.7%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3"
+    },
+    {
+      "id": "cf-004",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "You are unlevering a peer's beta. Hamada's formula (no preferred, constant debt) gives unlevered beta as:",
+      "choices": [
+        "βU = βL · (1 + (1 − t) · D/E)",
+        "βU = βL / (1 + (1 − t) · D/E)",
+        "βU = βL / (1 + D/E)",
+        "βU = βL − (1 − t) · D/E"
+      ],
+      "answer": 1,
+      "explanation": "Unlevered (asset) beta strips out the effect of leverage: βU = βL / [1 + (1 − t)·(D/E)]. You re-lever using the target's capital structure.",
+      "reference": "Rosenbaum & Pearl, Ch. 3 — Calculating WACC"
+    },
+    {
+      "id": "cf-005",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Comparable's levered beta is 1.40 with D/E = 0.5 and tax rate 25%. What is its unlevered beta? (two decimals)",
+      "answer": 1.02,
+      "tolerance": 0.02,
+      "explanation": "βU = 1.40 / [1 + (1 − 0.25)·0.5] = 1.40 / 1.375 ≈ 1.018, round 1.02.",
+      "reference": "Rosenbaum & Pearl, Ch. 3"
+    },
+    {
+      "id": "cf-006",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Target capital structure is D/(D+E) = 30%, t = 25%, peer average unlevered beta = 0.90. Re-lever the beta for the target. (two decimals)",
+      "answer": 1.19,
+      "tolerance": 0.03,
+      "explanation": "D/E = 30/70 ≈ 0.4286. βL = βU · [1 + (1 − t)·(D/E)] = 0.90 · [1 + 0.75 · 0.4286] = 0.90 · 1.3214 ≈ 1.189.",
+      "reference": "Rosenbaum & Pearl, Ch. 3"
+    },
+    {
+      "id": "cf-007",
+      "difficulty": "easy",
+      "type": "mc",
+      "prompt": "Why is the cost of debt multiplied by (1 − t) in WACC?",
+      "choices": [
+        "To reflect default risk on debt",
+        "Because interest expense is tax-deductible, generating a tax shield",
+        "To convert nominal to real rates",
+        "To adjust for inflation"
+      ],
+      "answer": 1,
+      "explanation": "Interest is tax-deductible in most jurisdictions; the after-tax cost of debt captures the tax shield value to the firm.",
+      "reference": "Rosenbaum & Pearl, Ch. 3"
+    },
+    {
+      "id": "cf-008",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Which of the following items would NOT appear in the Net Working Capital line of an operating model?",
+      "choices": [
+        "Accounts Receivable",
+        "Inventory",
+        "Cash and cash equivalents",
+        "Accounts Payable"
+      ],
+      "answer": 2,
+      "explanation": "Operating NWC excludes cash and short-term debt. NWC = Current operating assets − current operating liabilities. Cash is treated separately (non-operating).",
+      "reference": "Rosenbaum & Pearl, Ch. 3 — Projecting Free Cash Flow"
+    },
+    {
+      "id": "cf-009",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "A $100 increase in depreciation, holding all else equal, will change cash flow by approximately (assume 25% tax rate):",
+      "choices": [
+        "+$25",
+        "+$75",
+        "−$25",
+        "0"
+      ],
+      "answer": 0,
+      "explanation": "Depreciation is a non-cash expense but reduces taxable income. Tax savings = $100 · 25% = $25. CFO rises by $25. Net income falls by $75 but depreciation is added back.",
+      "reference": "Rosenbaum & Pearl, Ch. 3"
+    },
+    {
+      "id": "cf-010",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "Which statement about Modigliani-Miller Proposition II (with taxes) is correct?",
+      "choices": [
+        "Cost of equity is independent of leverage",
+        "WACC declines monotonically with leverage until bankruptcy costs dominate",
+        "Cost of equity declines as leverage rises",
+        "Firm value is unchanged by capital structure choices"
+      ],
+      "answer": 1,
+      "explanation": "With taxes, debt's tax shield lowers WACC as leverage rises; in practice, financial distress and agency costs eventually offset the tax benefit (trade-off theory).",
+      "reference": "Rosenbaum & Pearl, Ch. 3 (background); Brealey/Myers"
+    },
+    {
+      "id": "cf-011",
+      "difficulty": "easy",
+      "type": "mc",
+      "prompt": "EBIT minus taxes (at the marginal rate), plus D&A, less CapEx, less Δ NWC equals:",
+      "choices": [
+        "Net Income",
+        "Free Cash Flow to Equity",
+        "Unlevered Free Cash Flow (FCFF)",
+        "EBITDA"
+      ],
+      "answer": 2,
+      "explanation": "UFCF = EBIT·(1 − t) + D&A − CapEx − ΔNWC. It represents cash available to all capital providers before financing decisions.",
+      "reference": "Rosenbaum & Pearl, Ch. 3"
+    },
+    {
+      "id": "cf-012",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "When linking the three statements, an increase in Accounts Receivable on the Balance Sheet corresponds to which Cash Flow item?",
+      "choices": [
+        "+ in operating cash flow",
+        "− in operating cash flow",
+        "+ in investing cash flow",
+        "+ in financing cash flow"
+      ],
+      "answer": 1,
+      "explanation": "Rising AR means revenue was booked but cash not yet collected; CFO declines by the change. It's a use of cash.",
+      "reference": "Rosenbaum & Pearl, Ch. 3 (Three-Statement Linkages)"
+    },
+    {
+      "id": "cf-013",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "A firm has EBIT of $200, D&A of $40, CapEx of $50, ΔNWC of $10, and a tax rate of 25%. What is unlevered FCF? (round to whole dollars)",
+      "answer": 130,
+      "tolerance": 1,
+      "unit": "$",
+      "explanation": "EBIT·(1−t) = 200·0.75 = 150. UFCF = 150 + 40 − 50 − 10 = 130.",
+      "reference": "Rosenbaum & Pearl, Ch. 3"
+    },
+    {
+      "id": "cf-014",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Which of the following is the most appropriate proxy for the risk-free rate when valuing a long-duration US-based business?",
+      "choices": [
+        "Fed Funds rate",
+        "3-month T-Bill yield",
+        "10-year US Treasury yield",
+        "30-year corporate AAA yield"
+      ],
+      "answer": 2,
+      "explanation": "Convention is to match the duration of the cash flows. For long-lived equity, the 10-year UST is the standard proxy. The 30-year is sometimes used for very long-duration assets, but the 10-year is the IB default.",
+      "reference": "Rosenbaum & Pearl, Ch. 3"
+    },
+    {
+      "id": "cf-015",
+      "difficulty": "easy",
+      "type": "mc",
+      "prompt": "Which of the following actions, holding operating performance constant, would MOST LIKELY change a company's enterprise value (ignoring the debt tax shield)?",
+      "choices": [
+        "Issuing new debt and using the proceeds to repurchase shares (leveraged recap)",
+        "Paying a one-time special dividend funded by cash on hand",
+        "Acquiring a competitor in an all-stock deal at a premium to its standalone EV",
+        "Repurchasing shares for cash on the balance sheet"
+      ],
+      "answer": 2,
+      "explanation": "Pure capital-structure or cash-distribution actions leave EV unchanged (ignoring the tax shield): a leveraged recap, special dividend, or cash buyback simply rotate equity into net debt by the same amount. An M&A deal at a premium adds the target's standalone EV plus the premium paid (goodwill), so the combined EV rises.",
+      "reference": "Rosenbaum & Pearl, Ch. 1 — Enterprise Value"
+    },
+    {
+      "id": "cf-016",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Compute equity value: EV = $1,200; total debt = $300; preferred = $50; minority interest = $20; cash = $80. (whole dollars)",
+      "answer": 910,
+      "tolerance": 1,
+      "unit": "$",
+      "explanation": "Equity = EV − debt − preferred − MI + cash = 1200 − 300 − 50 − 20 + 80 = 910.",
+      "reference": "Rosenbaum & Pearl, Ch. 1 — EV Bridge"
+    },
+    {
+      "id": "cf-017",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "Operating leases under ASC 842 / IFRS 16: which adjustment is now generally less necessary when calculating Enterprise Value?",
+      "choices": [
+        "Adding back the capitalized lease asset to debt",
+        "Removing lease expense from EBITDA",
+        "Both are no longer required since leases are now on-balance-sheet liabilities",
+        "Adjusting for the deferred tax associated with leases"
+      ],
+      "answer": 2,
+      "explanation": "Under the new standards, operating leases sit on the balance sheet as right-of-use assets and lease liabilities. Many practitioners therefore include lease liabilities directly in net debt and use reported EBITDA without an additional rent-capitalization adjustment — though approaches still vary, so be consistent across comps.",
+      "reference": "Rosenbaum & Pearl, Ch. 1 (post-ASC 842 update)"
+    },
+    {
+      "id": "cf-018",
+      "difficulty": "easy",
+      "type": "mc",
+      "prompt": "Which is the most direct measure of operating profitability before non-cash charges?",
+      "choices": [
+        "Gross Profit",
+        "EBIT",
+        "EBITDA",
+        "Net Income"
+      ],
+      "answer": 2,
+      "explanation": "EBITDA strips out D&A (non-cash) and is the workhorse profitability metric for IB analysis as it is capital-structure and depreciation-policy neutral.",
+      "reference": "Rosenbaum & Pearl, Ch. 1"
+    },
+    {
+      "id": "cf-019",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Diluted share count typically reflects:",
+      "choices": [
+        "Only common shares outstanding",
+        "Common + all options/warrants regardless of strike",
+        "Common + in-the-money options/warrants/convertibles (treasury stock or if-converted method)",
+        "Common + preferred shares converted at par"
+      ],
+      "answer": 2,
+      "explanation": "Diluted shares use the treasury stock method for ITM options/warrants and the if-converted method for convertible securities. Out-of-the-money instruments are excluded.",
+      "reference": "Rosenbaum & Pearl, Ch. 1"
+    },
+    {
+      "id": "cf-020",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "A company has 100m basic shares, share price $20, and 8m options outstanding at a $12 strike. Using the treasury stock method, what is the diluted share count (millions, one decimal)?",
+      "answer": 103.2,
+      "tolerance": 0.1,
+      "unit": "m",
+      "explanation": "Proceeds = 8 · $12 = $96m. Shares repurchased = 96 / 20 = 4.8m. Net new dilution = 8 − 4.8 = 3.2m. Diluted shares = 100 + 3.2 = 103.2m.",
+      "reference": "Rosenbaum & Pearl, Ch. 1 — Treasury Stock Method"
+    }
+  ]
+}

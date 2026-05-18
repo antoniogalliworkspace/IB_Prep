@@ -1,0 +1,218 @@
+{
+  "topic": "ma",
+  "questions": [
+    {
+      "id": "ma-001",
+      "difficulty": "easy",
+      "type": "mc",
+      "prompt": "An all-stock acquisition is most likely to be EPS-ACCRETIVE to the acquirer when:",
+      "choices": [
+        "Acquirer's P/E is HIGHER than the target's (after-tax cost of equity proxy)",
+        "Acquirer's P/E is LOWER than the target's",
+        "Both companies have the same P/E",
+        "The target has higher growth than the acquirer"
+      ],
+      "answer": 0,
+      "explanation": "Quick test: in a stock deal, accretion happens when acquirer P/E > target P/E (acquirer 'pays' with cheap currency for higher-yielding earnings). Reverse for dilution.",
+      "reference": "Rosenbaum & Pearl, Ch. 5–6 — Merger Consequences"
+    },
+    {
+      "id": "ma-002",
+      "difficulty": "easy",
+      "type": "mc",
+      "prompt": "An all-cash deal financed entirely with new debt is accretive when:",
+      "choices": [
+        "Target's earnings yield (1 / P/E) > after-tax cost of new debt",
+        "Acquirer's P/E < target's P/E",
+        "Target's growth > acquirer's growth",
+        "Debt-to-equity ratio is below 1.0"
+      ],
+      "answer": 0,
+      "explanation": "Compare the earnings the target adds to the after-tax interest cost: if target's earnings yield exceeds the after-tax cost of debt, the deal is accretive.",
+      "reference": "Rosenbaum & Pearl, Ch. 6"
+    },
+    {
+      "id": "ma-003",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Acquirer P/E = 20x; target P/E = 14x. Target net income = $50m. Deal 100% stock at the target's market value (no premium). Acquirer NI = $300m, shares = 100m. What is pro-forma EPS (no synergies, no premium)?",
+      "answer": 3.13,
+      "tolerance": 0.05,
+      "unit": "$",
+      "explanation": "Target equity value = 14 · 50 = $700m. Acquirer share price = EPS·P/E = $3.00·20 = $60. New shares issued = 700 / 60 ≈ 11.67m. PF NI = 300 + 50 = $350m. PF EPS = 350 / 111.67 ≈ $3.13. Vs $3.00 standalone → accretive (a stock deal where acquirer P/E > target P/E).",
+      "reference": "Rosenbaum & Pearl, Ch. 6"
+    },
+    {
+      "id": "ma-004",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Cost synergies are typically valued at:",
+      "choices": [
+        "Pre-tax run-rate, divided by acquirer's WACC",
+        "After-tax run-rate, capitalized at a discount rate (often WACC), with phase-in and one-time costs to achieve",
+        "After-tax run-rate, times forward P/E",
+        "Pre-tax run-rate, times the deal's EV/EBITDA multiple"
+      ],
+      "answer": 1,
+      "explanation": "Standard practice: take pre-tax run-rate cost synergies, tax-effect them, subtract one-time costs to achieve (e.g., severance, integration), apply a phase-in curve, then discount.",
+      "reference": "Rosenbaum & Pearl, Ch. 6"
+    },
+    {
+      "id": "ma-005",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Pre-tax cost synergies: $80m run-rate. Tax rate 25%. Capitalize at 9% WACC (perpetuity, no growth, no phase-in). Implied synergy value? ($m, whole)",
+      "answer": 667,
+      "tolerance": 5,
+      "unit": "$m",
+      "explanation": "After-tax synergies = 80 · 0.75 = $60m. PV (perpetuity) = 60 / 0.09 ≈ $666.7m.",
+      "reference": "Rosenbaum & Pearl, Ch. 6"
+    },
+    {
+      "id": "ma-006",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "A 'collar' in a stock-for-stock deal protects:",
+      "choices": [
+        "Acquirer from regulatory delay",
+        "Both sides against share-price volatility between announcement and close by adjusting the exchange ratio or value",
+        "Target shareholders from accepting non-voting stock",
+        "Banks providing M&A financing"
+      ],
+      "answer": 1,
+      "explanation": "A collar adjusts the deal's exchange ratio or implied price if the acquirer's stock moves outside a band, balancing risk between buyer and seller during the gap to close.",
+      "reference": "Rosenbaum & Pearl, Ch. 6"
+    },
+    {
+      "id": "ma-007",
+      "difficulty": "easy",
+      "type": "mc",
+      "prompt": "Which of the following is a TAKEOVER DEFENSE?",
+      "choices": [
+        "Tender offer",
+        "Poison pill (shareholder rights plan)",
+        "Bear hug",
+        "Toehold purchase"
+      ],
+      "answer": 1,
+      "explanation": "A poison pill issues rights that dilute a hostile bidder once a threshold ownership is breached, making takeover prohibitively expensive without board approval.",
+      "reference": "Rosenbaum & Pearl, Ch. 5"
+    },
+    {
+      "id": "ma-008",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "A 'staggered board' defense works because:",
+      "choices": [
+        "It requires unanimous shareholder approval to remove directors",
+        "Only a fraction of directors are up for election each year, so a hostile bidder cannot replace the board in a single proxy fight",
+        "Directors have lifetime appointments",
+        "It triggers regulatory review"
+      ],
+      "answer": 1,
+      "explanation": "With a staggered (classified) board, only ~1/3 of seats are up annually, forcing a hostile bidder to wait two proxy cycles to gain control — strong defense, often combined with a pill.",
+      "reference": "Rosenbaum & Pearl, Ch. 5"
+    },
+    {
+      "id": "ma-009",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "In a 338(h)(10) election (or 336(e) for some structures), the BUYER gets:",
+      "choices": [
+        "A stepped-up tax basis in target assets and amortization of goodwill for tax purposes",
+        "Lower legal fees",
+        "Reduced regulatory review",
+        "No NOL carryforwards"
+      ],
+      "answer": 0,
+      "explanation": "A 338(h)(10) treats a stock acquisition as an asset deal for tax purposes, giving the buyer a stepped-up basis and amortizable goodwill, valuable for cash-generative targets.",
+      "reference": "Rosenbaum & Pearl, Ch. 5–6 (tax considerations)"
+    },
+    {
+      "id": "ma-010",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "A 'go-shop' provision in a merger agreement:",
+      "choices": [
+        "Bars the target from soliciting competing bids",
+        "Allows the target to actively solicit superior proposals for a defined period after signing",
+        "Requires the target to break the deal if a better offer arrives",
+        "Triggers an automatic auction"
+      ],
+      "answer": 1,
+      "explanation": "A go-shop permits active solicitation of competing bids during a specified window (often 30–60 days), typically with a reduced break-up fee for the initial buyer if a superior proposal wins.",
+      "reference": "Rosenbaum & Pearl, Ch. 5"
+    },
+    {
+      "id": "ma-011",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Goodwill in M&A is created when:",
+      "choices": [
+        "Purchase price exceeds the fair value of identifiable net assets acquired",
+        "Acquirer pays exactly book value",
+        "Target's revenue exceeds acquirer's",
+        "There is no premium paid"
+      ],
+      "answer": 0,
+      "explanation": "Goodwill = Purchase Price − Fair Value of Identifiable Net Assets (after write-up of identifiable intangibles like brand, customer relationships, IP).",
+      "reference": "Rosenbaum & Pearl, Ch. 6"
+    },
+    {
+      "id": "ma-012",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Purchase price $1,000. Target book value of equity $400, of which $250 is allocated to identifiable intangibles written up by $100. No other write-ups. Compute goodwill. ($)",
+      "answer": 500,
+      "tolerance": 5,
+      "unit": "$",
+      "explanation": "Fair value of identifiable net assets = 400 (book) + 100 (intangibles write-up) = 500. Goodwill = 1,000 − 500 = 500.",
+      "reference": "Rosenbaum & Pearl, Ch. 6"
+    },
+    {
+      "id": "ma-013",
+      "difficulty": "easy",
+      "type": "mc",
+      "prompt": "Synergies are most credibly valued by:",
+      "choices": [
+        "Management's announced figures, accepted at face value",
+        "Bottom-up build-up by line item, with phase-in and tax-effecting, then discounting",
+        "Multiplying announced synergies by the deal's EV/EBITDA multiple",
+        "Adding to revenue without offsetting costs"
+      ],
+      "answer": 1,
+      "explanation": "Rigorous synergy modeling builds bottom-up cost reductions, applies a realistic phase-in (e.g., 50%/75%/100%), subtracts one-time costs, and discounts at a relevant rate.",
+      "reference": "Rosenbaum & Pearl, Ch. 6"
+    },
+    {
+      "id": "ma-014",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "In a 'reverse Morris Trust' transaction, the spin-off is often combined with a merger to:",
+      "choices": [
+        "Avoid antitrust review entirely",
+        "Achieve a tax-free disposition of a non-core asset to another public acquirer",
+        "Eliminate goodwill",
+        "Bypass shareholder approval"
+      ],
+      "answer": 1,
+      "explanation": "Reverse Morris Trust allows a parent to spin off a subsidiary and merge it with another public buyer on a tax-free basis to shareholders, provided the parent's shareholders end up owning >50% of the combined entity and other Section 355 requirements are met.",
+      "reference": "Rosenbaum & Pearl, Ch. 5"
+    },
+    {
+      "id": "ma-015",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Which of the following typically REDUCES accretion in a cash deal?",
+      "choices": [
+        "Higher synergies",
+        "Lower interest rate on acquisition debt",
+        "Increase in foregone interest income on cash used (opportunity cost)",
+        "Lower target P/E"
+      ],
+      "answer": 2,
+      "explanation": "If the acquirer uses balance-sheet cash, you must subtract the foregone after-tax interest income that cash was earning — a hidden 'cost' of the deal in the accretion/dilution model.",
+      "reference": "Rosenbaum & Pearl, Ch. 6"
+    }
+  ]
+}

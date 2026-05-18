@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no" />
+  <meta name="theme-color" content="#0a0e27" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="IB Prep" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="description" content="Investment Banking Interview Prep — Corporate Finance, Valuation, M&A, DCF, Comps, Macro, Math." />
+
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/icon-180.png" />
+  <link rel="icon" type="image/png" href="icons/icon-192.png" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <title>IB Prep — Investment Banking Interview Practice</title>
+</head>
+<body>
+  <div class="bg-gradient" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-3" aria-hidden="true"></div>
+
+  <main id="app" class="app">
+    <!-- Home screen -->
+    <section id="view-home" class="view active">
+      <header class="hero">
+        <div class="hero-eyebrow">Investment Banking Prep</div>
+        <h1 class="hero-title">Master the Interview.</h1>
+        <p class="hero-sub">Rigorous practice across the core technicals: Corporate Finance, Valuation, M&amp;A, DCF, Comps, Macro &amp; Quant. Curriculum aligned with Rosenbaum &amp; Pearl.</p>
+        <div class="hero-stats">
+          <div class="glass stat-card">
+            <span class="stat-label">Questions</span>
+            <span class="stat-value" id="stat-total">—</span>
+          </div>
+          <div class="glass stat-card">
+            <span class="stat-label">Answered</span>
+            <span class="stat-value" id="stat-answered">0</span>
+          </div>
+          <div class="glass stat-card">
+            <span class="stat-label">Accuracy</span>
+            <span class="stat-value" id="stat-accuracy">—</span>
+          </div>
+        </div>
+      </header>
+
+      <section class="section">
+        <h2 class="section-title">Topics</h2>
+        <div id="topic-grid" class="topic-grid"></div>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title">Quick Start</h2>
+        <div class="quick-actions">
+          <button class="glass action-btn" data-action="mixed">
+            <span class="action-icon">⚡</span>
+            <span class="action-label">Mixed Drill</span>
+            <span class="action-sub">10 random questions</span>
+          </button>
+          <button class="glass action-btn" data-action="hard">
+            <span class="action-icon">🎯</span>
+            <span class="action-label">Hard Mode</span>
+            <span class="action-sub">Advanced only</span>
+          </button>
+          <button class="glass action-btn" data-action="reset">
+            <span class="action-icon">↺</span>
+            <span class="action-label">Reset Progress</span>
+            <span class="action-sub">Clear stats</span>
+          </button>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <p>Aligned with <em>Investment Banking: Valuation, LBOs, M&amp;A, and IPOs</em> (Rosenbaum &amp; Pearl).</p>
+        <p class="footer-tip">Tap <strong>Share → Add to Home Screen</strong> on iPhone to install.</p>
+      </footer>
+    </section>
+
+    <!-- Topic detail / mode select -->
+    <section id="view-topic" class="view">
+      <header class="topic-header">
+        <button class="glass back-btn" data-back>‹ Back</button>
+        <h1 id="topic-title" class="topic-page-title">—</h1>
+        <p id="topic-description" class="topic-page-sub">—</p>
+      </header>
+      <div class="mode-grid">
+        <button class="glass mode-card" data-mode="practice">
+          <span class="mode-icon">📚</span>
+          <span class="mode-name">Practice</span>
+          <span class="mode-desc">Untimed. Instant explanations.</span>
+        </button>
+        <button class="glass mode-card" data-mode="timed">
+          <span class="mode-icon">⏱</span>
+          <span class="mode-name">Timed</span>
+          <span class="mode-desc">90 seconds per question.</span>
+        </button>
+        <button class="glass mode-card" data-mode="exam">
+          <span class="mode-icon">🎓</span>
+          <span class="mode-name">Exam</span>
+          <span class="mode-desc">10 questions, scored at end.</span>
+        </button>
+      </div>
+      <div class="difficulty-row">
+        <button class="glass diff-chip active" data-diff="all">All</button>
+        <button class="glass diff-chip" data-diff="easy">Easy</button>
+        <button class="glass diff-chip" data-diff="medium">Medium</button>
+        <button class="glass diff-chip" data-diff="hard">Hard</button>
+      </div>
+    </section>
+
+    <!-- Question view -->
+    <section id="view-question" class="view">
+      <header class="q-header">
+        <button class="glass back-btn" data-back>‹ Exit</button>
+        <div class="q-progress">
+          <span id="q-counter">1 / 10</span>
+          <div class="q-bar"><div id="q-bar-fill" class="q-bar-fill"></div></div>
+        </div>
+        <div id="q-timer" class="glass q-timer">—</div>
+      </header>
+
+      <article class="q-card glass">
+        <div class="q-meta">
+          <span id="q-topic" class="q-chip">—</span>
+          <span id="q-difficulty" class="q-chip">—</span>
+        </div>
+        <h2 id="q-prompt" class="q-prompt">Loading…</h2>
+        <div id="q-options" class="q-options"></div>
+        <div id="q-input-wrap" class="q-input-wrap" style="display:none">
+          <input id="q-input" inputmode="decimal" autocomplete="off" placeholder="Your answer" class="q-input" />
+        </div>
+        <div id="q-feedback" class="q-feedback" hidden>
+          <div id="q-verdict" class="q-verdict"></div>
+          <div id="q-explanation" class="q-explanation"></div>
+          <div id="q-reference" class="q-reference"></div>
+        </div>
+      </article>
+
+      <div class="q-actions">
+        <button id="btn-submit" class="glass primary-btn">Submit</button>
+        <button id="btn-next" class="glass primary-btn" hidden>Next ›</button>
+      </div>
+    </section>
+
+    <!-- Results -->
+    <section id="view-results" class="view">
+      <header class="results-header">
+        <h1>Session complete</h1>
+        <p id="results-sub">—</p>
+      </header>
+      <div class="results-stats">
+        <div class="glass big-stat">
+          <span class="big-label">Score</span>
+          <span id="res-score" class="big-value">—</span>
+        </div>
+        <div class="glass big-stat">
+          <span class="big-label">Accuracy</span>
+          <span id="res-acc" class="big-value">—</span>
+        </div>
+        <div class="glass big-stat">
+          <span class="big-label">Time</span>
+          <span id="res-time" class="big-value">—</span>
+        </div>
+      </div>
+      <div id="res-breakdown" class="res-breakdown"></div>
+      <div class="results-actions">
+        <button class="glass primary-btn" data-action="retry">Try Again</button>
+        <button class="glass primary-btn" data-back>Home</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/data-loader.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('service-worker.js').catch(() => {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,200 @@
+{
+  "topic": "math",
+  "questions": [
+    {
+      "id": "mt-001",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Mental math: 17 × 23 = ?",
+      "answer": 391,
+      "tolerance": 0,
+      "explanation": "17 × 23 = 17 × (20 + 3) = 340 + 51 = 391.",
+      "reference": "Mental math"
+    },
+    {
+      "id": "mt-002",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Rule of 72: at 6% annual compounded return, approximately how many years to double?",
+      "answer": 12,
+      "tolerance": 0.5,
+      "explanation": "Rule of 72: years to double ≈ 72 / rate(%). 72 / 6 = 12.",
+      "reference": "Rule of 72"
+    },
+    {
+      "id": "mt-003",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Present value of $1,000 received in 5 years, discount rate 8% (annual compounding). Round to nearest dollar.",
+      "answer": 681,
+      "tolerance": 2,
+      "unit": "$",
+      "explanation": "PV = 1,000 / 1.08^5 = 1,000 / 1.4693 ≈ 680.6.",
+      "reference": "TVM"
+    },
+    {
+      "id": "mt-004",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Compute IRR (to nearest whole %): Pay $1,000 today, receive $1,331 in exactly 3 years (single cash inflow).",
+      "answer": 10,
+      "tolerance": 0.5,
+      "unit": "%",
+      "explanation": "1,331 / 1,000 = 1.331 = 1.10^3. IRR = 10%.",
+      "reference": "IRR for single cash flow"
+    },
+    {
+      "id": "mt-005",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "NPV: Invest $500 today, receive $200, $250, $300 at the end of years 1, 2, 3. Discount rate 10%. NPV (whole $)?",
+      "answer": 114,
+      "tolerance": 3,
+      "unit": "$",
+      "explanation": "PV inflows = 200/1.1 + 250/1.21 + 300/1.331 ≈ 181.82 + 206.61 + 225.39 ≈ 613.82. NPV = 613.82 − 500 ≈ $113.8.",
+      "reference": "NPV"
+    },
+    {
+      "id": "mt-006",
+      "difficulty": "easy",
+      "type": "mc",
+      "prompt": "Bond price and yield move:",
+      "choices": [
+        "In the same direction",
+        "In opposite directions",
+        "Independently",
+        "Only on coupon dates"
+      ],
+      "answer": 1,
+      "explanation": "Prices and yields move inversely. As yields rise, the PV of fixed coupons falls; as yields fall, bond prices rise.",
+      "reference": "Bond math"
+    },
+    {
+      "id": "mt-007",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Duration measures:",
+      "choices": [
+        "Time to maturity exactly",
+        "The weighted-average time to receive a bond's cash flows; a first-order measure of price sensitivity to yield changes",
+        "Default probability",
+        "Coupon rate"
+      ],
+      "answer": 1,
+      "explanation": "Macaulay duration = weighted-average time to cash flows. Modified duration = Macaulay / (1 + y). %ΔP ≈ −ModDur · Δy (in decimal).",
+      "reference": "Fixed income duration"
+    },
+    {
+      "id": "mt-008",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "A bond with modified duration 7.0 sees yields rise by 50bps. Approximate % price change (first-order)?",
+      "answer": -3.5,
+      "tolerance": 0.1,
+      "unit": "%",
+      "explanation": "%ΔP ≈ −ModDur · Δy = −7.0 · 0.005 = −0.035 = −3.5%. Convexity would slightly reduce the drawdown.",
+      "reference": "Duration approximation"
+    },
+    {
+      "id": "mt-009",
+      "difficulty": "easy",
+      "type": "mc",
+      "prompt": "In OLS regression, the slope coefficient b measures:",
+      "choices": [
+        "Variance of the residuals",
+        "Expected change in Y per one-unit change in X, holding other regressors fixed",
+        "Sum of squared errors",
+        "Correlation coefficient"
+      ],
+      "answer": 1,
+      "explanation": "b is the marginal effect of X on Y in the conditional mean: ∂E[Y|X]/∂X.",
+      "reference": "Econometrics fundamentals"
+    },
+    {
+      "id": "mt-010",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "A t-statistic of 2.5 with 100 observations and one regressor is:",
+      "choices": [
+        "Statistically insignificant at 5%",
+        "Significant at 5% but not 1%",
+        "Significant at 5%; close to significant at 1% (critical ≈ 2.63)",
+        "Always significant at 1%"
+      ],
+      "answer": 2,
+      "explanation": "Two-sided 5% critical ≈ 1.96; 1% critical ≈ 2.58 (for large samples). t=2.5 clears 5% but narrowly misses 1% on a two-sided test.",
+      "reference": "Hypothesis testing"
+    },
+    {
+      "id": "mt-011",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "R-squared of 0.85 means:",
+      "choices": [
+        "Correlation coefficient is 0.85",
+        "85% of the variation in Y is explained by the model's regressors (in-sample)",
+        "Model predicts Y with 85% accuracy out of sample",
+        "85% of residuals are normally distributed"
+      ],
+      "answer": 1,
+      "explanation": "R² is the share of in-sample variance of Y explained by the model: 1 − SSR/SST.",
+      "reference": "Econometrics"
+    },
+    {
+      "id": "mt-012",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "Heteroskedasticity in OLS residuals causes:",
+      "choices": [
+        "Biased coefficient estimates",
+        "Inefficient estimates; standard errors are biased — use robust (White) standard errors",
+        "Always biased R²",
+        "Failure of the central limit theorem"
+      ],
+      "answer": 1,
+      "explanation": "OLS β remains unbiased under heteroskedasticity, but SEs are wrong. Use heteroskedasticity-consistent SEs (e.g., HC1, HC3) for valid inference.",
+      "reference": "Econometrics inference"
+    },
+    {
+      "id": "mt-013",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "If a stock has annual volatility 24%, daily volatility ≈ (√252 trading days) — round to 1 decimal %.",
+      "answer": 1.5,
+      "tolerance": 0.1,
+      "unit": "%",
+      "explanation": "σ_daily = σ_annual / √252 = 24% / 15.87 ≈ 1.51%.",
+      "reference": "Volatility scaling"
+    },
+    {
+      "id": "mt-014",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "A portfolio is 60% in an asset with σ = 20% and 40% in an asset with σ = 30%; correlation = 0.5. Portfolio volatility is approximately:",
+      "choices": [
+        "16.0%",
+        "20.8%",
+        "26.0%",
+        "30.0%"
+      ],
+      "answer": 1,
+      "explanation": "σ²_p = 0.6²·0.04 + 0.4²·0.09 + 2·0.6·0.4·0.5·0.2·0.3 = 0.0144 + 0.0144 + 0.0144 = 0.0432. σ_p = √0.0432 ≈ 20.8%.",
+      "reference": "Portfolio variance"
+    },
+    {
+      "id": "mt-015",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "A simple linear regression of monthly stock returns on market returns gives β = 1.2 with standard error 0.30. The 95% CI is approximately:",
+      "choices": [
+        "[0.60, 1.80]",
+        "[0.90, 1.50]",
+        "[1.10, 1.30]",
+        "[0.00, 2.40]"
+      ],
+      "answer": 0,
+      "explanation": "95% CI ≈ β ± 1.96·SE = 1.2 ± 0.588 → [0.61, 1.79], i.e., [0.60, 1.80].",
+      "reference": "Inference on β"
+    }
+  ]
+}

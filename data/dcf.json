@@ -1,0 +1,213 @@
+{
+  "topic": "dcf",
+  "questions": [
+    {
+      "id": "dcf-001",
+      "difficulty": "easy",
+      "type": "mc",
+      "prompt": "Which cash flow stream should be discounted at WACC?",
+      "choices": [
+        "Free Cash Flow to Equity",
+        "Unlevered Free Cash Flow (FCFF)",
+        "Net Income",
+        "Dividends"
+      ],
+      "answer": 1,
+      "explanation": "FCFF (cash flow to all capital providers) is discounted at WACC, yielding Enterprise Value. FCFE is discounted at cost of equity to yield equity value.",
+      "reference": "Rosenbaum & Pearl, Ch. 3"
+    },
+    {
+      "id": "dcf-002",
+      "difficulty": "easy",
+      "type": "mc",
+      "prompt": "Gordon Growth terminal value formula:",
+      "choices": [
+        "TV = FCFn · (1 + g) / WACC",
+        "TV = FCFn+1 / (WACC − g)",
+        "TV = FCFn · WACC / g",
+        "TV = FCFn / WACC"
+      ],
+      "answer": 1,
+      "explanation": "TV at end of forecast = FCF in first year of terminal phase / (WACC − g). Make sure to use FCFn+1, not FCFn.",
+      "reference": "Rosenbaum & Pearl, Ch. 3 — Terminal Value"
+    },
+    {
+      "id": "dcf-003",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "FCF in year 5 = $120. Long-term growth g = 2.5%, WACC = 9%. Compute the Gordon-growth terminal value at end of year 5 ($ whole).",
+      "answer": 1892,
+      "tolerance": 10,
+      "unit": "$",
+      "explanation": "TV5 = 120 · 1.025 / (0.09 − 0.025) = 123 / 0.065 ≈ 1,892.",
+      "reference": "Rosenbaum & Pearl, Ch. 3"
+    },
+    {
+      "id": "dcf-004",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Exit Multiple Method terminal value uses:",
+      "choices": [
+        "FCFn · (1 + g) / WACC",
+        "EBITDA in the final forecast year × an EV/EBITDA exit multiple",
+        "Net income × forward P/E",
+        "Book value × P/B"
+      ],
+      "answer": 1,
+      "explanation": "Exit multiple TV = Terminal-year EBITDA × selected exit multiple, typically benchmarked to current trading or transaction multiples for the sector.",
+      "reference": "Rosenbaum & Pearl, Ch. 3"
+    },
+    {
+      "id": "dcf-005",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "5-year FCFs: $100, $110, $120, $130, $140. Terminal value at end of year 5 = $2,000. WACC = 10%. Compute Enterprise Value at t=0 (end-of-year discounting). ($ whole)",
+      "answer": 1690,
+      "tolerance": 10,
+      "unit": "$",
+      "explanation": "PV of FCFs: 100/1.1 + 110/1.21 + 120/1.331 + 130/1.4641 + 140/1.61051 ≈ 90.9 + 90.9 + 90.2 + 88.8 + 86.9 ≈ 447.7. PV of TV: 2000/1.61051 ≈ 1,241.8. EV ≈ 1,689 ≈ 1,690.",
+      "reference": "Rosenbaum & Pearl, Ch. 3"
+    },
+    {
+      "id": "dcf-006",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Mid-year convention assumes:",
+      "choices": [
+        "Cash flows arrive at year-end",
+        "Cash flows arrive evenly across the year, approximated by mid-year discounting",
+        "Cash flows are received only in Q1",
+        "All cash flows occur at t=0"
+      ],
+      "answer": 1,
+      "explanation": "Mid-year convention discounts each year's cash flow by t − 0.5 instead of t. This more accurately reflects cash arriving throughout the year and raises PV vs end-of-year.",
+      "reference": "Rosenbaum & Pearl, Ch. 3"
+    },
+    {
+      "id": "dcf-007",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "A 'stub period' DCF: valuation date is mid-June, fiscal year ends Dec 31. What fraction of year 1 cash flow remains to be discounted using mid-year convention (assume Jun 15)? (two decimals)",
+      "answer": 0.54,
+      "tolerance": 0.02,
+      "explanation": "From Jun 15 to Dec 31 is ~199 days / 365 ≈ 0.545. The first year is the stub. Subsequent years' discount exponents are stub + 1, stub + 2, etc. — and under mid-year, subtract 0.5 of the remaining year length.",
+      "reference": "Rosenbaum & Pearl, Ch. 3 — Stub Period"
+    },
+    {
+      "id": "dcf-008",
+      "difficulty": "easy",
+      "type": "mc",
+      "prompt": "In a DCF, raising WACC will most likely:",
+      "choices": [
+        "Increase EV",
+        "Decrease EV",
+        "Have no effect on EV",
+        "Increase only the terminal value"
+      ],
+      "answer": 1,
+      "explanation": "Higher discount rate → smaller PVs of FCF and terminal value → lower EV.",
+      "reference": "Rosenbaum & Pearl, Ch. 3"
+    },
+    {
+      "id": "dcf-009",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Which constraint should always hold for the terminal growth rate g in a perpetual DCF?",
+      "choices": [
+        "g must equal WACC",
+        "g must be less than WACC and not exceed long-term GDP / inflation expectations",
+        "g must exceed WACC",
+        "g must be zero"
+      ],
+      "answer": 1,
+      "explanation": "g < WACC is mathematically required; economically, g should not exceed long-run nominal GDP growth, otherwise the company would eventually exceed the size of the economy.",
+      "reference": "Rosenbaum & Pearl, Ch. 3"
+    },
+    {
+      "id": "dcf-010",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "Terminal value typically represents what % of total DCF enterprise value?",
+      "choices": [
+        "10–20%",
+        "30–50%",
+        "60–80% (commonly even higher for growth businesses)",
+        "Less than 5%"
+      ],
+      "answer": 2,
+      "explanation": "Terminal value typically accounts for the majority of DCF EV — often 70–80%+ — which is why TV assumptions warrant heavy sensitivity testing.",
+      "reference": "Rosenbaum & Pearl, Ch. 3"
+    },
+    {
+      "id": "dcf-011",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "To convert Enterprise Value from a DCF into equity value per share, you should:",
+      "choices": [
+        "Subtract debt, subtract preferred, subtract minority interest, add cash, then divide by diluted shares",
+        "Subtract debt, divide by basic shares",
+        "Add debt, subtract cash, divide by diluted shares",
+        "Multiply EV by tax rate"
+      ],
+      "answer": 0,
+      "explanation": "Equity Value = EV − Total Debt − Preferred − Minority Interest + Cash & Equivalents. Then divide by diluted shares for value per share.",
+      "reference": "Rosenbaum & Pearl, Ch. 3"
+    },
+    {
+      "id": "dcf-012",
+      "difficulty": "easy",
+      "type": "mc",
+      "prompt": "Why is depreciation added back when computing unlevered FCF?",
+      "choices": [
+        "It's a real cash outflow that must be reversed",
+        "It's a non-cash expense that reduced EBIT but did not consume cash",
+        "It's tax-deductible",
+        "It only applies to equity holders"
+      ],
+      "answer": 1,
+      "explanation": "D&A reduces taxable income (creating a real tax-shield benefit) but doesn't consume cash, so it's added back after taxing EBIT.",
+      "reference": "Rosenbaum & Pearl, Ch. 3"
+    },
+    {
+      "id": "dcf-013",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Two-stage DCF check: Year-1 FCF $100, growing 8% for years 1–5 then 2.5% perpetually. WACC = 9%. What's the implied EV today? ($ whole)",
+      "answer": 1845,
+      "tolerance": 30,
+      "unit": "$",
+      "explanation": "Years 1–5 FCF: 100, 108, 116.64, 125.97, 136.05. PVs at 9%: 91.7 + 90.9 + 90.1 + 89.2 + 88.4 ≈ 450.3. Year-6 FCF = 136.05 · 1.025 = 139.45. TV5 = 139.45 / (0.09 − 0.025) ≈ 2,145.4. PV of TV = 2,145.4 / 1.09^5 ≈ 1,394.4. EV ≈ 1,845.",
+      "reference": "Rosenbaum & Pearl, Ch. 3"
+    },
+    {
+      "id": "dcf-014",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Sensitivity tables in a DCF most commonly flex which two variables?",
+      "choices": [
+        "Tax rate and revenue growth",
+        "WACC and terminal growth (or exit multiple)",
+        "Capex and D&A",
+        "Working capital and EBIT margin"
+      ],
+      "answer": 1,
+      "explanation": "WACC × g (or WACC × exit multiple) is the canonical sensitivity grid because terminal value dominates and is most sensitive to those two assumptions.",
+      "reference": "Rosenbaum & Pearl, Ch. 3"
+    },
+    {
+      "id": "dcf-015",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "An 'unlevered' DCF is preferred over a levered DCF (FCFE) in most IB contexts because:",
+      "choices": [
+        "FCFE is illegal",
+        "Unlevered DCF separates operating performance from capital-structure choices, which can change over the forecast",
+        "FCFE produces higher valuations",
+        "Unlevered DCF does not require WACC"
+      ],
+      "answer": 1,
+      "explanation": "Unlevered DCF values the operating business independent of financing, then bridges to equity. Levered DCFs require modeling future financing in detail and are sensitive to capital-structure assumptions.",
+      "reference": "Rosenbaum & Pearl, Ch. 3"
+    }
+  ]
+}

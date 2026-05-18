@@ -1,0 +1,230 @@
+{
+  "topic": "macro",
+  "questions": [
+    {
+      "id": "ma-m-001",
+      "difficulty": "easy",
+      "type": "mc",
+      "prompt": "An INVERTED yield curve (short rates > long rates) is historically associated with:",
+      "choices": [
+        "Imminent expansion",
+        "Elevated probability of recession 6–18 months forward",
+        "Hyperinflation",
+        "Currency devaluation"
+      ],
+      "answer": 1,
+      "explanation": "Curve inversion has preceded most US recessions since 1970. The 10Y–2Y and 10Y–3M spreads are the most-watched signals. Mechanism: tight Fed policy + weakening long-term growth/inflation expectations.",
+      "reference": "Macroeconomic indicators"
+    },
+    {
+      "id": "ma-m-002",
+      "difficulty": "easy",
+      "type": "mc",
+      "prompt": "The Fed's DUAL MANDATE is:",
+      "choices": [
+        "Price stability and maximum employment",
+        "Currency stability and trade balance",
+        "GDP growth and tax revenue",
+        "Bank profitability and stock market returns"
+      ],
+      "answer": 0,
+      "explanation": "Federal Reserve Act mandate: maximum employment and price stability (2% inflation target).",
+      "reference": "Federal Reserve framework"
+    },
+    {
+      "id": "ma-m-003",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Which inflation measure does the Fed PRIMARILY target?",
+      "choices": [
+        "Headline CPI",
+        "Core PCE (Personal Consumption Expenditures, ex food & energy)",
+        "PPI",
+        "GDP deflator"
+      ],
+      "answer": 1,
+      "explanation": "The Fed's preferred gauge is core PCE due to its broader weighting methodology and lower food/energy volatility. Headline PCE is the formal 2% target reference.",
+      "reference": "Fed policy framework"
+    },
+    {
+      "id": "ma-m-004",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "When the Fed engages in QUANTITATIVE TIGHTENING (QT), it:",
+      "choices": [
+        "Buys long-duration Treasuries",
+        "Cuts the discount rate",
+        "Allows assets on its balance sheet to roll off, draining reserves from the banking system",
+        "Issues new currency"
+      ],
+      "answer": 2,
+      "explanation": "QT reduces the Fed's balance sheet by letting maturing securities roll off (or, less commonly, by outright sales), tightening liquidity in the financial system.",
+      "reference": "Fed balance-sheet operations"
+    },
+    {
+      "id": "ma-m-005",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "Real interest rate ≈ Nominal rate − Inflation. If nominal Fed Funds is 5.25% and core PCE is running 3.0%, the REAL policy rate is approximately:",
+      "choices": [
+        "2.25%",
+        "0%",
+        "8.25%",
+        "Negative 3%"
+      ],
+      "answer": 0,
+      "explanation": "5.25% − 3.0% ≈ 2.25%. A positive real rate above the neutral rate (often estimated 0.5–1%) indicates restrictive policy.",
+      "reference": "Macro fundamentals"
+    },
+    {
+      "id": "ma-m-006",
+      "difficulty": "easy",
+      "type": "mc",
+      "prompt": "When the dollar STRENGTHENS materially, US large-cap multinationals typically experience:",
+      "choices": [
+        "Tailwinds to reported revenue from foreign segments",
+        "Headwinds: foreign revenue translates into fewer USD",
+        "No impact",
+        "Higher US tax rates"
+      ],
+      "answer": 1,
+      "explanation": "Foreign revenue translated at a stronger USD shrinks reported USD revenue and earnings. Roughly 40%+ of S&P 500 revenue is non-US.",
+      "reference": "FX impacts on earnings"
+    },
+    {
+      "id": "ma-m-007",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Which is generally TRUE of equity duration?",
+      "choices": [
+        "High-growth, long-duration equities are MORE sensitive to changes in long-term rates",
+        "Mature, dividend-paying equities are most rate-sensitive",
+        "Equities have zero duration",
+        "Banks have the longest equity duration"
+      ],
+      "answer": 0,
+      "explanation": "Growth stocks derive most of their value from distant cash flows; raising the discount rate compresses PVs disproportionately (e.g., tech/biotech in rate-hike cycles).",
+      "reference": "Equity duration concept"
+    },
+    {
+      "id": "ma-m-008",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "The 10Y–2Y Treasury spread INVERTED in 2022 and remained inverted through much of 2023–24. By 2026, the most relevant lesson for a banker is:",
+      "choices": [
+        "Inversions are no longer useful signals",
+        "Yield curve signals have lengthening lead times; combine with credit spreads, jobless claims, ISM, and senior loan officer survey",
+        "Inversions always cause recessions within 6 months",
+        "Curves should be ignored when QT is active"
+      ],
+      "answer": 1,
+      "explanation": "Single indicators have noisy lead times. Strong analysts triangulate across the curve, credit spreads, labor (claims, NFP), ISM/PMI, and SLOOS lending standards.",
+      "reference": "Recent macro context"
+    },
+    {
+      "id": "ma-m-009",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "An OIL PRICE shock that raises crude by 30% would most likely:",
+      "choices": [
+        "Boost airlines and consumer discretionary",
+        "Boost energy producers and pressure transportation, chemicals, and consumer spending",
+        "Have no sector impact",
+        "Lower bond yields immediately"
+      ],
+      "answer": 1,
+      "explanation": "Energy producers benefit; energy-intensive sectors (airlines, trucking, chemicals) and consumer wallets are pressured. Inflation expectations and bond yields often rise on the news.",
+      "reference": "Commodity-driven sector dynamics"
+    },
+    {
+      "id": "ma-m-010",
+      "difficulty": "easy",
+      "type": "mc",
+      "prompt": "TIPS yields are best interpreted as:",
+      "choices": [
+        "Nominal Treasury yields",
+        "Real (inflation-adjusted) yields; the breakeven vs nominal Treasuries captures market-implied inflation",
+        "Corporate AAA yields",
+        "Municipal bond yields"
+      ],
+      "answer": 1,
+      "explanation": "TIPS pay a real coupon and an inflation-linked principal. 10Y nominal − 10Y TIPS = 10Y inflation breakeven, a real-time market expectation of CPI inflation.",
+      "reference": "TIPS & breakevens"
+    },
+    {
+      "id": "ma-m-011",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "When CREDIT SPREADS (high-yield over Treasuries) widen sharply, it usually signals:",
+      "choices": [
+        "Improving credit conditions",
+        "Higher default risk perceived by investors and tightening financial conditions",
+        "Lower equity volatility",
+        "Currency appreciation"
+      ],
+      "answer": 1,
+      "explanation": "Widening HY/IG spreads indicate elevated default risk and stress, and typically lead/co-move with equity drawdowns and tightening financial conditions.",
+      "reference": "Credit market signals"
+    },
+    {
+      "id": "ma-m-012",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "Sahm Rule: a recession is signaled when the 3-month average UNEMPLOYMENT RATE rises by:",
+      "choices": [
+        "0.10 percentage points above its 12-month low",
+        "0.30 percentage points",
+        "0.50 percentage points above its 12-month low",
+        "1.0 percentage point"
+      ],
+      "answer": 2,
+      "explanation": "Claudia Sahm's rule: a 50bps (0.5pp) rise in the 3-month average UR above its 12-month low has historically coincided with the onset of recession.",
+      "reference": "Sahm Rule"
+    },
+    {
+      "id": "ma-m-013",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Which ISM Manufacturing PMI level is the conventional contraction/expansion threshold?",
+      "choices": [
+        "30",
+        "50",
+        "70",
+        "100"
+      ],
+      "answer": 1,
+      "explanation": "ISM PMI above 50 indicates expansion in manufacturing activity; below 50 indicates contraction. Bankers use it as a leading indicator for cyclical sectors.",
+      "reference": "ISM PMI"
+    },
+    {
+      "id": "ma-m-014",
+      "difficulty": "easy",
+      "type": "mc",
+      "prompt": "If the Fed cuts rates aggressively in response to a slowing economy, which equity sector is MOST likely to benefit immediately (all else equal)?",
+      "choices": [
+        "Long-duration growth (e.g., software, biotech) — multiple expansion from lower discount rates",
+        "Banks — net interest margins always rise",
+        "Utilities — flat impact",
+        "Industrials — counter-cyclical"
+      ],
+      "answer": 0,
+      "explanation": "Lower discount rates lift PV of distant cash flows most, favoring long-duration growth equities. Banks face mixed effects: NIMs typically compress when rates fall.",
+      "reference": "Rate sensitivity of equity sectors"
+    },
+    {
+      "id": "ma-m-015",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "A central bank that has practiced YIELD CURVE CONTROL most prominently in the modern era is:",
+      "choices": [
+        "Federal Reserve",
+        "Bank of England",
+        "Bank of Japan",
+        "European Central Bank"
+      ],
+      "answer": 2,
+      "explanation": "The BOJ implemented YCC starting in 2016, capping the 10Y JGB yield. It substantially modified the program in 2023–24. YCC has been a defining tool of BOJ unconventional policy.",
+      "reference": "BOJ policy"
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "topic": "comps",
+  "questions": [
+    {
+      "id": "co-001",
+      "difficulty": "easy",
+      "type": "mc",
+      "prompt": "When selecting comparable companies, the MOST important criterion is generally:",
+      "choices": [
+        "Same geographic headquarters",
+        "Business mix (industry, end-markets) and financial profile (size, growth, margins)",
+        "Same fiscal-year end",
+        "Same auditor"
+      ],
+      "answer": 1,
+      "explanation": "Comparability hinges on business and financial profile: same industry, similar end-markets, growth, margins and scale. Geography and accounting calendar matter, but secondarily.",
+      "reference": "Rosenbaum & Pearl, Ch. 1 — Identifying the Universe"
+    },
+    {
+      "id": "co-002",
+      "difficulty": "easy",
+      "type": "mc",
+      "prompt": "Enterprise Value commonly equals:",
+      "choices": [
+        "Equity value + Debt − Cash",
+        "Equity value + Debt + Preferred + Minority Interest − Cash",
+        "Market cap + Cash",
+        "Market cap − Debt"
+      ],
+      "answer": 1,
+      "explanation": "EV = Equity + Debt + Preferred + Non-controlling Interest − Cash & equivalents. Some practitioners include lease liabilities and unfunded pensions in net debt.",
+      "reference": "Rosenbaum & Pearl, Ch. 1 — EV"
+    },
+    {
+      "id": "co-003",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "LTM (Last Twelve Months) EBITDA is typically calculated as:",
+      "choices": [
+        "Most recent annual EBITDA",
+        "Most recent fiscal year EBITDA + YTD current period − YTD prior-year period",
+        "Average of last three years",
+        "Trailing 4 quarters only when stub period exists"
+      ],
+      "answer": 1,
+      "explanation": "LTM = Prior fiscal year + YTD interim − Prior-year YTD interim. This rolls forward one fiscal year into the most recent twelve months.",
+      "reference": "Rosenbaum & Pearl, Ch. 1 — LTM"
+    },
+    {
+      "id": "co-004",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "FY EBITDA = $400. YTD (9 months) EBITDA = $330; prior-year YTD (9 months) = $290. Compute LTM EBITDA ($).",
+      "answer": 440,
+      "tolerance": 1,
+      "unit": "$",
+      "explanation": "LTM = 400 + 330 − 290 = 440.",
+      "reference": "Rosenbaum & Pearl, Ch. 1"
+    },
+    {
+      "id": "co-005",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Which adjustment is typically NOT made when normalizing EBITDA for comps?",
+      "choices": [
+        "Removing a one-time legal settlement",
+        "Adding back restructuring charges",
+        "Adjusting for ordinary maintenance capex",
+        "Adding back impairment of goodwill"
+      ],
+      "answer": 2,
+      "explanation": "Maintenance capex is part of ongoing operations and is generally NOT added back. Non-recurring items (legal one-offs, restructuring, impairments) are typically normalized out.",
+      "reference": "Rosenbaum & Pearl, Ch. 1"
+    },
+    {
+      "id": "co-006",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "You're picking a peer with very high SBC (e.g., 8% of revenue). Best practice:",
+      "choices": [
+        "Use reported EBITDA without adjustment",
+        "Add back SBC consistently across the entire peer set",
+        "Either (a) keep SBC in both target and comps as an expense, or (b) add back consistently in both — but be consistent",
+        "Ignore SBC entirely; it's non-cash"
+      ],
+      "answer": 2,
+      "explanation": "Consistency is the rule. Many bankers add back SBC to compute 'adjusted EBITDA' for sectors where it's a large item, but the target and all peers must be treated identically.",
+      "reference": "Rosenbaum & Pearl, Ch. 1"
+    },
+    {
+      "id": "co-007",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Calendarization is necessary when:",
+      "choices": [
+        "Comps have different fiscal-year ends from the target",
+        "Comps report in different currencies",
+        "Comps use different auditors",
+        "Comps have IPO'd recently"
+      ],
+      "answer": 0,
+      "explanation": "Calendarization standardizes peers' fiscal calendars so multiples reflect the same period (e.g., calendarize all to a Dec 31 fiscal year-end target).",
+      "reference": "Rosenbaum & Pearl, Ch. 1"
+    },
+    {
+      "id": "co-008",
+      "difficulty": "easy",
+      "type": "mc",
+      "prompt": "Which is generally the LEAST suitable multiple for comparing financial-services firms (banks, insurance)?",
+      "choices": [
+        "P/E",
+        "P/Tangible Book Value",
+        "EV/EBITDA",
+        "Return on Tangible Equity"
+      ],
+      "answer": 2,
+      "explanation": "Banks and insurers don't have meaningful EBITDA (interest is core revenue/expense). P/TBV and P/E are the standard frameworks.",
+      "reference": "Rosenbaum & Pearl, Ch. 1"
+    },
+    {
+      "id": "co-009",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Peer multiples: 7.5x, 8.0x, 9.0x, 9.5x, 12.0x EV/EBITDA. Target LTM EBITDA $200m, net debt $150m. Apply the MEDIAN multiple. What is the implied equity value ($m)?",
+      "answer": 1650,
+      "tolerance": 5,
+      "unit": "$m",
+      "explanation": "Median = 9.0x. EV = 9.0 · 200 = 1,800. Equity = 1,800 − 150 = 1,650.",
+      "reference": "Rosenbaum & Pearl, Ch. 1"
+    },
+    {
+      "id": "co-010",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "In precedent transactions, why do bankers prefer ANNOUNCED deal value over CLOSED deal value?",
+      "choices": [
+        "Announced value is always lower",
+        "Announced value reflects the market's contemporaneous read on synergies and premium; closed value can be later adjusted",
+        "Closed deals are confidential",
+        "Announced deals avoid antitrust review"
+      ],
+      "answer": 1,
+      "explanation": "Announced deal value captures the deal as initially priced. Closed value may shift due to working-capital adjustments, breakage, earn-outs, or stock-price moves under collars.",
+      "reference": "Rosenbaum & Pearl, Ch. 2"
+    },
+    {
+      "id": "co-011",
+      "difficulty": "easy",
+      "type": "mc",
+      "prompt": "Trading comps tell you:",
+      "choices": [
+        "What an acquirer would pay in M&A",
+        "What public-market minority investors are paying for similar businesses today",
+        "Intrinsic value of the target",
+        "Liquidation value"
+      ],
+      "answer": 1,
+      "explanation": "Trading comps give a current public-market read at the marginal share. They do not include a control premium.",
+      "reference": "Rosenbaum & Pearl, Ch. 1"
+    },
+    {
+      "id": "co-012",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Which is typically more relevant for the BUY-SIDE in M&A: trading comps or precedent transactions?",
+      "choices": [
+        "Trading comps, because they reflect minority value",
+        "Precedent transactions, because they reflect what acquirers actually pay for control (including premiums and synergies)",
+        "Neither",
+        "Both equally"
+      ],
+      "answer": 1,
+      "explanation": "Precedents anchor expectations for what control transactions look like. Both methodologies are used together, but precedents are the closer comparable for an acquisition.",
+      "reference": "Rosenbaum & Pearl, Ch. 2"
+    },
+    {
+      "id": "co-013",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "Which adjustment is needed when computing precedent-transaction EBITDA multiples for deals announced years ago?",
+      "choices": [
+        "Adjust for inflation only",
+        "Consider market conditions at announcement (interest rates, deal financing environment, sector cycles) when interpreting historical multiples",
+        "Always discount old multiples by 50%",
+        "Use only deals from the last 12 months"
+      ],
+      "answer": 1,
+      "explanation": "Precedents are point-in-time and reflect financing conditions, rates, and sector momentum at announcement. Always frame the time period when interpreting.",
+      "reference": "Rosenbaum & Pearl, Ch. 2"
+    },
+    {
+      "id": "co-014",
+      "difficulty": "easy",
+      "type": "mc",
+      "prompt": "P/E ratio reflects:",
+      "choices": [
+        "Enterprise value relative to earnings",
+        "Equity value per share divided by earnings per share — the price for $1 of earnings to equity holders",
+        "Net debt relative to earnings",
+        "Future dividends per share"
+      ],
+      "answer": 1,
+      "explanation": "P/E uses equity numerator and after-interest, after-tax denominator. It is capital-structure dependent.",
+      "reference": "Rosenbaum & Pearl, Ch. 1"
+    },
+    {
+      "id": "co-015",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Acquirer issues 5m new shares at $40 to fund a deal valued at $200m. Target NI = $20m. Acquirer NI = $80m, prior shares = 20m. Compute pro-forma EPS (no synergies). ($ two decimals)",
+      "answer": 4.0,
+      "tolerance": 0.05,
+      "unit": "$",
+      "explanation": "PF NI = 80 + 20 = $100m. PF shares = 20 + 5 = 25m. PF EPS = 100 / 25 = $4.00.",
+      "reference": "Rosenbaum & Pearl, Ch. 6"
+    }
+  ]
+}
