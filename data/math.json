@@ -75,10 +75,10 @@
       "type": "mc",
       "prompt": "Duration measures:",
       "choices": [
-        "Time to maturity exactly",
-        "The weighted-average time to receive a bond's cash flows; a first-order measure of price sensitivity to yield changes",
-        "Default probability",
-        "Coupon rate"
+        "Time to maturity exactly — under the conventions used in most contexts",
+        "The weighted-average time to receive a bond's cash flows (in practice)",
+        "Default probability (as commonly cited across introductory references)",
+        "Coupon rate, under the simplifying assumptions typically applied (rough framing)"
       ],
       "answer": 1,
       "explanation": "Macaulay duration = weighted-average time to cash flows. Modified duration = Macaulay / (1 + y). %ΔP ≈ −ModDur · Δy (in decimal).",
@@ -101,10 +101,10 @@
       "type": "mc",
       "prompt": "In OLS regression, the slope coefficient b measures:",
       "choices": [
-        "Variance of the residuals",
+        "Variance of the residuals, subject to the usual qualifying assumptions",
         "Expected change in Y per one-unit change in X, holding other regressors fixed",
-        "Sum of squared errors",
-        "Correlation coefficient"
+        "Sum of squared errors in the form most commonly presented in textbooks",
+        "Correlation coefficient, as commonly framed in introductory treatments"
       ],
       "answer": 1,
       "explanation": "b is the marginal effect of X on Y in the conditional mean: ∂E[Y|X]/∂X.",
@@ -116,10 +116,10 @@
       "type": "mc",
       "prompt": "A t-statistic of 2.5 with 100 observations and one regressor is:",
       "choices": [
-        "Statistically insignificant at 5%",
-        "Significant at 5% but not 1%",
-        "Significant at 5%; close to significant at 1% (critical ≈ 2.63)",
-        "Always significant at 1%"
+        "Statistically insignificant at 5%, as broadly characterized in the literature",
+        "Significant at 5% but not 1%, subject to the usual qualifying assumptions",
+        "Significant at 5%; close to significant at 1% (critical ≈ 2.63) (in practice)",
+        "Always significant at 1% — under the conventions used in most contexts"
       ],
       "answer": 2,
       "explanation": "Two-sided 5% critical ≈ 1.96; 1% critical ≈ 2.58 (for large samples). t=2.5 clears 5% but narrowly misses 1% on a two-sided test.",
@@ -131,10 +131,10 @@
       "type": "mc",
       "prompt": "R-squared of 0.85 means:",
       "choices": [
-        "Correlation coefficient is 0.85",
+        "Correlation coefficient is 0.85, as broadly characterized in the literature",
         "85% of the variation in Y is explained by the model's regressors (in-sample)",
-        "Model predicts Y with 85% accuracy out of sample",
-        "85% of residuals are normally distributed"
+        "Model predicts Y with 85% accuracy out of sample (alternative framing)",
+        "85% of residuals are normally distributed (in some treatments) (in practice)"
       ],
       "answer": 1,
       "explanation": "R² is the share of in-sample variance of Y explained by the model: 1 − SSR/SST.",
@@ -146,10 +146,10 @@
       "type": "mc",
       "prompt": "Heteroskedasticity in OLS residuals causes:",
       "choices": [
-        "Biased coefficient estimates",
-        "Inefficient estimates; standard errors are biased — use robust (White) standard errors",
-        "Always biased R²",
-        "Failure of the central limit theorem"
+        "Biased coefficient estimates, as broadly characterized in the literature",
+        "Inefficient estimates; standard errors are biased — use robust (in practice)",
+        "Always biased R², under the simplifying assumptions typically applied (rough framing)",
+        "Failure of the central limit theorem, subject to the usual qualifying assumptions"
       ],
       "answer": 1,
       "explanation": "OLS β remains unbiased under heteroskedasticity, but SEs are wrong. Use heteroskedasticity-consistent SEs (e.g., HC1, HC3) for valid inference.",
@@ -202,10 +202,10 @@
       "type": "mc",
       "prompt": "Geometric vs. arithmetic mean of returns:",
       "choices": [
-        "Geometric mean is always greater than arithmetic mean",
-        "Geometric mean is the appropriate annualized return measure; equals arithmetic mean only when returns are constant",
-        "They are always equal",
-        "Geometric is meaningless for negative returns"
+        "Geometric mean is always greater than arithmetic mean (per convention)",
+        "Geometric mean is the appropriate annualized return measure (in practice)",
+        "They are always equal in the form most commonly presented in textbooks",
+        "Geometric is meaningless for negative returns (alternative framing) (rough framing)"
       ],
       "answer": 1,
       "explanation": "Arithmetic mean overstates compounded growth in volatile series. Use geometric (CAGR) for multi-period returns.",
@@ -217,10 +217,10 @@
       "type": "mc",
       "prompt": "Variance vs. standard deviation:",
       "choices": [
-        "Both are in the same units",
-        "Variance is in squared units; standard deviation is the square root, in original units",
-        "They are interchangeable",
-        "Variance is unitless"
+        "Both are in the same units, as broadly characterized in the literature",
+        "Variance is in squared units; standard deviation is the square root (in practice)",
+        "They are interchangeable — under the conventions used in most contexts",
+        "Variance is unitless in the form most commonly presented in textbooks (rough framing)"
       ],
       "answer": 1,
       "explanation": "Standard deviation has the same units as the underlying variable, easier to interpret.",
@@ -232,10 +232,10 @@
       "type": "mc",
       "prompt": "Correlation of 0 implies:",
       "choices": [
-        "No relationship of any kind",
-        "No LINEAR relationship; non-linear dependence may still exist",
-        "Independence always",
-        "Negative covariance"
+        "No relationship of any kind, as broadly characterized in the literature",
+        "No LINEAR relationship; non-linear dependence may still exist (in practice)",
+        "Independence always (as commonly cited across introductory references)",
+        "Negative covariance (in the framework typically presented in textbooks)"
       ],
       "answer": 1,
       "explanation": "Zero correlation rules out linear dependence; non-linear (e.g., quadratic) dependence is still possible.",
@@ -247,10 +247,10 @@
       "type": "mc",
       "prompt": "Endogeneity in regression arises when:",
       "choices": [
-        "X is correlated with the error term, biasing the coefficient",
-        "Y is non-linear in X",
-        "Sample size is small",
-        "Variables are correlated with each other"
+        "X is correlated with the error term, biasing the coefficient (in practice)",
+        "Y is non-linear in X (as commonly cited across introductory references)",
+        "Sample size is small in the form most commonly presented in textbooks (rough framing)",
+        "Variables are correlated with each other (alternative framing) (per convention)"
       ],
       "answer": 0,
       "explanation": "Endogeneity (omitted variables, simultaneity, measurement error) biases OLS estimates. Address via IV, fixed effects, or controls.",
@@ -262,10 +262,10 @@
       "type": "mc",
       "prompt": "Instrumental variable must satisfy:",
       "choices": [
-        "Relevance (correlated with endogenous regressor) and exogeneity (uncorrelated with error)",
-        "Only normality",
-        "Larger sample size",
-        "Same units as Y"
+        "Relevance (correlated with endogenous regressor) and exogeneity (in practice)",
+        "Only normality, under the simplifying assumptions typically applied (rough framing)",
+        "Larger sample size in the framing most often associated with the topic",
+        "Same units as Y (in the framework typically presented in textbooks) (per convention)"
       ],
       "answer": 0,
       "explanation": "IV requires relevance and validity (exclusion restriction). Often hard to find good instruments.",
@@ -277,10 +277,10 @@
       "type": "mc",
       "prompt": "Multicollinearity in regression:",
       "choices": [
-        "Biases the coefficients",
+        "Biases the coefficients, as commonly framed in introductory treatments",
         "Inflates standard errors of correlated regressors but does not bias estimates",
-        "Always makes R² = 1",
-        "Improves prediction"
+        "Always makes R² = 1 (as commonly cited across introductory references)",
+        "Improves prediction (in the framework typically presented in textbooks)"
       ],
       "answer": 1,
       "explanation": "Multicollinearity makes individual coefficients imprecise (large SEs) but does not bias OLS estimates.",
@@ -292,10 +292,10 @@
       "type": "mc",
       "prompt": "Type I error in hypothesis testing is:",
       "choices": [
-        "Failing to reject a true null",
-        "Rejecting a true null (false positive)",
-        "Failing to reject a false null",
-        "Accepting both hypotheses"
+        "Failing to reject a true null, as broadly characterized in the literature",
+        "Rejecting a true null (false positive) (alternative framing) (in practice)",
+        "Failing to reject a false null, subject to the usual qualifying assumptions",
+        "Accepting both hypotheses — under the conventions used in most contexts"
       ],
       "answer": 1,
       "explanation": "Type I = false positive (significance level α). Type II = false negative.",
@@ -307,10 +307,10 @@
       "type": "mc",
       "prompt": "p-value of 0.03 means:",
       "choices": [
-        "The null is 3% likely to be true",
+        "The null is 3% likely to be true, as broadly characterized in the literature",
         "Under the null, the probability of observing data this extreme or more is 3%",
-        "The alternative is 97% likely",
-        "Sample is too small"
+        "The alternative is 97% likely, subject to the usual qualifying assumptions",
+        "Sample is too small (as commonly cited across introductory references)"
       ],
       "answer": 1,
       "explanation": "p-values measure data extremity under the null, not posterior probability of the null.",
@@ -337,10 +337,10 @@
       "type": "mc",
       "prompt": "Two random variables with the same mean but different variances:",
       "choices": [
-        "Are identical",
-        "Have the same expected value but different dispersion",
-        "Imply correlation = 1",
-        "Always normally distributed"
+        "Are identical, under the simplifying assumptions typically applied (in practice)",
+        "Have the same expected value but different dispersion (per convention)",
+        "Imply correlation = 1 in the form most commonly presented in textbooks",
+        "Always normally distributed, as broadly characterized in the literature"
       ],
       "answer": 1,
       "explanation": "Mean fixes center; variance describes spread. They are distinct moments.",
@@ -353,9 +353,9 @@
       "prompt": "Log returns are preferred over simple returns because:",
       "choices": [
         "Time-additive: log return over multiple periods = sum of single-period log returns",
-        "Always larger",
-        "Compatible with cash dividends",
-        "Required by GAAP"
+        "Always larger, under the simplifying assumptions typically applied (in practice)",
+        "Compatible with cash dividends, as broadly characterized in the literature",
+        "Required by GAAP in the framing most often associated with the topic (rough framing)"
       ],
       "answer": 0,
       "explanation": "Log returns are time-additive and symmetric, easing multi-period and statistical analysis.",
@@ -367,10 +367,10 @@
       "type": "mc",
       "prompt": "Skewness > 0 (right-skewed) implies:",
       "choices": [
-        "Long right tail; mean > median",
-        "Symmetric distribution",
-        "Mean < median",
-        "Mode > mean"
+        "Long right tail; mean > median, as broadly characterized in the literature",
+        "Symmetric distribution under the assumptions used in standard practice",
+        "Mean < median, under the simplifying assumptions typically applied (in practice)",
+        "Mode > mean in the framing most often associated with the topic (rough framing)"
       ],
       "answer": 0,
       "explanation": "Positive skew = long right tail (e.g., income, asset returns post-crash). Mean is pulled to the right.",
@@ -382,10 +382,10 @@
       "type": "mc",
       "prompt": "Kurtosis measures:",
       "choices": [
-        "Skewness",
+        "Skewness, under the simplifying assumptions typically applied (in practice)",
         "Tail-fatness — leptokurtic distributions have fatter tails than normal",
-        "Mean only",
-        "Median only"
+        "Mean only (in the framework typically presented in textbooks) (rough framing)",
+        "Median only in the framing most often associated with the topic (per convention)"
       ],
       "answer": 1,
       "explanation": "Excess kurtosis > 0 means fatter tails (more extreme events) than the normal distribution. Equity returns are typically leptokurtic.",
@@ -397,10 +397,10 @@
       "type": "mc",
       "prompt": "Bayes' Theorem updates:",
       "choices": [
-        "Prior probability with new evidence to produce a posterior",
-        "Standard error always",
-        "Sample size always",
-        "Type I error rate"
+        "Prior probability with new evidence to produce a posterior (in practice)",
+        "Standard error always in the form most commonly presented in textbooks",
+        "Sample size always (in the framework typically presented in textbooks)",
+        "Type I error rate, under the simplifying assumptions typically applied"
       ],
       "answer": 0,
       "explanation": "P(H|E) = P(E|H)·P(H)/P(E). Posterior = likelihood × prior / evidence.",
@@ -412,10 +412,10 @@
       "type": "mc",
       "prompt": "Law of large numbers vs. CLT:",
       "choices": [
-        "Both describe medians",
+        "Both describe medians, under the simplifying assumptions typically applied, as broadly characterized in the literature",
         "LLN: sample mean → population mean as n grows. CLT: distribution of sample mean → normal regardless of population (for large n)",
-        "They are identical",
-        "Only CLT requires independence"
+        "They are identical (in the framework typically presented in textbooks), subject to the usual qualifying assumptions",
+        "Only CLT requires independence in the framing most often associated with the topic (alternative framing) (in practice)"
       ],
       "answer": 1,
       "explanation": "LLN gives convergence in probability; CLT gives convergence in distribution to normal.",

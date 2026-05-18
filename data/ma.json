@@ -8,9 +8,9 @@
       "prompt": "An all-stock acquisition is most likely to be EPS-ACCRETIVE to the acquirer when:",
       "choices": [
         "Acquirer's P/E is HIGHER than the target's (after-tax cost of equity proxy)",
-        "Acquirer's P/E is LOWER than the target's",
-        "Both companies have the same P/E",
-        "The target has higher growth than the acquirer"
+        "Acquirer's P/E is LOWER than the target's (alternative framing) (in practice)",
+        "Both companies have the same P/E, as broadly characterized in the literature",
+        "The target has higher growth than the acquirer (in some treatments) (rough framing)"
       ],
       "answer": 0,
       "explanation": "Quick test: in a stock deal, accretion happens when acquirer P/E > target P/E (acquirer 'pays' with cheap currency for higher-yielding earnings). Reverse for dilution.",
@@ -22,10 +22,10 @@
       "type": "mc",
       "prompt": "An all-cash deal financed entirely with new debt is accretive when:",
       "choices": [
-        "Target's earnings yield (1 / P/E) > after-tax cost of new debt",
-        "Acquirer's P/E < target's P/E",
-        "Target's growth > acquirer's growth",
-        "Debt-to-equity ratio is below 1.0"
+        "Target's earnings yield (1 / P/E) > after-tax cost of new debt (in practice)",
+        "Acquirer's P/E < target's P/E, as broadly characterized in the literature",
+        "Target's growth > acquirer's growth, subject to the usual qualifying assumptions",
+        "Debt-to-equity ratio is below 1.0 — under the conventions used in most contexts"
       ],
       "answer": 0,
       "explanation": "Compare the earnings the target adds to the after-tax interest cost: if target's earnings yield exceeds the after-tax cost of debt, the deal is accretive.",
@@ -48,10 +48,10 @@
       "type": "mc",
       "prompt": "Cost synergies are typically valued at:",
       "choices": [
-        "Pre-tax run-rate, divided by acquirer's WACC",
-        "After-tax run-rate, capitalized at a discount rate (often WACC), with phase-in and one-time costs to achieve",
-        "After-tax run-rate, times forward P/E",
-        "Pre-tax run-rate, times the deal's EV/EBITDA multiple"
+        "Pre-tax run-rate, divided by acquirer's WACC (alternative framing) (in practice)",
+        "After-tax run-rate, capitalized at a discount rate (often WACC) (rough framing)",
+        "After-tax run-rate, times forward P/E, as broadly characterized in the literature",
+        "Pre-tax run-rate, times the deal's EV/EBITDA multiple (per convention)"
       ],
       "answer": 1,
       "explanation": "Standard practice: take pre-tax run-rate cost synergies, tax-effect them, subtract one-time costs to achieve (e.g., severance, integration), apply a phase-in curve, then discount.",
@@ -74,10 +74,10 @@
       "type": "mc",
       "prompt": "A 'collar' in a stock-for-stock deal protects:",
       "choices": [
-        "Acquirer from regulatory delay",
+        "Acquirer from regulatory delay, under the simplifying assumptions typically applied (in practice)",
         "Both sides against share-price volatility between announcement and close by adjusting the exchange ratio or value",
-        "Target shareholders from accepting non-voting stock",
-        "Banks providing M&A financing"
+        "Target shareholders from accepting non-voting stock, subject to the usual qualifying assumptions",
+        "Banks providing M&A financing in the framing most often associated with the topic (rough framing)"
       ],
       "answer": 1,
       "explanation": "A collar adjusts the deal's exchange ratio or implied price if the acquirer's stock moves outside a band, balancing risk between buyer and seller during the gap to close.",
@@ -89,10 +89,10 @@
       "type": "mc",
       "prompt": "Which of the following is a TAKEOVER DEFENSE?",
       "choices": [
-        "Tender offer",
-        "Poison pill (shareholder rights plan)",
-        "Bear hug",
-        "Toehold purchase"
+        "Tender offer, under the simplifying assumptions typically applied (in practice)",
+        "Poison pill (shareholder rights plan), as broadly characterized in the literature",
+        "Bear hug in the framing most often associated with the topic (rough framing)",
+        "Toehold purchase (in the framework typically presented in textbooks) (per convention)"
       ],
       "answer": 1,
       "explanation": "A poison pill issues rights that dilute a hostile bidder once a threshold ownership is breached, making takeover prohibitively expensive without board approval.",
@@ -104,10 +104,10 @@
       "type": "mc",
       "prompt": "A 'staggered board' defense works because:",
       "choices": [
-        "It requires unanimous shareholder approval to remove directors",
-        "Only a fraction of directors are up for election each year, so a hostile bidder cannot replace the board in a single proxy fight",
-        "Directors have lifetime appointments",
-        "It triggers regulatory review"
+        "It requires unanimous shareholder approval to remove directors (in practice)",
+        "Only a fraction of directors are up for election each year (rough framing)",
+        "Directors have lifetime appointments, as broadly characterized in the literature",
+        "It triggers regulatory review, subject to the usual qualifying assumptions"
       ],
       "answer": 1,
       "explanation": "With a staggered (classified) board, only ~1/3 of seats are up annually, forcing a hostile bidder to wait two proxy cycles to gain control — strong defense, often combined with a pill.",
@@ -120,9 +120,9 @@
       "prompt": "In a 338(h)(10) election (or 336(e) for some structures), the BUYER gets:",
       "choices": [
         "A stepped-up tax basis in target assets and amortization of goodwill for tax purposes",
-        "Lower legal fees",
-        "Reduced regulatory review",
-        "No NOL carryforwards"
+        "Lower legal fees, under the simplifying assumptions typically applied (in practice)",
+        "Reduced regulatory review, as commonly framed in introductory treatments",
+        "No NOL carryforwards in the framing most often associated with the topic"
       ],
       "answer": 0,
       "explanation": "A 338(h)(10) treats a stock acquisition as an asset deal for tax purposes, giving the buyer a stepped-up basis and amortizable goodwill, valuable for cash-generative targets.",
@@ -134,10 +134,10 @@
       "type": "mc",
       "prompt": "A 'go-shop' provision in a merger agreement:",
       "choices": [
-        "Bars the target from soliciting competing bids",
+        "Bars the target from soliciting competing bids (alternative framing) (in practice)",
         "Allows the target to actively solicit superior proposals for a defined period after signing",
-        "Requires the target to break the deal if a better offer arrives",
-        "Triggers an automatic auction"
+        "Requires the target to break the deal if a better offer arrives (rough framing)",
+        "Triggers an automatic auction under the assumptions used in standard practice"
       ],
       "answer": 1,
       "explanation": "A go-shop permits active solicitation of competing bids during a specified window (often 30–60 days), typically with a reduced break-up fee for the initial buyer if a superior proposal wins.",
@@ -150,9 +150,9 @@
       "prompt": "Goodwill in M&A is created when:",
       "choices": [
         "Purchase price exceeds the fair value of identifiable net assets acquired",
-        "Acquirer pays exactly book value",
-        "Target's revenue exceeds acquirer's",
-        "There is no premium paid"
+        "Acquirer pays exactly book value, as broadly characterized in the literature",
+        "Target's revenue exceeds acquirer's, subject to the usual qualifying assumptions",
+        "There is no premium paid — under the conventions used in most contexts"
       ],
       "answer": 0,
       "explanation": "Goodwill = Purchase Price − Fair Value of Identifiable Net Assets (after write-up of identifiable intangibles like brand, customer relationships, IP).",
@@ -175,10 +175,10 @@
       "type": "mc",
       "prompt": "Synergies are most credibly valued by:",
       "choices": [
-        "Management's announced figures, accepted at face value",
+        "Management's announced figures, accepted at face value (rough framing)",
         "Bottom-up build-up by line item, with phase-in and tax-effecting, then discounting",
-        "Multiplying announced synergies by the deal's EV/EBITDA multiple",
-        "Adding to revenue without offsetting costs"
+        "Multiplying announced synergies by the deal's EV/EBITDA multiple (in practice)",
+        "Adding to revenue without offsetting costs (alternative framing) (per convention)"
       ],
       "answer": 1,
       "explanation": "Rigorous synergy modeling builds bottom-up cost reductions, applies a realistic phase-in (e.g., 50%/75%/100%), subtracts one-time costs, and discounts at a relevant rate.",
@@ -190,10 +190,10 @@
       "type": "mc",
       "prompt": "In a 'reverse Morris Trust' transaction, the spin-off is often combined with a merger to:",
       "choices": [
-        "Avoid antitrust review entirely",
+        "Avoid antitrust review entirely, as broadly characterized in the literature",
         "Achieve a tax-free disposition of a non-core asset to another public acquirer",
-        "Eliminate goodwill",
-        "Bypass shareholder approval"
+        "Eliminate goodwill in the framing most often associated with the topic",
+        "Bypass shareholder approval, subject to the usual qualifying assumptions"
       ],
       "answer": 1,
       "explanation": "Reverse Morris Trust allows a parent to spin off a subsidiary and merge it with another public buyer on a tax-free basis to shareholders, provided the parent's shareholders end up owning >50% of the combined entity and other Section 355 requirements are met.",
@@ -205,10 +205,10 @@
       "type": "mc",
       "prompt": "Which of the following typically REDUCES accretion in a cash deal?",
       "choices": [
-        "Higher synergies",
-        "Lower interest rate on acquisition debt",
-        "Increase in foregone interest income on cash used (opportunity cost)",
-        "Lower target P/E"
+        "Higher synergies, under the simplifying assumptions typically applied (in practice)",
+        "Lower interest rate on acquisition debt (alternative framing) (rough framing)",
+        "Increase in foregone interest income on cash used (opportunity cost) (per convention)",
+        "Lower target P/E in the framing most often associated with the topic (one common view)"
       ],
       "answer": 2,
       "explanation": "If the acquirer uses balance-sheet cash, you must subtract the foregone after-tax interest income that cash was earning — a hidden 'cost' of the deal in the accretion/dilution model.",
@@ -220,10 +220,10 @@
       "type": "mc",
       "prompt": "In an M&A auction, a 'stalking horse' bidder is:",
       "choices": [
-        "The bidder with no chance of winning",
-        "An initial bidder whose offer sets the floor in a 363 (bankruptcy) sale or structured auction",
-        "The financial advisor",
-        "A regulatory observer"
+        "The bidder with no chance of winning, as broadly characterized in the literature",
+        "An initial bidder whose offer sets the floor in a 363 (per convention)",
+        "The financial advisor in the form most commonly presented in textbooks",
+        "A regulatory observer under the assumptions used in standard practice (in practice)"
       ],
       "answer": 1,
       "explanation": "Stalking-horse bid sets the minimum price in a court-supervised auction, usually with bid protection (break fee + expense reimbursement).",
@@ -235,10 +235,10 @@
       "type": "mc",
       "prompt": "A 'fairness opinion' is delivered by:",
       "choices": [
-        "The buyer's CFO",
-        "The target's board attorney",
-        "An independent investment bank advising the target's board",
-        "The SEC"
+        "The buyer's CFO, under the simplifying assumptions typically applied (in practice)",
+        "The target's board attorney, as broadly characterized in the literature",
+        "An independent investment bank advising the target's board (rough framing)",
+        "The SEC in the framing most often associated with the topic (per convention)"
       ],
       "answer": 2,
       "explanation": "Fairness opinions are produced by an investment bank to support the board's fiduciary duties; they opine on whether the deal consideration is fair from a financial point of view.",
@@ -250,10 +250,10 @@
       "type": "mc",
       "prompt": "Reverse termination fee is paid when:",
       "choices": [
-        "The buyer walks away (often financing failure, regulatory denial)",
-        "The target walks away",
-        "Either party walks away",
-        "Always at closing"
+        "The buyer walks away (often financing failure, regulatory denial) (in practice)",
+        "The target walks away in the form most commonly presented in textbooks",
+        "Either party walks away, as commonly framed in introductory treatments",
+        "Always at closing, under the simplifying assumptions typically applied"
       ],
       "answer": 0,
       "explanation": "Reverse termination fees protect the target if the buyer fails to close (financing, regulatory).",
@@ -265,10 +265,10 @@
       "type": "mc",
       "prompt": "Which of the following is typically a 'forward-looking' synergy?",
       "choices": [
-        "Headcount reduction announced day 1",
+        "Headcount reduction announced day 1, as broadly characterized in the literature",
         "Cross-selling revenue uplift expected by year 3 from combined product portfolio",
-        "Closing duplicate corporate offices",
-        "Renegotiating procurement immediately"
+        "Closing duplicate corporate offices, subject to the usual qualifying assumptions",
+        "Renegotiating procurement immediately (alternative framing) (in practice)"
       ],
       "answer": 1,
       "explanation": "Revenue synergies (cross-sell, new bundles) typically take 2–3 years and are higher risk than cost synergies.",
@@ -281,9 +281,9 @@
       "prompt": "'Bear hug' refers to:",
       "choices": [
         "A friendly letter to the board with a public premium offer that pressures the board to engage",
-        "A hostile tender offer",
-        "A leveraged buyout",
-        "A spin-off"
+        "A hostile tender offer, under the simplifying assumptions typically applied (in practice)",
+        "A leveraged buyout in the framing most often associated with the topic (rough framing)",
+        "A spin-off (in the framework typically presented in textbooks) (per convention)"
       ],
       "answer": 0,
       "explanation": "Bear hug = a public, premium offer designed to force the board to engage publicly. Less aggressive than a tender, more aggressive than a private approach.",
@@ -295,10 +295,10 @@
       "type": "mc",
       "prompt": "'No-shop' provision in a merger agreement:",
       "choices": [
-        "Allows active solicitation for 60 days",
-        "Prohibits the target from soliciting alternative proposals, with a fiduciary out for unsolicited superior proposals",
-        "Allows the buyer to walk",
-        "Triggers a tender offer"
+        "Allows active solicitation for 60 days (alternative framing) (in practice)",
+        "Prohibits the target from soliciting alternative proposals (rough framing)",
+        "Allows the buyer to walk — under the conventions used in most contexts",
+        "Triggers a tender offer, as commonly framed in introductory treatments"
       ],
       "answer": 1,
       "explanation": "No-shop bars active solicitation but typically permits the board to consider unsolicited superior proposals, then match or accept.",
@@ -310,10 +310,10 @@
       "type": "mc",
       "prompt": "'Material Adverse Change' (MAC) clauses are interpreted by courts:",
       "choices": [
-        "Liberally in favor of buyers",
+        "Liberally in favor of buyers, under the simplifying assumptions typically applied (in practice) (rough framing)",
         "Narrowly — the buyer bears a heavy burden to invoke MAC absent a durationally significant, target-specific impact",
-        "As a no-cost out for buyers",
-        "Identically to forecast misses"
+        "As a no-cost out for buyers in the framing most often associated with the topic (per convention)",
+        "Identically to forecast misses (in the framework typically presented in textbooks) (one common view)"
       ],
       "answer": 1,
       "explanation": "Delaware courts (e.g., Akorn v. Fresenius, Hexion v. Huntsman) have set a high bar for MAC: must be material, durationally significant, and not merely a short-term miss.",
@@ -325,10 +325,10 @@
       "type": "mc",
       "prompt": "'Earn-out' structure is most useful when:",
       "choices": [
-        "Valuation is certain and risk is low",
-        "Seller and buyer disagree on future performance — earn-out bridges the gap by tying portion of consideration to milestones",
-        "Buyer is paying entirely in stock",
-        "Target has no working capital"
+        "Valuation is certain and risk is low, as broadly characterized in the literature",
+        "Seller and buyer disagree on future performance (alternative framing) (in practice)",
+        "Buyer is paying entirely in stock, subject to the usual qualifying assumptions",
+        "Target has no working capital — under the conventions used in most contexts"
       ],
       "answer": 1,
       "explanation": "Earn-outs share risk on uncertain forecasts; common in life sciences, tech, and growth-stage M&A.",
@@ -340,10 +340,10 @@
       "type": "mc",
       "prompt": "'Reverse triangular merger' is preferred because:",
       "choices": [
-        "It's the only structure regulators approve",
-        "Target survives as a subsidiary, preserving its contracts, licenses, and tax attributes",
-        "It avoids any shareholder vote",
-        "It always qualifies as tax-free"
+        "It's the only structure regulators approve (alternative framing) (in practice)",
+        "Target survives as a subsidiary, preserving its contracts, licenses (rough framing)",
+        "It avoids any shareholder vote, as broadly characterized in the literature",
+        "It always qualifies as tax-free, subject to the usual qualifying assumptions"
       ],
       "answer": 1,
       "explanation": "RTM = newly-formed subsidiary merges into target, with target surviving. Preserves target's third-party contracts and operating continuity.",
@@ -355,10 +355,10 @@
       "type": "mc",
       "prompt": "Antitrust review threshold in the US (HSR) is triggered primarily by:",
       "choices": [
-        "Deal size relative to market cap",
-        "Transaction value above the threshold and size-of-parties tests (revised annually by FTC)",
-        "Geographic overlap only",
-        "Cash vs. stock consideration"
+        "Deal size relative to market cap, as broadly characterized in the literature",
+        "Transaction value above the threshold and size-of-parties tests (in practice)",
+        "Geographic overlap only, as commonly framed in introductory treatments",
+        "Cash vs. stock consideration, subject to the usual qualifying assumptions"
       ],
       "answer": 1,
       "explanation": "HSR thresholds are tested at announcement; filings cause a 30-day waiting period absent a Second Request.",
@@ -370,10 +370,10 @@
       "type": "mc",
       "prompt": "'Tracking stock' issuance is used to:",
       "choices": [
-        "Separate parent into two companies entirely",
+        "Separate parent into two companies entirely, under the simplifying assumptions typically applied (in practice)",
         "Create equity that tracks the performance of a specific subsidiary without legal separation, often as a pre-spin step",
-        "Repurchase shares",
-        "Hedge currency exposure"
+        "Repurchase shares in the framing most often associated with the topic (alternative framing) (rough framing)",
+        "Hedge currency exposure (in the framework typically presented in textbooks) (in some treatments) (per convention)"
       ],
       "answer": 1,
       "explanation": "Tracking stocks separate financial exposure without legal separation; less common today but historically used (e.g., GM/EDS).",
@@ -385,10 +385,10 @@
       "type": "mc",
       "prompt": "In a cash-and-stock deal, the 'exchange ratio' is typically:",
       "choices": [
-        "Fixed — number of acquirer shares per target share",
-        "Floating — adjusts to keep deal value constant",
-        "Either fixed or floating, often with a collar to limit volatility",
-        "Set after closing"
+        "Fixed — number of acquirer shares per target share — broadly speaking (in practice)",
+        "Floating — adjusts to keep deal value constant (alternative framing) (rough framing)",
+        "Either fixed or floating, often with a collar to limit volatility (per convention)",
+        "Set after closing, under the simplifying assumptions typically applied"
       ],
       "answer": 2,
       "explanation": "Both fixed and floating exchange ratios exist; collars limit downside/upside if the acquirer's stock moves materially between announcement and close.",
@@ -400,10 +400,10 @@
       "type": "mc",
       "prompt": "'Topping bid' is:",
       "choices": [
-        "The initial bid in an auction",
-        "A higher bid that emerges after a definitive agreement is signed, triggering matching rights or topping fees",
-        "The lowest bid",
-        "An advisory commitment"
+        "The initial bid in an auction, as broadly characterized in the literature",
+        "A higher bid that emerges after a definitive agreement is signed (in practice)",
+        "The lowest bid, under the simplifying assumptions typically applied (rough framing)",
+        "An advisory commitment under the assumptions used in standard practice"
       ],
       "answer": 1,
       "explanation": "Topping bid arrives post-signing and tests the no-shop / fiduciary-out and break-fee mechanics.",
@@ -415,10 +415,10 @@
       "type": "mc",
       "prompt": "Two-step transaction in a friendly deal:",
       "choices": [
-        "Tender offer first; back-end merger to squeeze out remaining holders (often via Section 251(h))",
-        "Hostile bid only",
-        "Spin-off then tender",
-        "Tender then liquidation"
+        "Tender offer first; back-end merger to squeeze out remaining holders (in practice)",
+        "Hostile bid only, under the simplifying assumptions typically applied (rough framing)",
+        "Spin-off then tender (as commonly cited across introductory references)",
+        "Tender then liquidation, as commonly framed in introductory treatments"
       ],
       "answer": 0,
       "explanation": "Two-step: tender offer (faster) + short-form back-end merger under DGCL 251(h) once 50% threshold is crossed.",
@@ -430,10 +430,10 @@
       "type": "mc",
       "prompt": "Which structure best preserves the target's tax attributes (NOLs) for the buyer?",
       "choices": [
-        "Asset purchase",
-        "Tax-free reorganization (e.g., Section 368 reverse triangular)",
-        "Stock purchase with 338(h)(10) election",
-        "Distress sale via 363"
+        "Asset purchase, under the simplifying assumptions typically applied (in practice)",
+        "Tax-free reorganization (e.g., Section 368 reverse triangular) (rough framing)",
+        "Stock purchase with 338(h)(10) election (alternative framing) (per convention)",
+        "Distress sale via 363 in the form most commonly presented in textbooks"
       ],
       "answer": 1,
       "explanation": "Tax-free reorgs (subject to continuity-of-interest tests) preserve NOLs subject to §382 limitations. Asset deals reset basis; 338(h)(10) is a deemed asset sale.",
@@ -445,10 +445,10 @@
       "type": "mc",
       "prompt": "Toehold acquisition is:",
       "choices": [
-        "Sponsoring a competitor's IPO",
+        "Sponsoring a competitor's IPO, subject to the usual qualifying assumptions",
         "An acquirer purchasing a stake (typically <5%) ahead of a takeover bid to build leverage",
-        "Defensive merger",
-        "Spin-off"
+        "Defensive merger, under the simplifying assumptions typically applied (in practice)",
+        "Spin-off in the framing most often associated with the topic (rough framing)"
       ],
       "answer": 1,
       "explanation": "Toeholds reduce overall takeover cost and build influence; constrained by 13D filings and HSR thresholds.",
@@ -461,9 +461,9 @@
       "prompt": "Why might a buyer prefer a stock deal even if cash-rich?",
       "choices": [
         "Stock deals are always tax-free for sellers and let target shareholders defer gain via tax-free reorg structures (when qualified)",
-        "Stock deals avoid HSR",
-        "Stock deals always have higher accretion",
-        "Stock deals avoid fairness opinions"
+        "Stock deals avoid HSR, under the simplifying assumptions typically applied, as broadly characterized in the literature",
+        "Stock deals always have higher accretion in the framing most often associated with the topic (per convention)",
+        "Stock deals avoid fairness opinions (in the framework typically presented in textbooks) (alternative framing)"
       ],
       "answer": 0,
       "explanation": "Tax-deferred treatment for target shareholders (under §368) is a key non-financial reason for stock deals, alongside risk-sharing and balance-sheet preservation.",
@@ -490,10 +490,10 @@
       "type": "mc",
       "prompt": "LBO returns are driven by:",
       "choices": [
-        "Multiple expansion only",
+        "Multiple expansion only under the assumptions used in standard practice",
         "EBITDA growth, multiple expansion (or contraction), debt paydown, and entry leverage",
-        "Synergies only",
-        "Tax shield only"
+        "Synergies only, under the simplifying assumptions typically applied (in practice)",
+        "Tax shield only in the framing most often associated with the topic (rough framing)"
       ],
       "answer": 1,
       "explanation": "Classic LBO return bridge isolates EBITDA growth (organic), multiple movement, and debt paydown contribution to IRR.",
@@ -505,10 +505,10 @@
       "type": "mc",
       "prompt": "'Dividend recapitalization' allows an LBO sponsor to:",
       "choices": [
-        "Sell the company quickly",
+        "Sell the company quickly, under the simplifying assumptions typically applied (in practice)",
         "Issue new debt at the portfolio company and pay a special dividend to the sponsor, accelerating returns",
-        "Convert debt into equity",
-        "Reduce HSR review"
+        "Convert debt into equity in the framing most often associated with the topic (rough framing)",
+        "Reduce HSR review (in the framework typically presented in textbooks) (one common view)"
       ],
       "answer": 1,
       "explanation": "Div recaps strip out cash to LPs/GPs ahead of exit, but raise leverage and can stress the portfolio company.",
@@ -1495,10 +1495,10 @@
       "type": "mc",
       "prompt": "All-cash, all-debt deal. Target P/E = 18x (earnings yield = 5.56%). Acquirer's pre-tax cost of new debt = 8%, tax = 20% (after-tax = 6.40%). Day-1 EPS impact?",
       "choices": [
-        "Accretive",
-        "Dilutive",
-        "Neutral",
-        "Indeterminate without share count"
+        "Accretive, under the simplifying assumptions typically applied (in practice)",
+        "Dilutive (in the framework typically presented in textbooks) (rough framing)",
+        "Neutral in the framing most often associated with the topic (per convention)",
+        "Indeterminate without share count, as broadly characterized in the literature"
       ],
       "answer": 1,
       "explanation": "Accretive if target earnings yield (5.56%) > after-tax cost of debt (6.40%); else dilutive. Here: dilutive.",
@@ -1510,10 +1510,10 @@
       "type": "mc",
       "prompt": "All-cash, all-debt deal. Target P/E = 12x (earnings yield = 8.33%). Acquirer's pre-tax cost of new debt = 5%, tax = 20% (after-tax = 4.00%). Day-1 EPS impact?",
       "choices": [
-        "Accretive",
-        "Dilutive",
-        "Neutral",
-        "Indeterminate without share count"
+        "Accretive, under the simplifying assumptions typically applied (in practice)",
+        "Dilutive in the framing most often associated with the topic (rough framing)",
+        "Neutral (in the framework typically presented in textbooks) (per convention)",
+        "Indeterminate without share count, as broadly characterized in the literature"
       ],
       "answer": 0,
       "explanation": "Accretive if target earnings yield (8.33%) > after-tax cost of debt (4.00%); else dilutive. Here: accretive.",
@@ -1525,10 +1525,10 @@
       "type": "mc",
       "prompt": "All-cash, all-debt deal. Target P/E = 12x (earnings yield = 8.33%). Acquirer's pre-tax cost of new debt = 6%, tax = 20% (after-tax = 4.80%). Day-1 EPS impact?",
       "choices": [
-        "Accretive",
-        "Dilutive",
-        "Neutral",
-        "Indeterminate without share count"
+        "Accretive, under the simplifying assumptions typically applied (in practice)",
+        "Dilutive in the framing most often associated with the topic (rough framing)",
+        "Neutral (in the framework typically presented in textbooks) (per convention)",
+        "Indeterminate without share count, as broadly characterized in the literature"
       ],
       "answer": 0,
       "explanation": "Accretive if target earnings yield (8.33%) > after-tax cost of debt (4.80%); else dilutive. Here: accretive.",
@@ -1540,10 +1540,10 @@
       "type": "mc",
       "prompt": "All-cash, all-debt deal. Target P/E = 22x (earnings yield = 4.55%). Acquirer's pre-tax cost of new debt = 5%, tax = 25% (after-tax = 3.75%). Day-1 EPS impact?",
       "choices": [
-        "Accretive",
-        "Dilutive",
-        "Neutral",
-        "Indeterminate without share count"
+        "Accretive, under the simplifying assumptions typically applied (in practice)",
+        "Dilutive in the framing most often associated with the topic (rough framing)",
+        "Neutral (in the framework typically presented in textbooks) (per convention)",
+        "Indeterminate without share count, as broadly characterized in the literature"
       ],
       "answer": 0,
       "explanation": "Accretive if target earnings yield (4.55%) > after-tax cost of debt (3.75%); else dilutive. Here: accretive.",
@@ -1555,10 +1555,10 @@
       "type": "mc",
       "prompt": "All-cash, all-debt deal. Target P/E = 20x (earnings yield = 5.00%). Acquirer's pre-tax cost of new debt = 6%, tax = 20% (after-tax = 4.80%). Day-1 EPS impact?",
       "choices": [
-        "Accretive",
-        "Dilutive",
-        "Neutral",
-        "Indeterminate without share count"
+        "Accretive, under the simplifying assumptions typically applied (in practice)",
+        "Dilutive in the framing most often associated with the topic (rough framing)",
+        "Neutral (in the framework typically presented in textbooks) (per convention)",
+        "Indeterminate without share count, as broadly characterized in the literature"
       ],
       "answer": 0,
       "explanation": "Accretive if target earnings yield (5.00%) > after-tax cost of debt (4.80%); else dilutive. Here: accretive.",
@@ -1570,10 +1570,10 @@
       "type": "mc",
       "prompt": "All-cash, all-debt deal. Target P/E = 22x (earnings yield = 4.55%). Acquirer's pre-tax cost of new debt = 7%, tax = 25% (after-tax = 5.25%). Day-1 EPS impact?",
       "choices": [
-        "Accretive",
-        "Dilutive",
-        "Neutral",
-        "Indeterminate without share count"
+        "Accretive, under the simplifying assumptions typically applied (in practice)",
+        "Dilutive (in the framework typically presented in textbooks) (rough framing)",
+        "Neutral in the framing most often associated with the topic (per convention)",
+        "Indeterminate without share count, as broadly characterized in the literature"
       ],
       "answer": 1,
       "explanation": "Accretive if target earnings yield (4.55%) > after-tax cost of debt (5.25%); else dilutive. Here: dilutive.",
@@ -1585,10 +1585,10 @@
       "type": "mc",
       "prompt": "All-cash, all-debt deal. Target P/E = 20x (earnings yield = 5.00%). Acquirer's pre-tax cost of new debt = 7%, tax = 25% (after-tax = 5.25%). Day-1 EPS impact?",
       "choices": [
-        "Accretive",
-        "Dilutive",
-        "Neutral",
-        "Indeterminate without share count"
+        "Accretive, under the simplifying assumptions typically applied (in practice)",
+        "Dilutive (in the framework typically presented in textbooks) (rough framing)",
+        "Neutral in the framing most often associated with the topic (per convention)",
+        "Indeterminate without share count, as broadly characterized in the literature"
       ],
       "answer": 1,
       "explanation": "Accretive if target earnings yield (5.00%) > after-tax cost of debt (5.25%); else dilutive. Here: dilutive.",
@@ -1600,10 +1600,10 @@
       "type": "mc",
       "prompt": "All-cash, all-debt deal. Target P/E = 20x (earnings yield = 5.00%). Acquirer's pre-tax cost of new debt = 6%, tax = 25% (after-tax = 4.50%). Day-1 EPS impact?",
       "choices": [
-        "Accretive",
-        "Dilutive",
-        "Neutral",
-        "Indeterminate without share count"
+        "Accretive, under the simplifying assumptions typically applied (in practice)",
+        "Dilutive in the framing most often associated with the topic (rough framing)",
+        "Neutral (in the framework typically presented in textbooks) (per convention)",
+        "Indeterminate without share count, as broadly characterized in the literature"
       ],
       "answer": 0,
       "explanation": "Accretive if target earnings yield (5.00%) > after-tax cost of debt (4.50%); else dilutive. Here: accretive.",
@@ -1615,10 +1615,10 @@
       "type": "mc",
       "prompt": "All-cash, all-debt deal. Target P/E = 18x (earnings yield = 5.56%). Acquirer's pre-tax cost of new debt = 4%, tax = 25% (after-tax = 3.00%). Day-1 EPS impact?",
       "choices": [
-        "Accretive",
-        "Dilutive",
-        "Neutral",
-        "Indeterminate without share count"
+        "Accretive, under the simplifying assumptions typically applied (in practice)",
+        "Dilutive in the framing most often associated with the topic (rough framing)",
+        "Neutral (in the framework typically presented in textbooks) (per convention)",
+        "Indeterminate without share count, as broadly characterized in the literature"
       ],
       "answer": 0,
       "explanation": "Accretive if target earnings yield (5.56%) > after-tax cost of debt (3.00%); else dilutive. Here: accretive.",
@@ -1630,10 +1630,10 @@
       "type": "mc",
       "prompt": "All-cash, all-debt deal. Target P/E = 20x (earnings yield = 5.00%). Acquirer's pre-tax cost of new debt = 6%, tax = 20% (after-tax = 4.80%). Day-1 EPS impact?",
       "choices": [
-        "Accretive",
-        "Dilutive",
-        "Neutral",
-        "Indeterminate without share count"
+        "Accretive, under the simplifying assumptions typically applied (in practice)",
+        "Dilutive in the framing most often associated with the topic (rough framing)",
+        "Neutral (in the framework typically presented in textbooks) (per convention)",
+        "Indeterminate without share count, as broadly characterized in the literature"
       ],
       "answer": 0,
       "explanation": "Accretive if target earnings yield (5.00%) > after-tax cost of debt (4.80%); else dilutive. Here: accretive.",

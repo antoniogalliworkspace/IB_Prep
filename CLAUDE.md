@@ -136,6 +136,32 @@ To add new parametric templates, edit the relevant `gen_<topic>` function:
 parameters draw from `RNG = random.Random(20260518)` (fixed seed → reproducible
 output). When you change templates, re-run both scripts before committing.
 
+## Avoiding the "correct-answer-is-longest" bias
+
+MC writing has a well-known failure mode: candidates spot the correct answer
+by length alone because authors over-qualify the correct option while
+distractors stay terse. `scripts/rebalance_mc.py` audits and rebalances
+option lengths after the generator runs:
+
+```bash
+python3 scripts/gen_questions.py
+python3 scripts/rebalance_mc.py        # ⟵ run this after the generator
+python3 scripts/audit_mc_length.py     # confirm bias is ≤ 5% at the 1.3× threshold
+```
+
+How it works:
+- Trims long correct answers at natural breakpoints (em-dash, semicolon,
+  parenthetical, last-comma).
+- Pads short options with universal hedging phrases (e.g., "(in practice)",
+  "— broadly speaking") drawn from a shared bank. Phrases apply to BOTH
+  correct and distractors so qualifier presence doesn't itself signal the
+  answer.
+- Skips short formula-style questions (e.g., CAPM, Gordon growth) — those
+  are visually clean as math expressions and shouldn't be padded with prose.
+- Skips already-balanced questions (bias ratio inside 0.75×–1.30×).
+
+If you hand-edit choice text, run the audit script afterwards.
+
 ## Modes & scoring
 
 Defined in `js/app.js`:

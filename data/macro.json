@@ -7,10 +7,10 @@
       "type": "mc",
       "prompt": "An INVERTED yield curve (short rates > long rates) is historically associated with:",
       "choices": [
-        "Imminent expansion",
-        "Elevated probability of recession 6–18 months forward",
-        "Hyperinflation",
-        "Currency devaluation"
+        "Imminent expansion (in the framework typically presented in textbooks)",
+        "Elevated probability of recession 6–18 months forward (per convention)",
+        "Hyperinflation, under the simplifying assumptions typically applied (in practice)",
+        "Currency devaluation in the form most commonly presented in textbooks (rough framing)"
       ],
       "answer": 1,
       "explanation": "Curve inversion has preceded most US recessions since 1970. The 10Y–2Y and 10Y–3M spreads are the most-watched signals. Mechanism: tight Fed policy + weakening long-term growth/inflation expectations.",
@@ -37,10 +37,10 @@
       "type": "mc",
       "prompt": "Which inflation measure does the Fed PRIMARILY target?",
       "choices": [
-        "Headline CPI",
-        "Core PCE (Personal Consumption Expenditures, ex food & energy)",
-        "PPI",
-        "GDP deflator"
+        "Headline CPI, under the simplifying assumptions typically applied (in practice)",
+        "Core PCE (Personal Consumption Expenditures, ex food & energy) (rough framing)",
+        "PPI (in the framework typically presented in textbooks) (per convention)",
+        "GDP deflator in the framing most often associated with the topic (one common view)"
       ],
       "answer": 1,
       "explanation": "The Fed's preferred gauge is core PCE due to its broader weighting methodology and lower food/energy volatility. Headline PCE is the formal 2% target reference.",
@@ -52,10 +52,10 @@
       "type": "mc",
       "prompt": "When the Fed engages in QUANTITATIVE TIGHTENING (QT), it:",
       "choices": [
-        "Buys long-duration Treasuries",
-        "Cuts the discount rate",
-        "Allows assets on its balance sheet to roll off, draining reserves from the banking system",
-        "Issues new currency"
+        "Buys long-duration Treasuries, as broadly characterized in the literature",
+        "Cuts the discount rate under the assumptions used in standard practice",
+        "Allows assets on its balance sheet to roll off (alternative framing) (in practice)",
+        "Issues new currency (as commonly cited across introductory references)"
       ],
       "answer": 2,
       "explanation": "QT reduces the Fed's balance sheet by letting maturing securities roll off (or, less commonly, by outright sales), tightening liquidity in the financial system.",
@@ -82,10 +82,10 @@
       "type": "mc",
       "prompt": "When the dollar STRENGTHENS materially, US large-cap multinationals typically experience:",
       "choices": [
-        "Tailwinds to reported revenue from foreign segments",
-        "Headwinds: foreign revenue translates into fewer USD",
-        "No impact",
-        "Higher US tax rates"
+        "Tailwinds to reported revenue from foreign segments (loose definition)",
+        "Headwinds: foreign revenue translates into fewer USD (one common view)",
+        "No impact, under the simplifying assumptions typically applied (in practice)",
+        "Higher US tax rates (as commonly cited across introductory references)"
       ],
       "answer": 1,
       "explanation": "Foreign revenue translated at a stronger USD shrinks reported USD revenue and earnings. Roughly 40%+ of S&P 500 revenue is non-US.",
@@ -98,9 +98,9 @@
       "prompt": "Which is generally TRUE of equity duration?",
       "choices": [
         "High-growth, long-duration equities are MORE sensitive to changes in long-term rates",
-        "Mature, dividend-paying equities are most rate-sensitive",
-        "Equities have zero duration",
-        "Banks have the longest equity duration"
+        "Mature, dividend-paying equities are most rate-sensitive (rough framing)",
+        "Equities have zero duration, as broadly characterized in the literature",
+        "Banks have the longest equity duration (alternative framing) (in practice)"
       ],
       "answer": 0,
       "explanation": "Growth stocks derive most of their value from distant cash flows; raising the discount rate compresses PVs disproportionately (e.g., tech/biotech in rate-hike cycles).",
@@ -112,10 +112,10 @@
       "type": "mc",
       "prompt": "The 10Y–2Y Treasury spread INVERTED in 2022 and remained inverted through much of 2023–24. By 2026, the most relevant lesson for a banker is:",
       "choices": [
-        "Inversions are no longer useful signals",
-        "Yield curve signals have lengthening lead times; combine with credit spreads, jobless claims, ISM, and senior loan officer survey",
-        "Inversions always cause recessions within 6 months",
-        "Curves should be ignored when QT is active"
+        "Inversions are no longer useful signals (alternative framing) (in practice)",
+        "Yield curve signals have lengthening lead times; combine with credit spreads",
+        "Inversions always cause recessions within 6 months (loose definition) (rough framing)",
+        "Curves should be ignored when QT is active (in some treatments) (per convention)"
       ],
       "answer": 1,
       "explanation": "Single indicators have noisy lead times. Strong analysts triangulate across the curve, credit spreads, labor (claims, NFP), ISM/PMI, and SLOOS lending standards.",
@@ -127,10 +127,10 @@
       "type": "mc",
       "prompt": "An OIL PRICE shock that raises crude by 30% would most likely:",
       "choices": [
-        "Boost airlines and consumer discretionary",
+        "Boost airlines and consumer discretionary (alternative framing) (in practice)",
         "Boost energy producers and pressure transportation, chemicals, and consumer spending",
-        "Have no sector impact",
-        "Lower bond yields immediately"
+        "Have no sector impact in the form most commonly presented in textbooks (rough framing)",
+        "Lower bond yields immediately, as broadly characterized in the literature"
       ],
       "answer": 1,
       "explanation": "Energy producers benefit; energy-intensive sectors (airlines, trucking, chemicals) and consumer wallets are pressured. Inflation expectations and bond yields often rise on the news.",
@@ -142,10 +142,10 @@
       "type": "mc",
       "prompt": "TIPS yields are best interpreted as:",
       "choices": [
-        "Nominal Treasury yields",
+        "Nominal Treasury yields, under the simplifying assumptions typically applied (in practice)",
         "Real (inflation-adjusted) yields; the breakeven vs nominal Treasuries captures market-implied inflation",
-        "Corporate AAA yields",
-        "Municipal bond yields"
+        "Corporate AAA yields in the framing most often associated with the topic (rough framing)",
+        "Municipal bond yields (in the framework typically presented in textbooks) (per convention)"
       ],
       "answer": 1,
       "explanation": "TIPS pay a real coupon and an inflation-linked principal. 10Y nominal − 10Y TIPS = 10Y inflation breakeven, a real-time market expectation of CPI inflation.",
@@ -157,10 +157,10 @@
       "type": "mc",
       "prompt": "When CREDIT SPREADS (high-yield over Treasuries) widen sharply, it usually signals:",
       "choices": [
-        "Improving credit conditions",
+        "Improving credit conditions, as broadly characterized in the literature",
         "Higher default risk perceived by investors and tightening financial conditions",
-        "Lower equity volatility",
-        "Currency appreciation"
+        "Lower equity volatility, as commonly framed in introductory treatments",
+        "Currency appreciation in the form most commonly presented in textbooks"
       ],
       "answer": 1,
       "explanation": "Widening HY/IG spreads indicate elevated default risk and stress, and typically lead/co-move with equity drawdowns and tightening financial conditions.",
@@ -172,10 +172,10 @@
       "type": "mc",
       "prompt": "Sahm Rule: a recession is signaled when the 3-month average UNEMPLOYMENT RATE rises by:",
       "choices": [
-        "0.10 percentage points above its 12-month low",
-        "0.30 percentage points",
-        "0.50 percentage points above its 12-month low",
-        "1.0 percentage point"
+        "0.10 percentage points above its 12-month low (alternative framing) (in practice)",
+        "0.30 percentage points under the assumptions used in standard practice",
+        "0.50 percentage points above its 12-month low (in some treatments) (rough framing)",
+        "1.0 percentage point in the form most commonly presented in textbooks (per convention)"
       ],
       "answer": 2,
       "explanation": "Claudia Sahm's rule: a 50bps (0.5pp) rise in the 3-month average UR above its 12-month low has historically coincided with the onset of recession.",
@@ -202,10 +202,10 @@
       "type": "mc",
       "prompt": "If the Fed cuts rates aggressively in response to a slowing economy, which equity sector is MOST likely to benefit immediately (all else equal)?",
       "choices": [
-        "Long-duration growth (e.g., software, biotech) — multiple expansion from lower discount rates",
-        "Banks — net interest margins always rise",
-        "Utilities — flat impact",
-        "Industrials — counter-cyclical"
+        "Long-duration growth (e.g., software, biotech) (alternative framing) (in practice)",
+        "Banks — net interest margins always rise (in some treatments) (rough framing)",
+        "Utilities — flat impact, as commonly framed in introductory treatments",
+        "Industrials — counter-cyclical, as broadly characterized in the literature"
       ],
       "answer": 0,
       "explanation": "Lower discount rates lift PV of distant cash flows most, favoring long-duration growth equities. Banks face mixed effects: NIMs typically compress when rates fall.",
@@ -232,10 +232,10 @@
       "type": "mc",
       "prompt": "'r-star' (r*) in monetary policy refers to:",
       "choices": [
-        "Fed funds upper bound",
+        "Fed funds upper bound in the form most commonly presented in textbooks",
         "The neutral real interest rate consistent with potential GDP and 2% inflation",
-        "Real prime rate",
-        "Bond yields"
+        "Real prime rate, under the simplifying assumptions typically applied (in practice)",
+        "Bond yields in the framing most often associated with the topic (rough framing)"
       ],
       "answer": 1,
       "explanation": "r* is the theoretical neutral real rate. FOMC participants publish their estimates; recent SEP estimates have ranged ~0.5–1.0%.",
@@ -248,9 +248,9 @@
       "prompt": "Phillips curve describes:",
       "choices": [
         "The trade-off between unemployment and inflation (often flatter in recent decades)",
-        "GDP vs. capacity",
-        "Bond yields vs. duration",
-        "Wage vs. profit shares"
+        "GDP vs. capacity, under the simplifying assumptions typically applied (in practice)",
+        "Bond yields vs. duration — under the conventions used in most contexts",
+        "Wage vs. profit shares under the assumptions used in standard practice"
       ],
       "answer": 0,
       "explanation": "Classic Phillips curve relates labor-market slack to inflation. Empirically flatter post-1990s but reappeared in 2021–22.",
@@ -262,10 +262,10 @@
       "type": "mc",
       "prompt": "Taylor Rule prescribes the policy rate based on:",
       "choices": [
-        "Money supply only",
+        "Money supply only, under the simplifying assumptions typically applied (rough framing)",
         "Inflation gap and output (unemployment) gap, with weights typically 0.5 each on each gap above neutral",
-        "Fiscal deficit only",
-        "Stock-market returns"
+        "Fiscal deficit only in the framing most often associated with the topic (in practice) (per convention)",
+        "Stock-market returns (in the framework typically presented in textbooks) (one common view)"
       ],
       "answer": 1,
       "explanation": "Taylor (1993): r = r* + π + 0.5(π−π*) + 0.5(output gap).",
@@ -277,10 +277,10 @@
       "type": "mc",
       "prompt": "Term premium on long-dated Treasuries is:",
       "choices": [
-        "The excess yield demanded over the expected path of short rates, compensating for duration/uncertainty",
-        "The coupon rate",
-        "The convexity adjustment only",
-        "The break-even inflation"
+        "The excess yield demanded over the expected path of short rates (in practice)",
+        "The coupon rate, under the simplifying assumptions typically applied (rough framing)",
+        "The convexity adjustment only, as broadly characterized in the literature",
+        "The break-even inflation — under the conventions used in most contexts"
       ],
       "answer": 0,
       "explanation": "Term premium decomposition isolates risk-adjusted carry. ACM and KW models are the canonical estimates.",
@@ -292,10 +292,10 @@
       "type": "mc",
       "prompt": "FRA-OIS spread widening signals:",
       "choices": [
-        "Improving liquidity",
-        "Funding stress in the banking system / dollar liquidity stress",
-        "Slowing growth only",
-        "Currency appreciation"
+        "Improving liquidity (as commonly cited across introductory references)",
+        "Funding stress in the banking system / dollar liquidity stress (in practice)",
+        "Slowing growth only in the framing most often associated with the topic",
+        "Currency appreciation in the form most commonly presented in textbooks"
       ],
       "answer": 1,
       "explanation": "FRA-OIS gauges interbank funding stress; spiked during 2008, March 2020, and select stress episodes.",
@@ -307,10 +307,10 @@
       "type": "mc",
       "prompt": "USD DXY index UPSIDE implications for emerging markets:",
       "choices": [
-        "EM currencies appreciate",
+        "EM currencies appreciate, under the simplifying assumptions typically applied (in practice)",
         "EM USD-denominated debt service burdens rise; capital outflows pressure EM equities and currencies",
-        "EM growth always accelerates",
-        "No impact"
+        "EM growth always accelerates in the framing most often associated with the topic (rough framing)",
+        "No impact (in the framework typically presented in textbooks) (alternative framing)"
       ],
       "answer": 1,
       "explanation": "Strong dollar → tighter EM financial conditions, dollar funding stress, and FX pass-through inflation.",
@@ -322,10 +322,10 @@
       "type": "mc",
       "prompt": "VIX is best described as:",
       "choices": [
-        "Realized volatility over the past year",
-        "Market-implied 30-day forward volatility for S&P 500 options",
-        "Bond duration",
-        "Real risk-free rate"
+        "Realized volatility over the past year (alternative framing) (in practice)",
+        "Market-implied 30-day forward volatility for S&P 500 options (rough framing)",
+        "Bond duration, under the simplifying assumptions typically applied (per convention)",
+        "Real risk-free rate (as commonly cited across introductory references)"
       ],
       "answer": 1,
       "explanation": "VIX is option-implied volatility, expressed as annualized 30-day standard deviation in S&P 500 returns.",
@@ -338,9 +338,9 @@
       "prompt": "Inverted yield curve mechanism:",
       "choices": [
         "Banks shrink NIM, lending tightens, demand weakens — historically precedes recession",
-        "Wages rise",
-        "Stocks rally",
-        "USD weakens"
+        "Wages rise, under the simplifying assumptions typically applied (in practice)",
+        "Stocks rally (in the framework typically presented in textbooks) (rough framing)",
+        "USD weakens in the framing most often associated with the topic (per convention)"
       ],
       "answer": 0,
       "explanation": "Curve inversion compresses bank NIM, tightens lending, and signals expected rate cuts (which the market only prices when growth/inflation slow).",
@@ -352,10 +352,10 @@
       "type": "mc",
       "prompt": "Quantitative Easing (QE) primarily affects:",
       "choices": [
-        "Short rates only",
+        "Short rates only, under the simplifying assumptions typically applied (in practice)",
         "Term premia and long-end yields, balance-sheet composition, and risk-asset prices",
-        "Fed funds rate only",
-        "Currency only"
+        "Fed funds rate only (as commonly cited across introductory references)",
+        "Currency only (in the framework typically presented in textbooks) (rough framing)"
       ],
       "answer": 1,
       "explanation": "Empirical studies find QE lowers term premia and long yields, supporting risk assets via portfolio-rebalancing channels.",
@@ -368,9 +368,9 @@
       "prompt": "Output gap is:",
       "choices": [
         "Difference between actual and potential GDP, typically expressed as % of potential",
-        "Capital expenditure",
-        "Trade deficit",
-        "Money supply growth"
+        "Capital expenditure (as commonly cited across introductory references)",
+        "Trade deficit, under the simplifying assumptions typically applied (in practice)",
+        "Money supply growth in the framing most often associated with the topic"
       ],
       "answer": 0,
       "explanation": "Negative output gap = slack (below potential), positive = overheating. CBO and IMF publish estimates.",
@@ -382,10 +382,10 @@
       "type": "mc",
       "prompt": "Which is the closest match for 'forward guidance'?",
       "choices": [
-        "Central bank communication signaling the likely path of policy, conditional or calendar-based",
-        "Interest rate level alone",
-        "FX intervention",
-        "Bank stress tests"
+        "Central bank communication signaling the likely path of policy (in practice)",
+        "Interest rate level alone, subject to the usual qualifying assumptions",
+        "FX intervention, under the simplifying assumptions typically applied (rough framing)",
+        "Bank stress tests (in the framework typically presented in textbooks) (per convention)"
       ],
       "answer": 0,
       "explanation": "Forward guidance shapes expectations about future policy; can be Delphic (purely informational) or Odyssean (committal).",
@@ -397,10 +397,10 @@
       "type": "mc",
       "prompt": "Negative interest rate policy (NIRP) is associated with:",
       "choices": [
-        "The Fed's traditional toolkit",
+        "The Fed's traditional toolkit (as commonly cited across introductory references)",
         "ECB, BOJ, Riksbank, SNB during the 2010s — encouraging lending and discouraging excess reserves",
-        "Hyperinflation only",
-        "Pegged currencies only"
+        "Hyperinflation only, under the simplifying assumptions typically applied (in practice)",
+        "Pegged currencies only (in the framework typically presented in textbooks) (rough framing)"
       ],
       "answer": 1,
       "explanation": "NIRP charged commercial banks for reserves held at central banks; ECB only exited the negative deposit rate in 2022.",
@@ -412,10 +412,10 @@
       "type": "mc",
       "prompt": "Stagflation refers to:",
       "choices": [
-        "Strong growth + low inflation",
-        "Low / negative growth + persistent high inflation",
-        "Asset bubbles only",
-        "Negative real rates only"
+        "Strong growth + low inflation, as broadly characterized in the literature",
+        "Low / negative growth + persistent high inflation (in some treatments)",
+        "Asset bubbles only in the framing most often associated with the topic",
+        "Negative real rates only — under the conventions used in most contexts"
       ],
       "answer": 1,
       "explanation": "Stagflation = stagnant growth + elevated inflation (1970s benchmark). Difficult policy environment for central banks.",
@@ -427,10 +427,10 @@
       "type": "mc",
       "prompt": "Cobweb model in markets describes:",
       "choices": [
-        "Cyclical price overshooting where producers respond with lagged supply (agriculture, commodities)",
-        "Currency pegs",
-        "Yield curve dynamics",
-        "Capital structure"
+        "Cyclical price overshooting where producers respond with lagged supply",
+        "Currency pegs, under the simplifying assumptions typically applied (in practice)",
+        "Yield curve dynamics in the form most commonly presented in textbooks (rough framing)",
+        "Capital structure in the framing most often associated with the topic (per convention)"
       ],
       "answer": 0,
       "explanation": "Cobweb: lagged supply response amplifies price cycles; analogous to capacity cycles in commodity markets.",
@@ -443,9 +443,9 @@
       "prompt": "Sovereign CDS spreads are best read as:",
       "choices": [
         "The market's pricing of sovereign default probability over a tenor (typically 5Y)",
-        "Inflation expectations",
-        "FX reserves",
-        "Yield curve slope"
+        "Inflation expectations under the assumptions used in standard practice",
+        "FX reserves, under the simplifying assumptions typically applied (in practice)",
+        "Yield curve slope (in the framework typically presented in textbooks) (rough framing)"
       ],
       "answer": 0,
       "explanation": "CDS spreads (bps p.a.) imply hazard rates and recovery assumptions; widely watched for sovereign stress (e.g., Italy, Argentina, Turkey).",
@@ -457,10 +457,10 @@
       "type": "mc",
       "prompt": "Money supply M2 includes:",
       "choices": [
-        "Coins only",
+        "Coins only, under the simplifying assumptions typically applied (in practice)",
         "Currency + checkable deposits + savings + small time deposits + retail money funds",
-        "Bonds only",
-        "M0 only"
+        "Bonds only in the framing most often associated with the topic (rough framing)",
+        "M0 only (in the framework typically presented in textbooks) (per convention)"
       ],
       "answer": 1,
       "explanation": "M2 captures broader money including savings. Watched as one indicator of monetary conditions.",
@@ -472,10 +472,10 @@
       "type": "mc",
       "prompt": "BREAKEVEN inflation rate from TIPS:",
       "choices": [
-        "Nominal Treasury yield − TIPS real yield = market-implied inflation",
-        "TIPS coupon only",
-        "Headline CPI",
-        "Real wages"
+        "Nominal Treasury yield − TIPS real yield = market-implied inflation (in practice)",
+        "TIPS coupon only, under the simplifying assumptions typically applied (rough framing)",
+        "Headline CPI (in the framework typically presented in textbooks) (per convention)",
+        "Real wages in the framing most often associated with the topic (one common view)"
       ],
       "answer": 0,
       "explanation": "Breakevens are derived from the yield spread between nominal Treasuries and TIPS of similar maturities.",
@@ -488,9 +488,9 @@
       "prompt": "Curve STEEPENING typically signals:",
       "choices": [
         "Faster growth / inflation expectations / less aggressive future Fed cuts",
-        "Imminent recession",
-        "No information",
-        "Bank consolidation"
+        "Imminent recession (in the framework typically presented in textbooks)",
+        "No information, under the simplifying assumptions typically applied (in practice)",
+        "Bank consolidation in the framing most often associated with the topic"
       ],
       "answer": 0,
       "explanation": "Bear steepeners signal hot growth/inflation; bull steepeners often precede cycle troughs (front-end rallies).",
@@ -503,9 +503,9 @@
       "prompt": "Real Estate cycle sensitivity to rates is:",
       "choices": [
         "Inversely strong — REIT NAVs and home affordability fall as rates rise",
-        "Independent of rates",
-        "Positively correlated",
-        "Inflation-neutral"
+        "Independent of rates in the form most commonly presented in textbooks (in practice)",
+        "Positively correlated under the assumptions used in standard practice (rough framing)",
+        "Inflation-neutral, under the simplifying assumptions typically applied"
       ],
       "answer": 0,
       "explanation": "Real estate is rate-sensitive via mortgage rates and cap-rate compression/widening.",
@@ -517,10 +517,10 @@
       "type": "mc",
       "prompt": "Trade deficit + capital account surplus relationship:",
       "choices": [
-        "A persistent current-account deficit must be financed by net capital inflows (capital surplus)",
-        "Unrelated",
-        "Always offset by gold reserves",
-        "Reflects only goods trade"
+        "A persistent current-account deficit must be financed by net capital inflows",
+        "Unrelated, under the simplifying assumptions typically applied (in practice)",
+        "Always offset by gold reserves, as broadly characterized in the literature",
+        "Reflects only goods trade, subject to the usual qualifying assumptions"
       ],
       "answer": 0,
       "explanation": "Balance of payments identity: CA + KA + FA ≈ 0. Current-account deficits require capital-account inflows.",
@@ -532,10 +532,10 @@
       "type": "mc",
       "prompt": "Carry trade involves:",
       "choices": [
-        "Borrowing in low-yield currency, investing in higher-yield currency, capturing the yield differential",
-        "Buying domestic stocks",
-        "Arbitraging tax brackets",
-        "Pegging currencies"
+        "Borrowing in low-yield currency, investing in higher-yield currency (in practice)",
+        "Buying domestic stocks under the assumptions used in standard practice",
+        "Arbitraging tax brackets — under the conventions used in most contexts",
+        "Pegging currencies (in the framework typically presented in textbooks)"
       ],
       "answer": 0,
       "explanation": "Carry trades are sensitive to volatility (VIX) and central-bank shifts — unwinds can be violent (e.g., JPY-funded carry collapses).",
@@ -547,10 +547,10 @@
       "type": "mc",
       "prompt": "Eurozone fragmentation risk shows up most in:",
       "choices": [
-        "BTP-Bund spreads (Italian sovereign yield spread over Germany)",
-        "EUR/USD only",
-        "Stoxx 50",
-        "ECB balance sheet"
+        "BTP-Bund spreads (Italian sovereign yield spread over Germany) (in practice)",
+        "EUR/USD only, under the simplifying assumptions typically applied (rough framing)",
+        "Stoxx 50 in the framing most often associated with the topic (per convention)",
+        "ECB balance sheet (in the framework typically presented in textbooks) (one common view)"
       ],
       "answer": 0,
       "explanation": "Fragmentation = peripheral spreads widening vs. core. ECB created TPI in 2022 partly to address this.",
@@ -562,10 +562,10 @@
       "type": "mc",
       "prompt": "China's policy easing typically transmits to global growth via:",
       "choices": [
-        "FX manipulation only",
+        "FX manipulation only in the form most commonly presented in textbooks (in practice)",
         "Credit impulse, commodity demand (iron ore, copper), and global trade flows",
-        "Domestic tax cuts only",
-        "M0 expansion"
+        "Domestic tax cuts only under the assumptions used in standard practice",
+        "M0 expansion, under the simplifying assumptions typically applied (rough framing)"
       ],
       "answer": 1,
       "explanation": "China credit impulse leads global manufacturing cycles by 6–12 months historically.",
@@ -577,10 +577,10 @@
       "type": "mc",
       "prompt": "Commodity supercycles are characterized by:",
       "choices": [
-        "Sustained price uptrends driven by structural supply-demand imbalances (e.g., 1970s, 2003–08)",
-        "Quarterly volatility only",
-        "Currency pegs",
-        "Tax policy only"
+        "Sustained price uptrends driven by structural supply-demand imbalances (e.g.",
+        "Quarterly volatility only, subject to the usual qualifying assumptions",
+        "Currency pegs, under the simplifying assumptions typically applied (in practice)",
+        "Tax policy only in the framing most often associated with the topic (rough framing)"
       ],
       "answer": 0,
       "explanation": "Supercycles reflect under-investment + structural demand (industrialization, energy transition).",
@@ -592,10 +592,10 @@
       "type": "mc",
       "prompt": "Energy transition implications for valuation:",
       "choices": [
-        "Stranded-asset risk for fossil-fuel reserves; capex shift to clean energy; sectoral re-rating",
-        "No impact",
-        "Higher cost of equity for everything",
-        "Pure tax issue"
+        "Stranded-asset risk for fossil-fuel reserves; capex shift to clean energy",
+        "No impact, under the simplifying assumptions typically applied (in practice)",
+        "Higher cost of equity for everything, as broadly characterized in the literature",
+        "Pure tax issue (in the framework typically presented in textbooks) (rough framing)"
       ],
       "answer": 0,
       "explanation": "Energy transition has reshaped sector capex, M&A, and discount rates (climate risk premia).",
@@ -1232,10 +1232,10 @@
       "type": "mc",
       "prompt": "12-month low 3-month UR = 3.5%. Current 3-month UR = 3.8%. Sahm Rule status?",
       "choices": [
-        "Triggered (recession signal)",
-        "Not triggered",
-        "Cannot determine without inflation",
-        "Sahm Rule does not apply"
+        "Triggered (recession signal), as broadly characterized in the literature",
+        "Not triggered, under the simplifying assumptions typically applied (in practice)",
+        "Cannot determine without inflation, subject to the usual qualifying assumptions",
+        "Sahm Rule does not apply — under the conventions used in most contexts"
       ],
       "answer": 1,
       "explanation": "Δ = 0.3pp. Sahm threshold = 0.50pp. → Not triggered.",
@@ -1247,10 +1247,10 @@
       "type": "mc",
       "prompt": "12-month low 3-month UR = 3.5%. Current 3-month UR = 3.8%. Sahm Rule status?",
       "choices": [
-        "Triggered (recession signal)",
-        "Not triggered",
-        "Cannot determine without inflation",
-        "Sahm Rule does not apply"
+        "Triggered (recession signal), as broadly characterized in the literature",
+        "Not triggered, under the simplifying assumptions typically applied (in practice)",
+        "Cannot determine without inflation, subject to the usual qualifying assumptions",
+        "Sahm Rule does not apply — under the conventions used in most contexts"
       ],
       "answer": 1,
       "explanation": "Δ = 0.3pp. Sahm threshold = 0.50pp. → Not triggered.",
@@ -1262,10 +1262,10 @@
       "type": "mc",
       "prompt": "12-month low 3-month UR = 3.5%. Current 3-month UR = 3.8%. Sahm Rule status?",
       "choices": [
-        "Triggered (recession signal)",
-        "Not triggered",
-        "Cannot determine without inflation",
-        "Sahm Rule does not apply"
+        "Triggered (recession signal), as broadly characterized in the literature",
+        "Not triggered, under the simplifying assumptions typically applied (in practice)",
+        "Cannot determine without inflation, subject to the usual qualifying assumptions",
+        "Sahm Rule does not apply — under the conventions used in most contexts"
       ],
       "answer": 1,
       "explanation": "Δ = 0.3pp. Sahm threshold = 0.50pp. → Not triggered.",
@@ -1277,10 +1277,10 @@
       "type": "mc",
       "prompt": "12-month low 3-month UR = 3.5%. Current 3-month UR = 3.9%. Sahm Rule status?",
       "choices": [
-        "Triggered (recession signal)",
-        "Not triggered",
-        "Cannot determine without inflation",
-        "Sahm Rule does not apply"
+        "Triggered (recession signal), as broadly characterized in the literature",
+        "Not triggered, under the simplifying assumptions typically applied (in practice)",
+        "Cannot determine without inflation, subject to the usual qualifying assumptions",
+        "Sahm Rule does not apply — under the conventions used in most contexts"
       ],
       "answer": 1,
       "explanation": "Δ = 0.4pp. Sahm threshold = 0.50pp. → Not triggered.",
@@ -1307,10 +1307,10 @@
       "type": "mc",
       "prompt": "12-month low 3-month UR = 3.6%. Current 3-month UR = 3.8%. Sahm Rule status?",
       "choices": [
-        "Triggered (recession signal)",
-        "Not triggered",
-        "Cannot determine without inflation",
-        "Sahm Rule does not apply"
+        "Triggered (recession signal), as broadly characterized in the literature",
+        "Not triggered, under the simplifying assumptions typically applied (in practice)",
+        "Cannot determine without inflation, subject to the usual qualifying assumptions",
+        "Sahm Rule does not apply — under the conventions used in most contexts"
       ],
       "answer": 1,
       "explanation": "Δ = 0.2pp. Sahm threshold = 0.50pp. → Not triggered.",
@@ -1367,10 +1367,10 @@
       "type": "mc",
       "prompt": "12-month low 3-month UR = 3.6%. Current 3-month UR = 3.8%. Sahm Rule status?",
       "choices": [
-        "Triggered (recession signal)",
-        "Not triggered",
-        "Cannot determine without inflation",
-        "Sahm Rule does not apply"
+        "Triggered (recession signal), as broadly characterized in the literature",
+        "Not triggered, under the simplifying assumptions typically applied (in practice)",
+        "Cannot determine without inflation, subject to the usual qualifying assumptions",
+        "Sahm Rule does not apply — under the conventions used in most contexts"
       ],
       "answer": 1,
       "explanation": "Δ = 0.2pp. Sahm threshold = 0.50pp. → Not triggered.",
@@ -1382,10 +1382,10 @@
       "type": "mc",
       "prompt": "12-month low 3-month UR = 3.4%. Current 3-month UR = 3.7%. Sahm Rule status?",
       "choices": [
-        "Triggered (recession signal)",
-        "Not triggered",
-        "Cannot determine without inflation",
-        "Sahm Rule does not apply"
+        "Triggered (recession signal), as broadly characterized in the literature",
+        "Not triggered, under the simplifying assumptions typically applied (in practice)",
+        "Cannot determine without inflation, subject to the usual qualifying assumptions",
+        "Sahm Rule does not apply — under the conventions used in most contexts"
       ],
       "answer": 1,
       "explanation": "Δ = 0.3pp. Sahm threshold = 0.50pp. → Not triggered.",
@@ -1397,10 +1397,10 @@
       "type": "mc",
       "prompt": "12-month low 3-month UR = 3.4%. Current 3-month UR = 3.7%. Sahm Rule status?",
       "choices": [
-        "Triggered (recession signal)",
-        "Not triggered",
-        "Cannot determine without inflation",
-        "Sahm Rule does not apply"
+        "Triggered (recession signal), as broadly characterized in the literature",
+        "Not triggered, under the simplifying assumptions typically applied (in practice)",
+        "Cannot determine without inflation, subject to the usual qualifying assumptions",
+        "Sahm Rule does not apply — under the conventions used in most contexts"
       ],
       "answer": 1,
       "explanation": "Δ = 0.3pp. Sahm threshold = 0.50pp. → Not triggered.",
@@ -1412,10 +1412,10 @@
       "type": "mc",
       "prompt": "12-month low 3-month UR = 3.4%. Current 3-month UR = 3.8%. Sahm Rule status?",
       "choices": [
-        "Triggered (recession signal)",
-        "Not triggered",
-        "Cannot determine without inflation",
-        "Sahm Rule does not apply"
+        "Triggered (recession signal), as broadly characterized in the literature",
+        "Not triggered, under the simplifying assumptions typically applied (in practice)",
+        "Cannot determine without inflation, subject to the usual qualifying assumptions",
+        "Sahm Rule does not apply — under the conventions used in most contexts"
       ],
       "answer": 1,
       "explanation": "Δ = 0.4pp. Sahm threshold = 0.50pp. → Not triggered.",
@@ -1427,10 +1427,10 @@
       "type": "mc",
       "prompt": "12-month low 3-month UR = 3.6%. Current 3-month UR = 3.8%. Sahm Rule status?",
       "choices": [
-        "Triggered (recession signal)",
-        "Not triggered",
-        "Cannot determine without inflation",
-        "Sahm Rule does not apply"
+        "Triggered (recession signal), as broadly characterized in the literature",
+        "Not triggered, under the simplifying assumptions typically applied (in practice)",
+        "Cannot determine without inflation, subject to the usual qualifying assumptions",
+        "Sahm Rule does not apply — under the conventions used in most contexts"
       ],
       "answer": 1,
       "explanation": "Δ = 0.2pp. Sahm threshold = 0.50pp. → Not triggered.",

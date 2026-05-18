@@ -7,10 +7,10 @@
       "type": "mc",
       "prompt": "Which cash flow stream should be discounted at WACC?",
       "choices": [
-        "Free Cash Flow to Equity",
-        "Unlevered Free Cash Flow (FCFF)",
-        "Net Income",
-        "Dividends"
+        "Free Cash Flow to Equity — under the conventions used in most contexts",
+        "Unlevered Free Cash Flow (FCFF), as broadly characterized in the literature",
+        "Net Income, under the simplifying assumptions typically applied (in practice)",
+        "Dividends in the framing most often associated with the topic (rough framing)"
       ],
       "answer": 1,
       "explanation": "FCFF (cash flow to all capital providers) is discounted at WACC, yielding Enterprise Value. FCFE is discounted at cost of equity to yield equity value.",
@@ -48,10 +48,10 @@
       "type": "mc",
       "prompt": "Exit Multiple Method terminal value uses:",
       "choices": [
-        "FCFn · (1 + g) / WACC",
-        "EBITDA in the final forecast year × an EV/EBITDA exit multiple",
-        "Net income × forward P/E",
-        "Book value × P/B"
+        "FCFn · (1 + g) / WACC in the form most commonly presented in textbooks",
+        "EBITDA in the final forecast year × an EV/EBITDA exit multiple (in practice)",
+        "Net income × forward P/E — under the conventions used in most contexts",
+        "Book value × P/B, under the simplifying assumptions typically applied (rough framing)"
       ],
       "answer": 1,
       "explanation": "Exit multiple TV = Terminal-year EBITDA × selected exit multiple, typically benchmarked to current trading or transaction multiples for the sector.",
@@ -74,10 +74,10 @@
       "type": "mc",
       "prompt": "Mid-year convention assumes:",
       "choices": [
-        "Cash flows arrive at year-end",
+        "Cash flows arrive at year-end, as broadly characterized in the literature",
         "Cash flows arrive evenly across the year, approximated by mid-year discounting",
-        "Cash flows are received only in Q1",
-        "All cash flows occur at t=0"
+        "Cash flows are received only in Q1, subject to the usual qualifying assumptions",
+        "All cash flows occur at t=0 — under the conventions used in most contexts"
       ],
       "answer": 1,
       "explanation": "Mid-year convention discounts each year's cash flow by t − 0.5 instead of t. This more accurately reflects cash arriving throughout the year and raises PV vs end-of-year.",
@@ -99,10 +99,10 @@
       "type": "mc",
       "prompt": "In a DCF, raising WACC will most likely:",
       "choices": [
-        "Increase EV",
-        "Decrease EV",
-        "Have no effect on EV",
-        "Increase only the terminal value"
+        "Increase EV, under the simplifying assumptions typically applied (in practice)",
+        "Decrease EV in the framing most often associated with the topic (rough framing)",
+        "Have no effect on EV in the form most commonly presented in textbooks (per convention)",
+        "Increase only the terminal value, as broadly characterized in the literature"
       ],
       "answer": 1,
       "explanation": "Higher discount rate → smaller PVs of FCF and terminal value → lower EV.",
@@ -114,10 +114,10 @@
       "type": "mc",
       "prompt": "Which constraint should always hold for the terminal growth rate g in a perpetual DCF?",
       "choices": [
-        "g must equal WACC",
+        "g must equal WACC, under the simplifying assumptions typically applied",
         "g must be less than WACC and not exceed long-term GDP / inflation expectations",
-        "g must exceed WACC",
-        "g must be zero"
+        "g must exceed WACC in the framing most often associated with the topic",
+        "g must be zero (in the framework typically presented in textbooks) (in practice)"
       ],
       "answer": 1,
       "explanation": "g < WACC is mathematically required; economically, g should not exceed long-run nominal GDP growth, otherwise the company would eventually exceed the size of the economy.",
@@ -129,10 +129,10 @@
       "type": "mc",
       "prompt": "Terminal value typically represents what % of total DCF enterprise value?",
       "choices": [
-        "10–20%",
-        "30–50%",
-        "60–80% (commonly even higher for growth businesses)",
-        "Less than 5%"
+        "10–20%, under the simplifying assumptions typically applied (in practice)",
+        "30–50% in the framing most often associated with the topic (rough framing)",
+        "60–80% (commonly even higher for growth businesses) — broadly speaking",
+        "Less than 5% (in the framework typically presented in textbooks) (per convention)"
       ],
       "answer": 2,
       "explanation": "Terminal value typically accounts for the majority of DCF EV — often 70–80%+ — which is why TV assumptions warrant heavy sensitivity testing.",
@@ -144,10 +144,10 @@
       "type": "mc",
       "prompt": "To convert Enterprise Value from a DCF into equity value per share, you should:",
       "choices": [
-        "Subtract debt, subtract preferred, subtract minority interest, add cash, then divide by diluted shares",
-        "Subtract debt, divide by basic shares",
-        "Add debt, subtract cash, divide by diluted shares",
-        "Multiply EV by tax rate"
+        "Subtract debt, subtract preferred, subtract minority interest, add cash",
+        "Subtract debt, divide by basic shares (alternative framing) (in practice)",
+        "Add debt, subtract cash, divide by diluted shares (in some treatments)",
+        "Multiply EV by tax rate, as commonly framed in introductory treatments"
       ],
       "answer": 0,
       "explanation": "Equity Value = EV − Total Debt − Preferred − Minority Interest + Cash & Equivalents. Then divide by diluted shares for value per share.",
@@ -159,10 +159,10 @@
       "type": "mc",
       "prompt": "Why is depreciation added back when computing unlevered FCF?",
       "choices": [
-        "It's a real cash outflow that must be reversed",
-        "It's a non-cash expense that reduced EBIT but did not consume cash",
-        "It's tax-deductible",
-        "It only applies to equity holders"
+        "It's a real cash outflow that must be reversed (alternative framing) (in practice)",
+        "It's a non-cash expense that reduced EBIT but did not consume cash (rough framing)",
+        "It's tax-deductible (as commonly cited across introductory references)",
+        "It only applies to equity holders, as broadly characterized in the literature"
       ],
       "answer": 1,
       "explanation": "D&A reduces taxable income (creating a real tax-shield benefit) but doesn't consume cash, so it's added back after taxing EBIT.",
@@ -185,10 +185,10 @@
       "type": "mc",
       "prompt": "Sensitivity tables in a DCF most commonly flex which two variables?",
       "choices": [
-        "Tax rate and revenue growth",
-        "WACC and terminal growth (or exit multiple)",
-        "Capex and D&A",
-        "Working capital and EBIT margin"
+        "Tax rate and revenue growth, as broadly characterized in the literature",
+        "WACC and terminal growth (or exit multiple) (alternative framing) (in practice)",
+        "Capex and D&A, under the simplifying assumptions typically applied (rough framing)",
+        "Working capital and EBIT margin, subject to the usual qualifying assumptions"
       ],
       "answer": 1,
       "explanation": "WACC × g (or WACC × exit multiple) is the canonical sensitivity grid because terminal value dominates and is most sensitive to those two assumptions.",
@@ -200,10 +200,10 @@
       "type": "mc",
       "prompt": "An 'unlevered' DCF is preferred over a levered DCF (FCFE) in most IB contexts because:",
       "choices": [
-        "FCFE is illegal",
-        "Unlevered DCF separates operating performance from capital-structure choices, which can change over the forecast",
-        "FCFE produces higher valuations",
-        "Unlevered DCF does not require WACC"
+        "FCFE is illegal, under the simplifying assumptions typically applied (in practice)",
+        "Unlevered DCF separates operating performance from capital-structure choices",
+        "FCFE produces higher valuations, as broadly characterized in the literature",
+        "Unlevered DCF does not require WACC, subject to the usual qualifying assumptions"
       ],
       "answer": 1,
       "explanation": "Unlevered DCF values the operating business independent of financing, then bridges to equity. Levered DCFs require modeling future financing in detail and are sensitive to capital-structure assumptions.",
@@ -215,10 +215,10 @@
       "type": "mc",
       "prompt": "In a DCF, why is using a NORMALIZED tax rate often preferred over the effective rate?",
       "choices": [
-        "Effective rates can fluctuate with one-time items; normalized aligns with steady-state",
-        "GAAP requires it",
-        "It always yields higher NPV",
-        "Normalized rates are zero"
+        "Effective rates can fluctuate with one-time items (in some treatments)",
+        "GAAP requires it, under the simplifying assumptions typically applied (in practice)",
+        "It always yields higher NPV, as broadly characterized in the literature",
+        "Normalized rates are zero, subject to the usual qualifying assumptions"
       ],
       "answer": 0,
       "explanation": "Effective rates may include credits, settlements, or jurisdictional mix. A normalized marginal rate is more representative.",
@@ -230,10 +230,10 @@
       "type": "mc",
       "prompt": "Negative working-capital changes (a release of cash) in a DCF are:",
       "choices": [
-        "Subtracted from FCF",
-        "Added to FCF (cash inflow)",
-        "Ignored",
-        "Capitalized"
+        "Subtracted from FCF (as commonly cited across introductory references)",
+        "Added to FCF (cash inflow), as broadly characterized in the literature",
+        "Ignored, under the simplifying assumptions typically applied (in practice)",
+        "Capitalized (in the framework typically presented in textbooks) (rough framing)"
       ],
       "answer": 1,
       "explanation": "Cash released from working capital is an inflow; sign convention is to subtract Δ NWC, so a negative Δ ADDS to FCF.",
@@ -245,10 +245,10 @@
       "type": "mc",
       "prompt": "Why is the EXIT multiple method often cross-checked against Gordon growth?",
       "choices": [
-        "GAAP rule",
+        "GAAP rule, under the simplifying assumptions typically applied (in practice) (rough framing)",
         "Each method has different sensitivities; consistency check on implied long-term assumptions",
-        "Exit multiples are more accurate",
-        "Gordon growth is illegal"
+        "Exit multiples are more accurate, subject to the usual qualifying assumptions",
+        "Gordon growth is illegal in the framing most often associated with the topic (per convention)"
       ],
       "answer": 1,
       "explanation": "Cross-checking exposes implied growth in exit multiples and implied multiples in Gordon TVs.",
@@ -275,10 +275,10 @@
       "type": "mc",
       "prompt": "WACC inputs that should be on a MARKET-VALUE basis include:",
       "choices": [
-        "Equity (market cap), debt (market price), and tax rate (marginal)",
-        "Book equity only",
-        "Book debt only",
-        "Book everything"
+        "Equity (market cap), debt (market price), and tax rate (marginal) (in practice)",
+        "Book equity only, under the simplifying assumptions typically applied (rough framing)",
+        "Book debt only (in the framework typically presented in textbooks) (per convention)",
+        "Book everything in the framing most often associated with the topic (one common view)"
       ],
       "answer": 0,
       "explanation": "WACC weights reflect market values. Book values may be used as proxies when market is unavailable.",
@@ -290,10 +290,10 @@
       "type": "mc",
       "prompt": "Adjusted Present Value (APV) separates:",
       "choices": [
-        "Tax credits and rebates",
-        "Operating value (at unlevered cost of capital) from financing-side effects (tax shields, distress costs)",
-        "Revenue from costs",
-        "FCF from CapEx"
+        "Tax credits and rebates, as commonly framed in introductory treatments",
+        "Operating value (at unlevered cost of capital) from financing-side effects",
+        "Revenue from costs (in the framework typically presented in textbooks)",
+        "FCF from CapEx, under the simplifying assumptions typically applied (in practice)"
       ],
       "answer": 1,
       "explanation": "APV is preferred when capital structure changes materially over the forecast (e.g., LBOs).",
@@ -305,10 +305,10 @@
       "type": "mc",
       "prompt": "A DCF assumes:",
       "choices": [
-        "Cash flows are riskless",
+        "Cash flows are riskless, as commonly framed in introductory treatments",
         "The present value of all expected future cash flows equals intrinsic value",
-        "Earnings = cash flows",
-        "Markets are inefficient"
+        "Earnings = cash flows in the form most commonly presented in textbooks",
+        "Markets are inefficient — under the conventions used in most contexts (in practice)"
       ],
       "answer": 1,
       "explanation": "Core DCF premise: intrinsic value is the discounted present value of expected future cash flows at a risk-adjusted rate.",
@@ -320,10 +320,10 @@
       "type": "mc",
       "prompt": "Why use unlevered FCF over levered FCF in most IB DCFs?",
       "choices": [
-        "Higher valuations",
+        "Higher valuations, under the simplifying assumptions typically applied",
         "Separates operating performance from capital-structure choices, simpler to model",
-        "Avoids tax adjustments",
-        "Required by SEC"
+        "Avoids tax adjustments under the assumptions used in standard practice",
+        "Required by SEC in the framing most often associated with the topic (in practice)"
       ],
       "answer": 1,
       "explanation": "Unlevered DCFs are capital-structure-neutral; equity value is bridged from EV at the end.",
@@ -335,10 +335,10 @@
       "type": "mc",
       "prompt": "Beta of debt is sometimes incorporated when:",
       "choices": [
-        "Debt is risk-free",
+        "Debt is risk-free, under the simplifying assumptions typically applied (in practice)",
         "Debt is risky (high-yield) and the assumption of zero beta of debt over-estimates β_E",
-        "WACC is below cost of debt",
-        "FCFs are unlevered"
+        "WACC is below cost of debt — under the conventions used in most contexts",
+        "FCFs are unlevered in the framing most often associated with the topic (rough framing)"
       ],
       "answer": 1,
       "explanation": "For high-yield issuers, ignoring β_D understates unlevered beta and overstates re-levered cost of equity.",
@@ -350,10 +350,10 @@
       "type": "mc",
       "prompt": "Two-stage DCF with explicit projection then perpetuity is appropriate when:",
       "choices": [
-        "Steady state is reached after the explicit forecast horizon",
-        "Growth is volatile forever",
-        "Inflation is unknown",
-        "Cash flows are negative throughout"
+        "Steady state is reached after the explicit forecast horizon (in practice)",
+        "Growth is volatile forever, as broadly characterized in the literature",
+        "Inflation is unknown in the form most commonly presented in textbooks (rough framing)",
+        "Cash flows are negative throughout, subject to the usual qualifying assumptions"
       ],
       "answer": 0,
       "explanation": "Two-stage assumes maturity / steady-state at the end of the forecast period — typical for established businesses.",
@@ -365,10 +365,10 @@
       "type": "mc",
       "prompt": "Equity risk premium choice IMPACT on a DCF: a higher ERP causes:",
       "choices": [
-        "Lower cost of equity, higher EV",
-        "Higher cost of equity, higher WACC, lower EV",
-        "No impact",
-        "Lower terminal value only"
+        "Lower cost of equity, higher EV, as broadly characterized in the literature",
+        "Higher cost of equity, higher WACC, lower EV (alternative framing) (in practice)",
+        "No impact, under the simplifying assumptions typically applied (rough framing)",
+        "Lower terminal value only, subject to the usual qualifying assumptions"
       ],
       "answer": 1,
       "explanation": "ERP feeds CAPM → cost of equity → WACC. Higher ERP → higher WACC → lower PVs → lower EV.",
@@ -380,10 +380,10 @@
       "type": "mc",
       "prompt": "Real vs. nominal DCF: which is internally consistent?",
       "choices": [
-        "Discount nominal cash flows at a real rate",
+        "Discount nominal cash flows at a real rate (alternative framing) (in practice)",
         "Discount nominal cash flows at a nominal rate, OR real at real — be consistent",
-        "Discount any flow at any rate",
-        "Use book rates always"
+        "Discount any flow at any rate, as broadly characterized in the literature",
+        "Use book rates always in the form most commonly presented in textbooks"
       ],
       "answer": 1,
       "explanation": "Inflation consistency: nominal FCF must be discounted at nominal WACC and vice versa.",
@@ -396,9 +396,9 @@
       "prompt": "Why is sensitivity to terminal growth rate g especially high?",
       "choices": [
         "TV is typically the majority of EV; small g changes alter TV/(WACC−g) materially",
-        "Auditors require it",
-        "Growth is hard to compute",
-        "g cancels out"
+        "Auditors require it (as commonly cited across introductory references)",
+        "Growth is hard to compute, subject to the usual qualifying assumptions",
+        "g cancels out, under the simplifying assumptions typically applied (in practice)"
       ],
       "answer": 0,
       "explanation": "Because TV dominates EV and (WACC−g) is in the denominator, a 50bps move in g can swing EV by 10–20%.",
@@ -410,10 +410,10 @@
       "type": "mc",
       "prompt": "Why is CapEx often modeled as a function of revenue?",
       "choices": [
-        "Tax rule",
+        "Tax rule, under the simplifying assumptions typically applied (in practice)",
         "Many businesses scale physical or technology investment with revenue growth",
-        "It cancels with D&A",
-        "Optional simplification only"
+        "It cancels with D&A (as commonly cited across introductory references)",
+        "Optional simplification only, as broadly characterized in the literature"
       ],
       "answer": 1,
       "explanation": "Linking CapEx to revenue (often via % of sales) keeps the model internally consistent with operating projections.",
@@ -425,10 +425,10 @@
       "type": "mc",
       "prompt": "Reinvestment rate in steady state should approximately equal:",
       "choices": [
-        "g · invested capital / NOPAT (or g / ROIC)",
-        "WACC",
-        "Net income",
-        "Zero"
+        "g · invested capital / NOPAT (or g / ROIC) (alternative framing) (in practice)",
+        "WACC, under the simplifying assumptions typically applied (rough framing)",
+        "Net income in the framing most often associated with the topic (per convention)",
+        "Zero (in the framework typically presented in textbooks) (one common view)"
       ],
       "answer": 0,
       "explanation": "Steady-state reinvestment = g / ROIC. This anchors terminal value math to long-run growth and returns on capital.",

@@ -7,10 +7,10 @@
       "type": "mc",
       "prompt": "Which of the following best defines a company's Weighted Average Cost of Capital (WACC)?",
       "choices": [
-        "The required return on the firm's common equity only",
+        "The required return on the firm's common equity only (in some treatments)",
         "The blended after-tax cost of all sources of capital, weighted by their market values",
-        "The after-tax interest expense divided by total debt",
-        "The implied return demanded by senior secured lenders"
+        "The after-tax interest expense divided by total debt (most often cited) (in practice)",
+        "The implied return demanded by senior secured lenders — broadly speaking"
       ],
       "answer": 1,
       "explanation": "WACC = (E/V)·Re + (D/V)·Rd·(1−t). It is the blended after-tax cost across debt and equity, weighted by their respective market values in the capital structure.",
@@ -83,10 +83,10 @@
       "type": "mc",
       "prompt": "Why is the cost of debt multiplied by (1 − t) in WACC?",
       "choices": [
-        "To reflect default risk on debt",
-        "Because interest expense is tax-deductible, generating a tax shield",
-        "To convert nominal to real rates",
-        "To adjust for inflation"
+        "To reflect default risk on debt, as broadly characterized in the literature",
+        "Because interest expense is tax-deductible, generating a tax shield (in practice)",
+        "To convert nominal to real rates, subject to the usual qualifying assumptions",
+        "To adjust for inflation, as commonly framed in introductory treatments"
       ],
       "answer": 1,
       "explanation": "Interest is tax-deductible in most jurisdictions; the after-tax cost of debt captures the tax shield value to the firm.",
@@ -98,10 +98,10 @@
       "type": "mc",
       "prompt": "Which of the following items would NOT appear in the Net Working Capital line of an operating model?",
       "choices": [
-        "Accounts Receivable",
-        "Inventory",
-        "Cash and cash equivalents",
-        "Accounts Payable"
+        "Accounts Receivable (as commonly cited across introductory references)",
+        "Inventory, under the simplifying assumptions typically applied (in practice)",
+        "Cash and cash equivalents, subject to the usual qualifying assumptions",
+        "Accounts Payable (in the framework typically presented in textbooks) (rough framing)"
       ],
       "answer": 2,
       "explanation": "Operating NWC excludes cash and short-term debt. NWC = Current operating assets − current operating liabilities. Cash is treated separately (non-operating).",
@@ -128,10 +128,10 @@
       "type": "mc",
       "prompt": "Which statement about Modigliani-Miller Proposition II (with taxes) is correct?",
       "choices": [
-        "Cost of equity is independent of leverage",
+        "Cost of equity is independent of leverage (alternative framing) (in practice)",
         "WACC declines monotonically with leverage until bankruptcy costs dominate",
-        "Cost of equity declines as leverage rises",
-        "Firm value is unchanged by capital structure choices"
+        "Cost of equity declines as leverage rises (in some treatments) (rough framing)",
+        "Firm value is unchanged by capital structure choices (one common view)"
       ],
       "answer": 1,
       "explanation": "With taxes, debt's tax shield lowers WACC as leverage rises; in practice, financial distress and agency costs eventually offset the tax benefit (trade-off theory).",
@@ -143,10 +143,10 @@
       "type": "mc",
       "prompt": "EBIT minus taxes (at the marginal rate), plus D&A, less CapEx, less Δ NWC equals:",
       "choices": [
-        "Net Income",
-        "Free Cash Flow to Equity",
-        "Unlevered Free Cash Flow (FCFF)",
-        "EBITDA"
+        "Net Income, under the simplifying assumptions typically applied (in practice)",
+        "Free Cash Flow to Equity — under the conventions used in most contexts",
+        "Unlevered Free Cash Flow (FCFF), as broadly characterized in the literature",
+        "EBITDA in the framing most often associated with the topic (rough framing)"
       ],
       "answer": 2,
       "explanation": "UFCF = EBIT·(1 − t) + D&A − CapEx − ΔNWC. It represents cash available to all capital providers before financing decisions.",
@@ -225,10 +225,10 @@
       "type": "mc",
       "prompt": "Operating leases under ASC 842 / IFRS 16: which adjustment is now generally less necessary when calculating Enterprise Value?",
       "choices": [
-        "Adding back the capitalized lease asset to debt",
-        "Removing lease expense from EBITDA",
+        "Adding back the capitalized lease asset to debt (alternative framing) (in practice)",
+        "Removing lease expense from EBITDA, as broadly characterized in the literature",
         "Both are no longer required since leases are now on-balance-sheet liabilities",
-        "Adjusting for the deferred tax associated with leases"
+        "Adjusting for the deferred tax associated with leases (per convention)"
       ],
       "answer": 2,
       "explanation": "Under the new standards, operating leases sit on the balance sheet as right-of-use assets and lease liabilities. Many practitioners therefore include lease liabilities directly in net debt and use reported EBITDA without an additional rent-capitalization adjustment — though approaches still vary, so be consistent across comps.",
@@ -255,10 +255,10 @@
       "type": "mc",
       "prompt": "Diluted share count typically reflects:",
       "choices": [
-        "Only common shares outstanding",
-        "Common + all options/warrants regardless of strike",
-        "Common + in-the-money options/warrants/convertibles (treasury stock or if-converted method)",
-        "Common + preferred shares converted at par"
+        "Only common shares outstanding, as broadly characterized in the literature",
+        "Common + all options/warrants regardless of strike (most often cited) (in practice)",
+        "Common + in-the-money options/warrants/convertibles (textbook framing)",
+        "Common + preferred shares converted at par (alternative framing) (rough framing)"
       ],
       "answer": 2,
       "explanation": "Diluted shares use the treasury stock method for ITM options/warrants and the if-converted method for convertible securities. Out-of-the-money instruments are excluded.",
@@ -311,10 +311,10 @@
       "type": "mc",
       "prompt": "Which is the most appropriate measure of operating profitability for cross-sector comparisons in capital-intensive industries?",
       "choices": [
-        "Net Income",
-        "Gross Profit",
-        "EBITDA",
-        "EBIT after non-recurring items"
+        "Net Income, under the simplifying assumptions typically applied (in practice)",
+        "Gross Profit in the framing most often associated with the topic (rough framing)",
+        "EBITDA (in the framework typically presented in textbooks) (per convention)",
+        "EBIT after non-recurring items, as broadly characterized in the literature"
       ],
       "answer": 2,
       "explanation": "EBITDA normalizes for D&A and capital-structure differences.",
@@ -326,10 +326,10 @@
       "type": "mc",
       "prompt": "Which one will INCREASE Free Cash Flow to the Firm, all else equal?",
       "choices": [
-        "A rise in CapEx",
-        "A rise in working capital",
-        "A rise in non-cash D&A (tax shield)",
-        "A rise in interest expense"
+        "A rise in CapEx, under the simplifying assumptions typically applied (in practice)",
+        "A rise in working capital, subject to the usual qualifying assumptions",
+        "A rise in non-cash D&A (tax shield), as broadly characterized in the literature",
+        "A rise in interest expense — under the conventions used in most contexts"
       ],
       "answer": 2,
       "explanation": "Higher D&A creates a tax shield that increases after-tax FCFF. Interest expense doesn't affect FCFF (it does affect FCFE).",
@@ -341,10 +341,10 @@
       "type": "mc",
       "prompt": "Which best describes the trade-off theory of capital structure?",
       "choices": [
-        "More debt always lowers WACC indefinitely",
+        "More debt always lowers WACC indefinitely (alternative framing) (in practice)",
         "Tax shield benefits of debt vs. financial-distress costs determine optimal leverage",
-        "Capital structure is irrelevant in all worlds",
-        "Equity is always cheaper than debt"
+        "Capital structure is irrelevant in all worlds (in some treatments) (rough framing)",
+        "Equity is always cheaper than debt, as broadly characterized in the literature"
       ],
       "answer": 1,
       "explanation": "Trade-off theory: optimal leverage balances tax shield against expected distress/agency costs.",
@@ -356,10 +356,10 @@
       "type": "mc",
       "prompt": "A levered firm's cost of equity, relative to its unlevered counterpart, is:",
       "choices": [
-        "Higher because equity holders bear residual claim on a leveraged base",
-        "Lower because debt reduces risk",
-        "Identical",
-        "Unrelated to leverage"
+        "Higher because equity holders bear residual claim on a leveraged base (in practice)",
+        "Lower because debt reduces risk, as broadly characterized in the literature",
+        "Identical, under the simplifying assumptions typically applied (rough framing)",
+        "Unrelated to leverage in the form most commonly presented in textbooks"
       ],
       "answer": 0,
       "explanation": "Leverage amplifies equity-holder risk; cost of equity rises with leverage (MM Prop II).",
@@ -371,10 +371,10 @@
       "type": "mc",
       "prompt": "Pecking-order theory predicts firms prefer to fund investment using:",
       "choices": [
-        "External equity, then external debt, then internal cash",
+        "External equity, then external debt, then internal cash (in practice) (rough framing)",
         "Internal cash, then debt, then equity (issued last due to adverse-selection costs)",
-        "Equity in all cases",
-        "Whichever is cheapest in a given quarter"
+        "Equity in all cases (as commonly cited across introductory references)",
+        "Whichever is cheapest in a given quarter (alternative framing) (per convention)"
       ],
       "answer": 1,
       "explanation": "Pecking order (Myers/Majluf): firms use retained earnings first, then debt, then equity, to avoid adverse-selection costs.",
@@ -386,10 +386,10 @@
       "type": "mc",
       "prompt": "Which line item is generally INCLUDED in Net Debt?",
       "choices": [
-        "Customer deposits",
-        "Operating lease liabilities (post ASC 842/IFRS 16, often)",
-        "Inventory",
-        "Goodwill"
+        "Customer deposits, under the simplifying assumptions typically applied",
+        "Operating lease liabilities (post ASC 842/IFRS 16, often) (in practice)",
+        "Inventory (in the framework typically presented in textbooks) (rough framing)",
+        "Goodwill in the framing most often associated with the topic (per convention)"
       ],
       "answer": 1,
       "explanation": "Many practitioners include operating lease liabilities in net debt now that they're on-balance-sheet.",
@@ -401,10 +401,10 @@
       "type": "mc",
       "prompt": "Which item is typically a 'cash equivalent' on the balance sheet?",
       "choices": [
-        "3-year corporate bond holding",
-        "Money-market funds with original maturity ≤ 90 days",
-        "Mortgage receivable",
-        "Customer prepayment"
+        "3-year corporate bond holding, as broadly characterized in the literature",
+        "Money-market funds with original maturity ≤ 90 days — broadly speaking",
+        "Mortgage receivable (as commonly cited across introductory references)",
+        "Customer prepayment in the framing most often associated with the topic"
       ],
       "answer": 1,
       "explanation": "Cash equivalents are highly liquid investments with original maturity ≤ 90 days.",
@@ -431,10 +431,10 @@
       "type": "mc",
       "prompt": "Operating leverage measures sensitivity of:",
       "choices": [
-        "EBIT to changes in revenue, driven by fixed-cost intensity",
-        "EPS to changes in interest rates",
-        "FCF to working capital",
-        "Net income to taxes"
+        "EBIT to changes in revenue, driven by fixed-cost intensity (in practice)",
+        "EPS to changes in interest rates, as broadly characterized in the literature",
+        "FCF to working capital under the assumptions used in standard practice",
+        "Net income to taxes (as commonly cited across introductory references)"
       ],
       "answer": 0,
       "explanation": "DOL = %ΔEBIT / %ΔRevenue. Higher fixed costs → higher DOL.",
@@ -461,10 +461,10 @@
       "type": "mc",
       "prompt": "EBITDA−CapEx is sometimes used as a proxy for:",
       "choices": [
-        "Free Cash Flow before working capital, taxes, and interest",
-        "Operating Cash Flow",
-        "Net Income",
-        "Owners' Earnings"
+        "Free Cash Flow before working capital, taxes, and interest (in practice)",
+        "Operating Cash Flow (as commonly cited across introductory references)",
+        "Net Income, under the simplifying assumptions typically applied (rough framing)",
+        "Owners' Earnings (in the framework typically presented in textbooks) (per convention)"
       ],
       "answer": 0,
       "explanation": "EBITDA−CapEx approximates the cash a business produces from operations before WC and financing.",
@@ -476,10 +476,10 @@
       "type": "mc",
       "prompt": "Which is a non-operating item typically excluded from operating NWC?",
       "choices": [
-        "Accrued payroll",
-        "Inventory",
-        "Short-term debt (and current portion of LT debt)",
-        "Accounts payable"
+        "Accrued payroll, under the simplifying assumptions typically applied (in practice)",
+        "Inventory (in the framework typically presented in textbooks) (rough framing)",
+        "Short-term debt (and current portion of LT debt) (alternative framing)",
+        "Accounts payable in the framing most often associated with the topic (per convention)"
       ],
       "answer": 2,
       "explanation": "Short-term debt is part of financing/net debt, not operating NWC.",
@@ -491,10 +491,10 @@
       "type": "mc",
       "prompt": "Pre-tax cost of debt is typically estimated using:",
       "choices": [
-        "Coupon rate on the most recent bond issue",
+        "Coupon rate on the most recent bond issue (alternative framing) (in practice)",
         "Yield-to-maturity on outstanding bonds, or a synthetic rating spread + risk-free rate",
-        "Net interest expense / total assets",
-        "Effective tax rate × debt"
+        "Net interest expense / total assets, as broadly characterized in the literature",
+        "Effective tax rate × debt, as commonly framed in introductory treatments"
       ],
       "answer": 1,
       "explanation": "Cost of debt should reflect current market yields, not historical coupons. Use YTMs or synthetic spread methods.",
@@ -506,10 +506,10 @@
       "type": "mc",
       "prompt": "Which is the standard market risk premium (ERP) construct?",
       "choices": [
-        "Expected return on the market minus risk-free rate (forward-looking, often 5–6% in US)",
-        "Historical CPI",
-        "Treasury bill yield",
-        "Levered beta times unlevered beta"
+        "Expected return on the market minus risk-free rate (forward-looking (in practice)",
+        "Historical CPI, under the simplifying assumptions typically applied (rough framing)",
+        "Treasury bill yield (as commonly cited across introductory references)",
+        "Levered beta times unlevered beta, as broadly characterized in the literature"
       ],
       "answer": 0,
       "explanation": "ERP = E(Rm) − Rf. Practitioners use historical realized premia or implied (DCF-derived) premia.",
@@ -521,10 +521,10 @@
       "type": "mc",
       "prompt": "Why might bankers add a 'size premium' to small-cap cost of equity?",
       "choices": [
-        "IRS requirement",
+        "IRS requirement, under the simplifying assumptions typically applied (in practice)",
         "To capture documented historical excess returns of small caps (Banz/Fama-French)",
-        "To reduce DCF complexity",
-        "Always required by GAAP"
+        "To reduce DCF complexity — under the conventions used in most contexts",
+        "Always required by GAAP, as commonly framed in introductory treatments"
       ],
       "answer": 1,
       "explanation": "Many practitioners add a size premium (Ibbotson/Duff & Phelps tables) for smaller targets.",
@@ -566,10 +566,10 @@
       "type": "mc",
       "prompt": "Negative goodwill (bargain purchase) is:",
       "choices": [
-        "Recognized as a deferred liability",
-        "Recognized immediately in earnings on the acquisition date",
-        "Amortized over 10 years",
-        "Capitalized into intangibles"
+        "Recognized as a deferred liability, as broadly characterized in the literature",
+        "Recognized immediately in earnings on the acquisition date (in practice)",
+        "Amortized over 10 years, as commonly framed in introductory treatments",
+        "Capitalized into intangibles, subject to the usual qualifying assumptions"
       ],
       "answer": 1,
       "explanation": "Under ASC 805, negative goodwill (bargain purchase) is recognized as a gain in earnings on the acquisition date.",
