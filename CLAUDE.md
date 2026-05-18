@@ -115,10 +115,26 @@ answer of 6.7%, tolerance 0.1 is appropriate.
 
 ## Adding new questions
 
-Just append to the topic's bank file. No code change required. Same caveat on
-incrementing the service-worker cache version if you want existing installs
-to refetch immediately — otherwise the SW will serve the old cached file
-until its `update` cycle.
+Two paths:
+
+**(a) One-off question** — Append directly to the topic's bank file. No code
+change required. Bump the service-worker cache version if you want existing
+installs to refetch immediately.
+
+**(b) Bulk / parametric questions** — Use `scripts/gen_questions.py`. The
+generator is the source of truth for ~1,000 of the questions: it merges any
+hand-curated entries already in `data/<topic>.json`, then layers on new
+conceptual MC plus parametric numeric/MC questions whose answers are
+computed in Python (no manual arithmetic errors). Run:
+
+```bash
+python3 scripts/gen_questions.py     # rewrites data/<topic>.json
+python3 scripts/validate_questions.py # schema + duplicate-id check
+```
+
+To add new parametric templates, edit the relevant `gen_<topic>` function:
+parameters draw from `RNG = random.Random(20260518)` (fixed seed → reproducible
+output). When you change templates, re-run both scripts before committing.
 
 ## Modes & scoring
 

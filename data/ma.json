@@ -213,6 +213,1431 @@
       "answer": 2,
       "explanation": "If the acquirer uses balance-sheet cash, you must subtract the foregone after-tax interest income that cash was earning — a hidden 'cost' of the deal in the accretion/dilution model.",
       "reference": "Rosenbaum & Pearl, Ch. 6"
+    },
+    {
+      "id": "ma-016",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "In an M&A auction, a 'stalking horse' bidder is:",
+      "choices": [
+        "The bidder with no chance of winning",
+        "An initial bidder whose offer sets the floor in a 363 (bankruptcy) sale or structured auction",
+        "The financial advisor",
+        "A regulatory observer"
+      ],
+      "answer": 1,
+      "explanation": "Stalking-horse bid sets the minimum price in a court-supervised auction, usually with bid protection (break fee + expense reimbursement).",
+      "reference": "Rosenbaum & Pearl, Ch. 4–6"
+    },
+    {
+      "id": "ma-017",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "A 'fairness opinion' is delivered by:",
+      "choices": [
+        "The buyer's CFO",
+        "The target's board attorney",
+        "An independent investment bank advising the target's board",
+        "The SEC"
+      ],
+      "answer": 2,
+      "explanation": "Fairness opinions are produced by an investment bank to support the board's fiduciary duties; they opine on whether the deal consideration is fair from a financial point of view.",
+      "reference": "Rosenbaum & Pearl, Ch. 4–6"
+    },
+    {
+      "id": "ma-018",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Reverse termination fee is paid when:",
+      "choices": [
+        "The buyer walks away (often financing failure, regulatory denial)",
+        "The target walks away",
+        "Either party walks away",
+        "Always at closing"
+      ],
+      "answer": 0,
+      "explanation": "Reverse termination fees protect the target if the buyer fails to close (financing, regulatory).",
+      "reference": "Rosenbaum & Pearl, Ch. 4–6"
+    },
+    {
+      "id": "ma-019",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Which of the following is typically a 'forward-looking' synergy?",
+      "choices": [
+        "Headcount reduction announced day 1",
+        "Cross-selling revenue uplift expected by year 3 from combined product portfolio",
+        "Closing duplicate corporate offices",
+        "Renegotiating procurement immediately"
+      ],
+      "answer": 1,
+      "explanation": "Revenue synergies (cross-sell, new bundles) typically take 2–3 years and are higher risk than cost synergies.",
+      "reference": "Rosenbaum & Pearl, Ch. 4–6"
+    },
+    {
+      "id": "ma-020",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "'Bear hug' refers to:",
+      "choices": [
+        "A friendly letter to the board with a public premium offer that pressures the board to engage",
+        "A hostile tender offer",
+        "A leveraged buyout",
+        "A spin-off"
+      ],
+      "answer": 0,
+      "explanation": "Bear hug = a public, premium offer designed to force the board to engage publicly. Less aggressive than a tender, more aggressive than a private approach.",
+      "reference": "Rosenbaum & Pearl, Ch. 4–6"
+    },
+    {
+      "id": "ma-021",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "'No-shop' provision in a merger agreement:",
+      "choices": [
+        "Allows active solicitation for 60 days",
+        "Prohibits the target from soliciting alternative proposals, with a fiduciary out for unsolicited superior proposals",
+        "Allows the buyer to walk",
+        "Triggers a tender offer"
+      ],
+      "answer": 1,
+      "explanation": "No-shop bars active solicitation but typically permits the board to consider unsolicited superior proposals, then match or accept.",
+      "reference": "Rosenbaum & Pearl, Ch. 4–6"
+    },
+    {
+      "id": "ma-022",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "'Material Adverse Change' (MAC) clauses are interpreted by courts:",
+      "choices": [
+        "Liberally in favor of buyers",
+        "Narrowly — the buyer bears a heavy burden to invoke MAC absent a durationally significant, target-specific impact",
+        "As a no-cost out for buyers",
+        "Identically to forecast misses"
+      ],
+      "answer": 1,
+      "explanation": "Delaware courts (e.g., Akorn v. Fresenius, Hexion v. Huntsman) have set a high bar for MAC: must be material, durationally significant, and not merely a short-term miss.",
+      "reference": "Rosenbaum & Pearl, Ch. 4–6"
+    },
+    {
+      "id": "ma-023",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "'Earn-out' structure is most useful when:",
+      "choices": [
+        "Valuation is certain and risk is low",
+        "Seller and buyer disagree on future performance — earn-out bridges the gap by tying portion of consideration to milestones",
+        "Buyer is paying entirely in stock",
+        "Target has no working capital"
+      ],
+      "answer": 1,
+      "explanation": "Earn-outs share risk on uncertain forecasts; common in life sciences, tech, and growth-stage M&A.",
+      "reference": "Rosenbaum & Pearl, Ch. 4–6"
+    },
+    {
+      "id": "ma-024",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "'Reverse triangular merger' is preferred because:",
+      "choices": [
+        "It's the only structure regulators approve",
+        "Target survives as a subsidiary, preserving its contracts, licenses, and tax attributes",
+        "It avoids any shareholder vote",
+        "It always qualifies as tax-free"
+      ],
+      "answer": 1,
+      "explanation": "RTM = newly-formed subsidiary merges into target, with target surviving. Preserves target's third-party contracts and operating continuity.",
+      "reference": "Rosenbaum & Pearl, Ch. 4–6"
+    },
+    {
+      "id": "ma-025",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Antitrust review threshold in the US (HSR) is triggered primarily by:",
+      "choices": [
+        "Deal size relative to market cap",
+        "Transaction value above the threshold and size-of-parties tests (revised annually by FTC)",
+        "Geographic overlap only",
+        "Cash vs. stock consideration"
+      ],
+      "answer": 1,
+      "explanation": "HSR thresholds are tested at announcement; filings cause a 30-day waiting period absent a Second Request.",
+      "reference": "Rosenbaum & Pearl, Ch. 4–6"
+    },
+    {
+      "id": "ma-026",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "'Tracking stock' issuance is used to:",
+      "choices": [
+        "Separate parent into two companies entirely",
+        "Create equity that tracks the performance of a specific subsidiary without legal separation, often as a pre-spin step",
+        "Repurchase shares",
+        "Hedge currency exposure"
+      ],
+      "answer": 1,
+      "explanation": "Tracking stocks separate financial exposure without legal separation; less common today but historically used (e.g., GM/EDS).",
+      "reference": "Rosenbaum & Pearl, Ch. 4–6"
+    },
+    {
+      "id": "ma-027",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "In a cash-and-stock deal, the 'exchange ratio' is typically:",
+      "choices": [
+        "Fixed — number of acquirer shares per target share",
+        "Floating — adjusts to keep deal value constant",
+        "Either fixed or floating, often with a collar to limit volatility",
+        "Set after closing"
+      ],
+      "answer": 2,
+      "explanation": "Both fixed and floating exchange ratios exist; collars limit downside/upside if the acquirer's stock moves materially between announcement and close.",
+      "reference": "Rosenbaum & Pearl, Ch. 4–6"
+    },
+    {
+      "id": "ma-028",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "'Topping bid' is:",
+      "choices": [
+        "The initial bid in an auction",
+        "A higher bid that emerges after a definitive agreement is signed, triggering matching rights or topping fees",
+        "The lowest bid",
+        "An advisory commitment"
+      ],
+      "answer": 1,
+      "explanation": "Topping bid arrives post-signing and tests the no-shop / fiduciary-out and break-fee mechanics.",
+      "reference": "Rosenbaum & Pearl, Ch. 4–6"
+    },
+    {
+      "id": "ma-029",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "Two-step transaction in a friendly deal:",
+      "choices": [
+        "Tender offer first; back-end merger to squeeze out remaining holders (often via Section 251(h))",
+        "Hostile bid only",
+        "Spin-off then tender",
+        "Tender then liquidation"
+      ],
+      "answer": 0,
+      "explanation": "Two-step: tender offer (faster) + short-form back-end merger under DGCL 251(h) once 50% threshold is crossed.",
+      "reference": "Rosenbaum & Pearl, Ch. 4–6"
+    },
+    {
+      "id": "ma-030",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "Which structure best preserves the target's tax attributes (NOLs) for the buyer?",
+      "choices": [
+        "Asset purchase",
+        "Tax-free reorganization (e.g., Section 368 reverse triangular)",
+        "Stock purchase with 338(h)(10) election",
+        "Distress sale via 363"
+      ],
+      "answer": 1,
+      "explanation": "Tax-free reorgs (subject to continuity-of-interest tests) preserve NOLs subject to §382 limitations. Asset deals reset basis; 338(h)(10) is a deemed asset sale.",
+      "reference": "Rosenbaum & Pearl, Ch. 4–6"
+    },
+    {
+      "id": "ma-031",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "Toehold acquisition is:",
+      "choices": [
+        "Sponsoring a competitor's IPO",
+        "An acquirer purchasing a stake (typically <5%) ahead of a takeover bid to build leverage",
+        "Defensive merger",
+        "Spin-off"
+      ],
+      "answer": 1,
+      "explanation": "Toeholds reduce overall takeover cost and build influence; constrained by 13D filings and HSR thresholds.",
+      "reference": "Rosenbaum & Pearl, Ch. 4–6"
+    },
+    {
+      "id": "ma-032",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "Why might a buyer prefer a stock deal even if cash-rich?",
+      "choices": [
+        "Stock deals are always tax-free for sellers and let target shareholders defer gain via tax-free reorg structures (when qualified)",
+        "Stock deals avoid HSR",
+        "Stock deals always have higher accretion",
+        "Stock deals avoid fairness opinions"
+      ],
+      "answer": 0,
+      "explanation": "Tax-deferred treatment for target shareholders (under §368) is a key non-financial reason for stock deals, alongside risk-sharing and balance-sheet preservation.",
+      "reference": "Rosenbaum & Pearl, Ch. 4–6"
+    },
+    {
+      "id": "ma-033",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "LBO sponsors typically demand IRRs in the range of:",
+      "choices": [
+        "5–10%",
+        "10–15%",
+        "20–25%+",
+        "40–60%"
+      ],
+      "answer": 2,
+      "explanation": "Equity IRRs of 20–25%+ are the modern target range. Higher IRRs are sought in distressed and early-buyout.",
+      "reference": "Rosenbaum & Pearl, Ch. 4–6"
+    },
+    {
+      "id": "ma-034",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "LBO returns are driven by:",
+      "choices": [
+        "Multiple expansion only",
+        "EBITDA growth, multiple expansion (or contraction), debt paydown, and entry leverage",
+        "Synergies only",
+        "Tax shield only"
+      ],
+      "answer": 1,
+      "explanation": "Classic LBO return bridge isolates EBITDA growth (organic), multiple movement, and debt paydown contribution to IRR.",
+      "reference": "Rosenbaum & Pearl, Ch. 4–6"
+    },
+    {
+      "id": "ma-035",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "'Dividend recapitalization' allows an LBO sponsor to:",
+      "choices": [
+        "Sell the company quickly",
+        "Issue new debt at the portfolio company and pay a special dividend to the sponsor, accelerating returns",
+        "Convert debt into equity",
+        "Reduce HSR review"
+      ],
+      "answer": 1,
+      "explanation": "Div recaps strip out cash to LPs/GPs ahead of exit, but raise leverage and can stress the portfolio company.",
+      "reference": "Rosenbaum & Pearl, Ch. 4–6"
+    },
+    {
+      "id": "ma-p100",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Pre-tax cost synergies of $80m run-rate. Tax rate 20%, WACC 9%. Capitalize as a no-growth perpetuity. Synergy value ($m, whole)?",
+      "answer": 711.0,
+      "tolerance": 5,
+      "explanation": "After-tax = 80·0.80 = 64.0. PV = 64.0 / 0.09 ≈ 711.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$m"
+    },
+    {
+      "id": "ma-p101",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Pre-tax cost synergies of $100m run-rate. Tax rate 21%, WACC 7%. Capitalize as a no-growth perpetuity. Synergy value ($m, whole)?",
+      "answer": 1129.0,
+      "tolerance": 5,
+      "explanation": "After-tax = 100·0.79 = 79.0. PV = 79.0 / 0.07 ≈ 1129.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$m"
+    },
+    {
+      "id": "ma-p102",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Pre-tax cost synergies of $120m run-rate. Tax rate 21%, WACC 7%. Capitalize as a no-growth perpetuity. Synergy value ($m, whole)?",
+      "answer": 1354.0,
+      "tolerance": 5,
+      "explanation": "After-tax = 120·0.79 = 94.8. PV = 94.8 / 0.07 ≈ 1354.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$m"
+    },
+    {
+      "id": "ma-p103",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Pre-tax cost synergies of $120m run-rate. Tax rate 20%, WACC 7%. Capitalize as a no-growth perpetuity. Synergy value ($m, whole)?",
+      "answer": 1371.0,
+      "tolerance": 5,
+      "explanation": "After-tax = 120·0.80 = 96.0. PV = 96.0 / 0.07 ≈ 1371.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$m"
+    },
+    {
+      "id": "ma-p104",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Pre-tax cost synergies of $100m run-rate. Tax rate 20%, WACC 10%. Capitalize as a no-growth perpetuity. Synergy value ($m, whole)?",
+      "answer": 800.0,
+      "tolerance": 5,
+      "explanation": "After-tax = 100·0.80 = 80.0. PV = 80.0 / 0.10 ≈ 800.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$m"
+    },
+    {
+      "id": "ma-p105",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Pre-tax cost synergies of $40m run-rate. Tax rate 20%, WACC 8%. Capitalize as a no-growth perpetuity. Synergy value ($m, whole)?",
+      "answer": 400.0,
+      "tolerance": 5,
+      "explanation": "After-tax = 40·0.80 = 32.0. PV = 32.0 / 0.08 ≈ 400.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$m"
+    },
+    {
+      "id": "ma-p106",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Pre-tax cost synergies of $20m run-rate. Tax rate 20%, WACC 8%. Capitalize as a no-growth perpetuity. Synergy value ($m, whole)?",
+      "answer": 200.0,
+      "tolerance": 5,
+      "explanation": "After-tax = 20·0.80 = 16.0. PV = 16.0 / 0.08 ≈ 200.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$m"
+    },
+    {
+      "id": "ma-p107",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Pre-tax cost synergies of $30m run-rate. Tax rate 25%, WACC 7%. Capitalize as a no-growth perpetuity. Synergy value ($m, whole)?",
+      "answer": 321.0,
+      "tolerance": 5,
+      "explanation": "After-tax = 30·0.75 = 22.5. PV = 22.5 / 0.07 ≈ 321.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$m"
+    },
+    {
+      "id": "ma-p108",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Pre-tax cost synergies of $100m run-rate. Tax rate 21%, WACC 8%. Capitalize as a no-growth perpetuity. Synergy value ($m, whole)?",
+      "answer": 988.0,
+      "tolerance": 5,
+      "explanation": "After-tax = 100·0.79 = 79.0. PV = 79.0 / 0.08 ≈ 988.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$m"
+    },
+    {
+      "id": "ma-p109",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Pre-tax cost synergies of $60m run-rate. Tax rate 21%, WACC 10%. Capitalize as a no-growth perpetuity. Synergy value ($m, whole)?",
+      "answer": 474.0,
+      "tolerance": 5,
+      "explanation": "After-tax = 60·0.79 = 47.4. PV = 47.4 / 0.10 ≈ 474.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$m"
+    },
+    {
+      "id": "ma-p110",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Pre-tax cost synergies of $100m run-rate. Tax rate 21%, WACC 10%. Capitalize as a no-growth perpetuity. Synergy value ($m, whole)?",
+      "answer": 790.0,
+      "tolerance": 5,
+      "explanation": "After-tax = 100·0.79 = 79.0. PV = 79.0 / 0.10 ≈ 790.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$m"
+    },
+    {
+      "id": "ma-p111",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Pre-tax cost synergies of $50m run-rate. Tax rate 25%, WACC 9%. Capitalize as a no-growth perpetuity. Synergy value ($m, whole)?",
+      "answer": 417.0,
+      "tolerance": 5,
+      "explanation": "After-tax = 50·0.75 = 37.5. PV = 37.5 / 0.09 ≈ 417.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$m"
+    },
+    {
+      "id": "ma-p112",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Pre-tax cost synergies of $30m run-rate. Tax rate 20%, WACC 9%. Capitalize as a no-growth perpetuity. Synergy value ($m, whole)?",
+      "answer": 267.0,
+      "tolerance": 5,
+      "explanation": "After-tax = 30·0.80 = 24.0. PV = 24.0 / 0.09 ≈ 267.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$m"
+    },
+    {
+      "id": "ma-p113",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Pre-tax cost synergies of $100m run-rate. Tax rate 20%, WACC 7%. Capitalize as a no-growth perpetuity. Synergy value ($m, whole)?",
+      "answer": 1143.0,
+      "tolerance": 5,
+      "explanation": "After-tax = 100·0.80 = 80.0. PV = 80.0 / 0.07 ≈ 1143.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$m"
+    },
+    {
+      "id": "ma-p114",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Pre-tax cost synergies of $100m run-rate. Tax rate 25%, WACC 9%. Capitalize as a no-growth perpetuity. Synergy value ($m, whole)?",
+      "answer": 833.0,
+      "tolerance": 5,
+      "explanation": "After-tax = 100·0.75 = 75.0. PV = 75.0 / 0.09 ≈ 833.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$m"
+    },
+    {
+      "id": "ma-p115",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Acquirer NI = $200m, shares = 120m. Target NI = $30m. All-cash deal for $600m funded with new debt at 6%; tax 20%. Compute pro-forma EPS ($ two decimals).",
+      "answer": 1.68,
+      "tolerance": 0.05,
+      "explanation": "After-tax interest = 600·0.06·0.80 = $28.8m. PF NI = 200+30−28.8 = 201.2. EPS = 201.2/120 = $1.68.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$"
+    },
+    {
+      "id": "ma-p116",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Acquirer NI = $500m, shares = 120m. Target NI = $50m. All-cash deal for $1000m funded with new debt at 6%; tax 20%. Compute pro-forma EPS ($ two decimals).",
+      "answer": 4.18,
+      "tolerance": 0.05,
+      "explanation": "After-tax interest = 1000·0.06·0.80 = $48.0m. PF NI = 500+50−48.0 = 502.0. EPS = 502.0/120 = $4.18.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$"
+    },
+    {
+      "id": "ma-p117",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Acquirer NI = $500m, shares = 100m. Target NI = $50m. All-cash deal for $400m funded with new debt at 5%; tax 25%. Compute pro-forma EPS ($ two decimals).",
+      "answer": 5.35,
+      "tolerance": 0.05,
+      "explanation": "After-tax interest = 400·0.05·0.75 = $15.0m. PF NI = 500+50−15.0 = 535.0. EPS = 535.0/100 = $5.35.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$"
+    },
+    {
+      "id": "ma-p118",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Acquirer NI = $300m, shares = 80m. Target NI = $80m. All-cash deal for $1000m funded with new debt at 5%; tax 25%. Compute pro-forma EPS ($ two decimals).",
+      "answer": 4.28,
+      "tolerance": 0.05,
+      "explanation": "After-tax interest = 1000·0.05·0.75 = $37.5m. PF NI = 300+80−37.5 = 342.5. EPS = 342.5/80 = $4.28.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$"
+    },
+    {
+      "id": "ma-p119",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Acquirer NI = $300m, shares = 120m. Target NI = $80m. All-cash deal for $400m funded with new debt at 5%; tax 25%. Compute pro-forma EPS ($ two decimals).",
+      "answer": 3.04,
+      "tolerance": 0.05,
+      "explanation": "After-tax interest = 400·0.05·0.75 = $15.0m. PF NI = 300+80−15.0 = 365.0. EPS = 365.0/120 = $3.04.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$"
+    },
+    {
+      "id": "ma-p120",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Acquirer NI = $200m, shares = 80m. Target NI = $80m. All-cash deal for $1000m funded with new debt at 4%; tax 25%. Compute pro-forma EPS ($ two decimals).",
+      "answer": 3.12,
+      "tolerance": 0.05,
+      "explanation": "After-tax interest = 1000·0.04·0.75 = $30.0m. PF NI = 200+80−30.0 = 250.0. EPS = 250.0/80 = $3.12.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$"
+    },
+    {
+      "id": "ma-p121",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Acquirer NI = $400m, shares = 80m. Target NI = $30m. All-cash deal for $600m funded with new debt at 6%; tax 20%. Compute pro-forma EPS ($ two decimals).",
+      "answer": 5.01,
+      "tolerance": 0.05,
+      "explanation": "After-tax interest = 600·0.06·0.80 = $28.8m. PF NI = 400+30−28.8 = 401.2. EPS = 401.2/80 = $5.01.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$"
+    },
+    {
+      "id": "ma-p122",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Acquirer NI = $300m, shares = 80m. Target NI = $30m. All-cash deal for $800m funded with new debt at 6%; tax 25%. Compute pro-forma EPS ($ two decimals).",
+      "answer": 3.67,
+      "tolerance": 0.05,
+      "explanation": "After-tax interest = 800·0.06·0.75 = $36.0m. PF NI = 300+30−36.0 = 294.0. EPS = 294.0/80 = $3.67.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$"
+    },
+    {
+      "id": "ma-p123",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Acquirer NI = $500m, shares = 50m. Target NI = $30m. All-cash deal for $600m funded with new debt at 5%; tax 20%. Compute pro-forma EPS ($ two decimals).",
+      "answer": 10.12,
+      "tolerance": 0.05,
+      "explanation": "After-tax interest = 600·0.05·0.80 = $24.0m. PF NI = 500+30−24.0 = 506.0. EPS = 506.0/50 = $10.12.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$"
+    },
+    {
+      "id": "ma-p124",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Acquirer NI = $500m, shares = 100m. Target NI = $80m. All-cash deal for $800m funded with new debt at 5%; tax 25%. Compute pro-forma EPS ($ two decimals).",
+      "answer": 5.5,
+      "tolerance": 0.05,
+      "explanation": "After-tax interest = 800·0.05·0.75 = $30.0m. PF NI = 500+80−30.0 = 550.0. EPS = 550.0/100 = $5.50.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$"
+    },
+    {
+      "id": "ma-p125",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Acquirer NI = $300m, shares = 80m. Target NI = $30m. All-cash deal for $600m funded with new debt at 5%; tax 25%. Compute pro-forma EPS ($ two decimals).",
+      "answer": 3.84,
+      "tolerance": 0.05,
+      "explanation": "After-tax interest = 600·0.05·0.75 = $22.5m. PF NI = 300+30−22.5 = 307.5. EPS = 307.5/80 = $3.84.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$"
+    },
+    {
+      "id": "ma-p126",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Acquirer NI = $300m, shares = 50m. Target NI = $80m. All-cash deal for $1000m funded with new debt at 6%; tax 20%. Compute pro-forma EPS ($ two decimals).",
+      "answer": 6.64,
+      "tolerance": 0.05,
+      "explanation": "After-tax interest = 1000·0.06·0.80 = $48.0m. PF NI = 300+80−48.0 = 332.0. EPS = 332.0/50 = $6.64.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$"
+    },
+    {
+      "id": "ma-p127",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Acquirer NI = $400m, shares = 120m. Target NI = $80m. All-cash deal for $600m funded with new debt at 4%; tax 25%. Compute pro-forma EPS ($ two decimals).",
+      "answer": 3.85,
+      "tolerance": 0.05,
+      "explanation": "After-tax interest = 600·0.04·0.75 = $18.0m. PF NI = 400+80−18.0 = 462.0. EPS = 462.0/120 = $3.85.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$"
+    },
+    {
+      "id": "ma-p128",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Acquirer NI = $400m, shares = 100m. Target NI = $80m. All-cash deal for $1000m funded with new debt at 5%; tax 25%. Compute pro-forma EPS ($ two decimals).",
+      "answer": 4.42,
+      "tolerance": 0.05,
+      "explanation": "After-tax interest = 1000·0.05·0.75 = $37.5m. PF NI = 400+80−37.5 = 442.5. EPS = 442.5/100 = $4.42.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$"
+    },
+    {
+      "id": "ma-p129",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Acquirer NI = $200m, shares = 120m. Target NI = $100m. All-cash deal for $1000m funded with new debt at 4%; tax 25%. Compute pro-forma EPS ($ two decimals).",
+      "answer": 2.25,
+      "tolerance": 0.05,
+      "explanation": "After-tax interest = 1000·0.04·0.75 = $30.0m. PF NI = 200+100−30.0 = 270.0. EPS = 270.0/120 = $2.25.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$"
+    },
+    {
+      "id": "ma-p130",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Acquirer NI = $300m, shares = 80m, P/E = 15x. All-stock acquisition: target NI = $80m, deal value = $1000m. Pro-forma EPS ($ two decimals)?",
+      "answer": 3.89,
+      "tolerance": 0.05,
+      "explanation": "Acquirer price = EPS·P/E = $3.75·15 = $56.25. New shares = 1000/56.25 = 17.78m. PF NI = 300+80 = 380. PF EPS = 380/97.78 = $3.89.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$"
+    },
+    {
+      "id": "ma-p131",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Acquirer NI = $400m, shares = 80m, P/E = 22x. All-stock acquisition: target NI = $40m, deal value = $600m. Pro-forma EPS ($ two decimals)?",
+      "answer": 5.15,
+      "tolerance": 0.05,
+      "explanation": "Acquirer price = EPS·P/E = $5.00·22 = $110.00. New shares = 600/110.00 = 5.45m. PF NI = 400+40 = 440. PF EPS = 440/85.45 = $5.15.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$"
+    },
+    {
+      "id": "ma-p132",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Acquirer NI = $400m, shares = 50m, P/E = 20x. All-stock acquisition: target NI = $40m, deal value = $400m. Pro-forma EPS ($ two decimals)?",
+      "answer": 8.38,
+      "tolerance": 0.05,
+      "explanation": "Acquirer price = EPS·P/E = $8.00·20 = $160.00. New shares = 400/160.00 = 2.50m. PF NI = 400+40 = 440. PF EPS = 440/52.50 = $8.38.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$"
+    },
+    {
+      "id": "ma-p133",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Acquirer NI = $300m, shares = 50m, P/E = 15x. All-stock acquisition: target NI = $60m, deal value = $1000m. Pro-forma EPS ($ two decimals)?",
+      "answer": 5.89,
+      "tolerance": 0.05,
+      "explanation": "Acquirer price = EPS·P/E = $6.00·15 = $90.00. New shares = 1000/90.00 = 11.11m. PF NI = 300+60 = 360. PF EPS = 360/61.11 = $5.89.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$"
+    },
+    {
+      "id": "ma-p134",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Acquirer NI = $200m, shares = 100m, P/E = 15x. All-stock acquisition: target NI = $40m, deal value = $600m. Pro-forma EPS ($ two decimals)?",
+      "answer": 2.0,
+      "tolerance": 0.05,
+      "explanation": "Acquirer price = EPS·P/E = $2.00·15 = $30.00. New shares = 600/30.00 = 20.00m. PF NI = 200+40 = 240. PF EPS = 240/120.00 = $2.00.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$"
+    },
+    {
+      "id": "ma-p135",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Acquirer NI = $200m, shares = 100m, P/E = 18x. All-stock acquisition: target NI = $60m, deal value = $400m. Pro-forma EPS ($ two decimals)?",
+      "answer": 2.34,
+      "tolerance": 0.05,
+      "explanation": "Acquirer price = EPS·P/E = $2.00·18 = $36.00. New shares = 400/36.00 = 11.11m. PF NI = 200+60 = 260. PF EPS = 260/111.11 = $2.34.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$"
+    },
+    {
+      "id": "ma-p136",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Acquirer NI = $200m, shares = 100m, P/E = 18x. All-stock acquisition: target NI = $80m, deal value = $400m. Pro-forma EPS ($ two decimals)?",
+      "answer": 2.52,
+      "tolerance": 0.05,
+      "explanation": "Acquirer price = EPS·P/E = $2.00·18 = $36.00. New shares = 400/36.00 = 11.11m. PF NI = 200+80 = 280. PF EPS = 280/111.11 = $2.52.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$"
+    },
+    {
+      "id": "ma-p137",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Acquirer NI = $300m, shares = 100m, P/E = 15x. All-stock acquisition: target NI = $60m, deal value = $400m. Pro-forma EPS ($ two decimals)?",
+      "answer": 3.31,
+      "tolerance": 0.05,
+      "explanation": "Acquirer price = EPS·P/E = $3.00·15 = $45.00. New shares = 400/45.00 = 8.89m. PF NI = 300+60 = 360. PF EPS = 360/108.89 = $3.31.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$"
+    },
+    {
+      "id": "ma-p138",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Acquirer NI = $400m, shares = 50m, P/E = 20x. All-stock acquisition: target NI = $80m, deal value = $600m. Pro-forma EPS ($ two decimals)?",
+      "answer": 8.93,
+      "tolerance": 0.05,
+      "explanation": "Acquirer price = EPS·P/E = $8.00·20 = $160.00. New shares = 600/160.00 = 3.75m. PF NI = 400+80 = 480. PF EPS = 480/53.75 = $8.93.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$"
+    },
+    {
+      "id": "ma-p139",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Acquirer NI = $200m, shares = 80m, P/E = 18x. All-stock acquisition: target NI = $80m, deal value = $400m. Pro-forma EPS ($ two decimals)?",
+      "answer": 3.15,
+      "tolerance": 0.05,
+      "explanation": "Acquirer price = EPS·P/E = $2.50·18 = $45.00. New shares = 400/45.00 = 8.89m. PF NI = 200+80 = 280. PF EPS = 280/88.89 = $3.15.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$"
+    },
+    {
+      "id": "ma-p140",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Acquirer NI = $200m, shares = 80m, P/E = 18x. All-stock acquisition: target NI = $40m, deal value = $1000m. Pro-forma EPS ($ two decimals)?",
+      "answer": 2.35,
+      "tolerance": 0.05,
+      "explanation": "Acquirer price = EPS·P/E = $2.50·18 = $45.00. New shares = 1000/45.00 = 22.22m. PF NI = 200+40 = 240. PF EPS = 240/102.22 = $2.35.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$"
+    },
+    {
+      "id": "ma-p141",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Acquirer NI = $200m, shares = 100m, P/E = 20x. All-stock acquisition: target NI = $40m, deal value = $800m. Pro-forma EPS ($ two decimals)?",
+      "answer": 2.0,
+      "tolerance": 0.05,
+      "explanation": "Acquirer price = EPS·P/E = $2.00·20 = $40.00. New shares = 800/40.00 = 20.00m. PF NI = 200+40 = 240. PF EPS = 240/120.00 = $2.00.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$"
+    },
+    {
+      "id": "ma-p142",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Acquirer NI = $300m, shares = 50m, P/E = 20x. All-stock acquisition: target NI = $80m, deal value = $1000m. Pro-forma EPS ($ two decimals)?",
+      "answer": 6.51,
+      "tolerance": 0.05,
+      "explanation": "Acquirer price = EPS·P/E = $6.00·20 = $120.00. New shares = 1000/120.00 = 8.33m. PF NI = 300+80 = 380. PF EPS = 380/58.33 = $6.51.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$"
+    },
+    {
+      "id": "ma-p143",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Acquirer NI = $200m, shares = 50m, P/E = 15x. All-stock acquisition: target NI = $80m, deal value = $1000m. Pro-forma EPS ($ two decimals)?",
+      "answer": 4.2,
+      "tolerance": 0.05,
+      "explanation": "Acquirer price = EPS·P/E = $4.00·15 = $60.00. New shares = 1000/60.00 = 16.67m. PF NI = 200+80 = 280. PF EPS = 280/66.67 = $4.20.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$"
+    },
+    {
+      "id": "ma-p144",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Acquirer NI = $300m, shares = 100m, P/E = 22x. All-stock acquisition: target NI = $40m, deal value = $600m. Pro-forma EPS ($ two decimals)?",
+      "answer": 3.12,
+      "tolerance": 0.05,
+      "explanation": "Acquirer price = EPS·P/E = $3.00·22 = $66.00. New shares = 600/66.00 = 9.09m. PF NI = 300+40 = 340. PF EPS = 340/109.09 = $3.12.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$"
+    },
+    {
+      "id": "ma-p145",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Purchase price = $750m. Target book equity = $286m. Identifiable intangibles written up by $200m. Compute goodwill ($m, whole).",
+      "answer": 264,
+      "tolerance": 1,
+      "explanation": "Goodwill = Price − Book Equity − Write-ups = 750 − 286 − 200 = 264.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$m"
+    },
+    {
+      "id": "ma-p146",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Purchase price = $1000m. Target book equity = $289m. Identifiable intangibles written up by $0m. Compute goodwill ($m, whole).",
+      "answer": 711,
+      "tolerance": 1,
+      "explanation": "Goodwill = Price − Book Equity − Write-ups = 1000 − 289 − 0 = 711.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$m"
+    },
+    {
+      "id": "ma-p147",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Purchase price = $3000m. Target book equity = $776m. Identifiable intangibles written up by $0m. Compute goodwill ($m, whole).",
+      "answer": 2224,
+      "tolerance": 1,
+      "explanation": "Goodwill = Price − Book Equity − Write-ups = 3000 − 776 − 0 = 2224.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$m"
+    },
+    {
+      "id": "ma-p148",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Purchase price = $3000m. Target book equity = $1148m. Identifiable intangibles written up by $0m. Compute goodwill ($m, whole).",
+      "answer": 1852,
+      "tolerance": 1,
+      "explanation": "Goodwill = Price − Book Equity − Write-ups = 3000 − 1148 − 0 = 1852.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$m"
+    },
+    {
+      "id": "ma-p149",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Purchase price = $3000m. Target book equity = $1205m. Identifiable intangibles written up by $150m. Compute goodwill ($m, whole).",
+      "answer": 1645,
+      "tolerance": 1,
+      "explanation": "Goodwill = Price − Book Equity − Write-ups = 3000 − 1205 − 150 = 1645.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$m"
+    },
+    {
+      "id": "ma-p150",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Purchase price = $2000m. Target book equity = $408m. Identifiable intangibles written up by $150m. Compute goodwill ($m, whole).",
+      "answer": 1442,
+      "tolerance": 1,
+      "explanation": "Goodwill = Price − Book Equity − Write-ups = 2000 − 408 − 150 = 1442.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$m"
+    },
+    {
+      "id": "ma-p151",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Purchase price = $1000m. Target book equity = $403m. Identifiable intangibles written up by $150m. Compute goodwill ($m, whole).",
+      "answer": 447,
+      "tolerance": 1,
+      "explanation": "Goodwill = Price − Book Equity − Write-ups = 1000 − 403 − 150 = 447.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$m"
+    },
+    {
+      "id": "ma-p152",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Purchase price = $750m. Target book equity = $229m. Identifiable intangibles written up by $100m. Compute goodwill ($m, whole).",
+      "answer": 421,
+      "tolerance": 1,
+      "explanation": "Goodwill = Price − Book Equity − Write-ups = 750 − 229 − 100 = 421.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$m"
+    },
+    {
+      "id": "ma-p153",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Purchase price = $1000m. Target book equity = $254m. Identifiable intangibles written up by $100m. Compute goodwill ($m, whole).",
+      "answer": 646,
+      "tolerance": 1,
+      "explanation": "Goodwill = Price − Book Equity − Write-ups = 1000 − 254 − 100 = 646.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$m"
+    },
+    {
+      "id": "ma-p154",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Purchase price = $3000m. Target book equity = $678m. Identifiable intangibles written up by $150m. Compute goodwill ($m, whole).",
+      "answer": 2172,
+      "tolerance": 1,
+      "explanation": "Goodwill = Price − Book Equity − Write-ups = 3000 − 678 − 150 = 2172.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$m"
+    },
+    {
+      "id": "ma-p155",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Purchase price = $2000m. Target book equity = $504m. Identifiable intangibles written up by $50m. Compute goodwill ($m, whole).",
+      "answer": 1446,
+      "tolerance": 1,
+      "explanation": "Goodwill = Price − Book Equity − Write-ups = 2000 − 504 − 50 = 1446.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$m"
+    },
+    {
+      "id": "ma-p156",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Purchase price = $3000m. Target book equity = $1073m. Identifiable intangibles written up by $0m. Compute goodwill ($m, whole).",
+      "answer": 1927,
+      "tolerance": 1,
+      "explanation": "Goodwill = Price − Book Equity − Write-ups = 3000 − 1073 − 0 = 1927.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$m"
+    },
+    {
+      "id": "ma-p157",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Purchase price = $500m. Target book equity = $123m. Identifiable intangibles written up by $50m. Compute goodwill ($m, whole).",
+      "answer": 327,
+      "tolerance": 1,
+      "explanation": "Goodwill = Price − Book Equity − Write-ups = 500 − 123 − 50 = 327.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$m"
+    },
+    {
+      "id": "ma-p158",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Purchase price = $1500m. Target book equity = $451m. Identifiable intangibles written up by $100m. Compute goodwill ($m, whole).",
+      "answer": 949,
+      "tolerance": 1,
+      "explanation": "Goodwill = Price − Book Equity − Write-ups = 1500 − 451 − 100 = 949.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$m"
+    },
+    {
+      "id": "ma-p159",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Purchase price = $1500m. Target book equity = $659m. Identifiable intangibles written up by $0m. Compute goodwill ($m, whole).",
+      "answer": 841,
+      "tolerance": 1,
+      "explanation": "Goodwill = Price − Book Equity − Write-ups = 1500 − 659 − 0 = 841.",
+      "reference": "Rosenbaum & Pearl, Ch. 6",
+      "unit": "$m"
+    },
+    {
+      "id": "ma-p160",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Unaffected price $50, offer $70.0. Premium (% whole)?",
+      "answer": 40,
+      "tolerance": 0.5,
+      "explanation": "(70.0/50−1)·100 = 40%.",
+      "reference": "Rosenbaum & Pearl, Ch. 2",
+      "unit": "%"
+    },
+    {
+      "id": "ma-p161",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Unaffected price $40, offer $46.0. Premium (% whole)?",
+      "answer": 15,
+      "tolerance": 0.5,
+      "explanation": "(46.0/40−1)·100 = 15%.",
+      "reference": "Rosenbaum & Pearl, Ch. 2",
+      "unit": "%"
+    },
+    {
+      "id": "ma-p162",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Unaffected price $20, offer $27.0. Premium (% whole)?",
+      "answer": 35,
+      "tolerance": 0.5,
+      "explanation": "(27.0/20−1)·100 = 35%.",
+      "reference": "Rosenbaum & Pearl, Ch. 2",
+      "unit": "%"
+    },
+    {
+      "id": "ma-p163",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Unaffected price $50, offer $70.0. Premium (% whole)?",
+      "answer": 40,
+      "tolerance": 0.5,
+      "explanation": "(70.0/50−1)·100 = 40%.",
+      "reference": "Rosenbaum & Pearl, Ch. 2",
+      "unit": "%"
+    },
+    {
+      "id": "ma-p164",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Unaffected price $30, offer $34.5. Premium (% whole)?",
+      "answer": 15,
+      "tolerance": 0.5,
+      "explanation": "(34.5/30−1)·100 = 15%.",
+      "reference": "Rosenbaum & Pearl, Ch. 2",
+      "unit": "%"
+    },
+    {
+      "id": "ma-p165",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Unaffected price $20, offer $24.0. Premium (% whole)?",
+      "answer": 20,
+      "tolerance": 0.5,
+      "explanation": "(24.0/20−1)·100 = 20%.",
+      "reference": "Rosenbaum & Pearl, Ch. 2",
+      "unit": "%"
+    },
+    {
+      "id": "ma-p166",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Unaffected price $30, offer $36.0. Premium (% whole)?",
+      "answer": 20,
+      "tolerance": 0.5,
+      "explanation": "(36.0/30−1)·100 = 20%.",
+      "reference": "Rosenbaum & Pearl, Ch. 2",
+      "unit": "%"
+    },
+    {
+      "id": "ma-p167",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Unaffected price $25, offer $33.75. Premium (% whole)?",
+      "answer": 35,
+      "tolerance": 0.5,
+      "explanation": "(33.75/25−1)·100 = 35%.",
+      "reference": "Rosenbaum & Pearl, Ch. 2",
+      "unit": "%"
+    },
+    {
+      "id": "ma-p168",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Unaffected price $20, offer $23.0. Premium (% whole)?",
+      "answer": 15,
+      "tolerance": 0.5,
+      "explanation": "(23.0/20−1)·100 = 15%.",
+      "reference": "Rosenbaum & Pearl, Ch. 2",
+      "unit": "%"
+    },
+    {
+      "id": "ma-p169",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Unaffected price $60, offer $81.0. Premium (% whole)?",
+      "answer": 35,
+      "tolerance": 0.5,
+      "explanation": "(81.0/60−1)·100 = 35%.",
+      "reference": "Rosenbaum & Pearl, Ch. 2",
+      "unit": "%"
+    },
+    {
+      "id": "ma-p170",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Unaffected price $40, offer $50.0. Premium (% whole)?",
+      "answer": 25,
+      "tolerance": 0.5,
+      "explanation": "(50.0/40−1)·100 = 25%.",
+      "reference": "Rosenbaum & Pearl, Ch. 2",
+      "unit": "%"
+    },
+    {
+      "id": "ma-p171",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Unaffected price $60, offer $69.0. Premium (% whole)?",
+      "answer": 15,
+      "tolerance": 0.5,
+      "explanation": "(69.0/60−1)·100 = 15%.",
+      "reference": "Rosenbaum & Pearl, Ch. 2",
+      "unit": "%"
+    },
+    {
+      "id": "ma-p172",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Unaffected price $25, offer $28.75. Premium (% whole)?",
+      "answer": 15,
+      "tolerance": 0.5,
+      "explanation": "(28.75/25−1)·100 = 15%.",
+      "reference": "Rosenbaum & Pearl, Ch. 2",
+      "unit": "%"
+    },
+    {
+      "id": "ma-p173",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Unaffected price $25, offer $31.25. Premium (% whole)?",
+      "answer": 25,
+      "tolerance": 0.5,
+      "explanation": "(31.25/25−1)·100 = 25%.",
+      "reference": "Rosenbaum & Pearl, Ch. 2",
+      "unit": "%"
+    },
+    {
+      "id": "ma-p174",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Unaffected price $60, offer $75.0. Premium (% whole)?",
+      "answer": 25,
+      "tolerance": 0.5,
+      "explanation": "(75.0/60−1)·100 = 25%.",
+      "reference": "Rosenbaum & Pearl, Ch. 2",
+      "unit": "%"
+    },
+    {
+      "id": "ma-p175",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "All-stock deal: implied target value per share = $75; acquirer share price = $30. Exchange ratio (three decimals)?",
+      "answer": 2.5,
+      "tolerance": 0.01,
+      "explanation": "Exchange ratio = 75/30 = 2.5.",
+      "reference": "Rosenbaum & Pearl, Ch. 6"
+    },
+    {
+      "id": "ma-p176",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "All-stock deal: implied target value per share = $40; acquirer share price = $20. Exchange ratio (three decimals)?",
+      "answer": 2.0,
+      "tolerance": 0.01,
+      "explanation": "Exchange ratio = 40/20 = 2.0.",
+      "reference": "Rosenbaum & Pearl, Ch. 6"
+    },
+    {
+      "id": "ma-p177",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "All-stock deal: implied target value per share = $40; acquirer share price = $40. Exchange ratio (three decimals)?",
+      "answer": 1.0,
+      "tolerance": 0.01,
+      "explanation": "Exchange ratio = 40/40 = 1.0.",
+      "reference": "Rosenbaum & Pearl, Ch. 6"
+    },
+    {
+      "id": "ma-p178",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "All-stock deal: implied target value per share = $100; acquirer share price = $25. Exchange ratio (three decimals)?",
+      "answer": 4.0,
+      "tolerance": 0.01,
+      "explanation": "Exchange ratio = 100/25 = 4.0.",
+      "reference": "Rosenbaum & Pearl, Ch. 6"
+    },
+    {
+      "id": "ma-p179",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "All-stock deal: implied target value per share = $50; acquirer share price = $50. Exchange ratio (three decimals)?",
+      "answer": 1.0,
+      "tolerance": 0.01,
+      "explanation": "Exchange ratio = 50/50 = 1.0.",
+      "reference": "Rosenbaum & Pearl, Ch. 6"
+    },
+    {
+      "id": "ma-p180",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "All-stock deal: implied target value per share = $50; acquirer share price = $30. Exchange ratio (three decimals)?",
+      "answer": 1.667,
+      "tolerance": 0.01,
+      "explanation": "Exchange ratio = 50/30 = 1.667.",
+      "reference": "Rosenbaum & Pearl, Ch. 6"
+    },
+    {
+      "id": "ma-p181",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "All-stock deal: implied target value per share = $100; acquirer share price = $25. Exchange ratio (three decimals)?",
+      "answer": 4.0,
+      "tolerance": 0.01,
+      "explanation": "Exchange ratio = 100/25 = 4.0.",
+      "reference": "Rosenbaum & Pearl, Ch. 6"
+    },
+    {
+      "id": "ma-p182",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "All-stock deal: implied target value per share = $50; acquirer share price = $20. Exchange ratio (three decimals)?",
+      "answer": 2.5,
+      "tolerance": 0.01,
+      "explanation": "Exchange ratio = 50/20 = 2.5.",
+      "reference": "Rosenbaum & Pearl, Ch. 6"
+    },
+    {
+      "id": "ma-p183",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "All-stock deal: implied target value per share = $40; acquirer share price = $30. Exchange ratio (three decimals)?",
+      "answer": 1.333,
+      "tolerance": 0.01,
+      "explanation": "Exchange ratio = 40/30 = 1.333.",
+      "reference": "Rosenbaum & Pearl, Ch. 6"
+    },
+    {
+      "id": "ma-p184",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "All-stock deal: implied target value per share = $50; acquirer share price = $40. Exchange ratio (three decimals)?",
+      "answer": 1.25,
+      "tolerance": 0.01,
+      "explanation": "Exchange ratio = 50/40 = 1.25.",
+      "reference": "Rosenbaum & Pearl, Ch. 6"
+    },
+    {
+      "id": "ma-p185",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "All-stock deal: implied target value per share = $60; acquirer share price = $50. Exchange ratio (three decimals)?",
+      "answer": 1.2,
+      "tolerance": 0.01,
+      "explanation": "Exchange ratio = 60/50 = 1.2.",
+      "reference": "Rosenbaum & Pearl, Ch. 6"
+    },
+    {
+      "id": "ma-p186",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "All-stock deal: implied target value per share = $50; acquirer share price = $25. Exchange ratio (three decimals)?",
+      "answer": 2.0,
+      "tolerance": 0.01,
+      "explanation": "Exchange ratio = 50/25 = 2.0.",
+      "reference": "Rosenbaum & Pearl, Ch. 6"
+    },
+    {
+      "id": "ma-p187",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "All-stock deal: implied target value per share = $60; acquirer share price = $50. Exchange ratio (three decimals)?",
+      "answer": 1.2,
+      "tolerance": 0.01,
+      "explanation": "Exchange ratio = 60/50 = 1.2.",
+      "reference": "Rosenbaum & Pearl, Ch. 6"
+    },
+    {
+      "id": "ma-p188",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "All-stock deal: implied target value per share = $60; acquirer share price = $50. Exchange ratio (three decimals)?",
+      "answer": 1.2,
+      "tolerance": 0.01,
+      "explanation": "Exchange ratio = 60/50 = 1.2.",
+      "reference": "Rosenbaum & Pearl, Ch. 6"
+    },
+    {
+      "id": "ma-p189",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "All-stock deal: implied target value per share = $50; acquirer share price = $40. Exchange ratio (three decimals)?",
+      "answer": 1.25,
+      "tolerance": 0.01,
+      "explanation": "Exchange ratio = 50/40 = 1.25.",
+      "reference": "Rosenbaum & Pearl, Ch. 6"
+    },
+    {
+      "id": "ma-p190",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "All-cash, all-debt deal. Target P/E = 18x (earnings yield = 5.56%). Acquirer's pre-tax cost of new debt = 8%, tax = 20% (after-tax = 6.40%). Day-1 EPS impact?",
+      "choices": [
+        "Accretive",
+        "Dilutive",
+        "Neutral",
+        "Indeterminate without share count"
+      ],
+      "answer": 1,
+      "explanation": "Accretive if target earnings yield (5.56%) > after-tax cost of debt (6.40%); else dilutive. Here: dilutive.",
+      "reference": "Rosenbaum & Pearl, Ch. 6"
+    },
+    {
+      "id": "ma-p191",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "All-cash, all-debt deal. Target P/E = 12x (earnings yield = 8.33%). Acquirer's pre-tax cost of new debt = 5%, tax = 20% (after-tax = 4.00%). Day-1 EPS impact?",
+      "choices": [
+        "Accretive",
+        "Dilutive",
+        "Neutral",
+        "Indeterminate without share count"
+      ],
+      "answer": 0,
+      "explanation": "Accretive if target earnings yield (8.33%) > after-tax cost of debt (4.00%); else dilutive. Here: accretive.",
+      "reference": "Rosenbaum & Pearl, Ch. 6"
+    },
+    {
+      "id": "ma-p192",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "All-cash, all-debt deal. Target P/E = 12x (earnings yield = 8.33%). Acquirer's pre-tax cost of new debt = 6%, tax = 20% (after-tax = 4.80%). Day-1 EPS impact?",
+      "choices": [
+        "Accretive",
+        "Dilutive",
+        "Neutral",
+        "Indeterminate without share count"
+      ],
+      "answer": 0,
+      "explanation": "Accretive if target earnings yield (8.33%) > after-tax cost of debt (4.80%); else dilutive. Here: accretive.",
+      "reference": "Rosenbaum & Pearl, Ch. 6"
+    },
+    {
+      "id": "ma-p193",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "All-cash, all-debt deal. Target P/E = 22x (earnings yield = 4.55%). Acquirer's pre-tax cost of new debt = 5%, tax = 25% (after-tax = 3.75%). Day-1 EPS impact?",
+      "choices": [
+        "Accretive",
+        "Dilutive",
+        "Neutral",
+        "Indeterminate without share count"
+      ],
+      "answer": 0,
+      "explanation": "Accretive if target earnings yield (4.55%) > after-tax cost of debt (3.75%); else dilutive. Here: accretive.",
+      "reference": "Rosenbaum & Pearl, Ch. 6"
+    },
+    {
+      "id": "ma-p194",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "All-cash, all-debt deal. Target P/E = 20x (earnings yield = 5.00%). Acquirer's pre-tax cost of new debt = 6%, tax = 20% (after-tax = 4.80%). Day-1 EPS impact?",
+      "choices": [
+        "Accretive",
+        "Dilutive",
+        "Neutral",
+        "Indeterminate without share count"
+      ],
+      "answer": 0,
+      "explanation": "Accretive if target earnings yield (5.00%) > after-tax cost of debt (4.80%); else dilutive. Here: accretive.",
+      "reference": "Rosenbaum & Pearl, Ch. 6"
+    },
+    {
+      "id": "ma-p195",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "All-cash, all-debt deal. Target P/E = 22x (earnings yield = 4.55%). Acquirer's pre-tax cost of new debt = 7%, tax = 25% (after-tax = 5.25%). Day-1 EPS impact?",
+      "choices": [
+        "Accretive",
+        "Dilutive",
+        "Neutral",
+        "Indeterminate without share count"
+      ],
+      "answer": 1,
+      "explanation": "Accretive if target earnings yield (4.55%) > after-tax cost of debt (5.25%); else dilutive. Here: dilutive.",
+      "reference": "Rosenbaum & Pearl, Ch. 6"
+    },
+    {
+      "id": "ma-p196",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "All-cash, all-debt deal. Target P/E = 20x (earnings yield = 5.00%). Acquirer's pre-tax cost of new debt = 7%, tax = 25% (after-tax = 5.25%). Day-1 EPS impact?",
+      "choices": [
+        "Accretive",
+        "Dilutive",
+        "Neutral",
+        "Indeterminate without share count"
+      ],
+      "answer": 1,
+      "explanation": "Accretive if target earnings yield (5.00%) > after-tax cost of debt (5.25%); else dilutive. Here: dilutive.",
+      "reference": "Rosenbaum & Pearl, Ch. 6"
+    },
+    {
+      "id": "ma-p197",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "All-cash, all-debt deal. Target P/E = 20x (earnings yield = 5.00%). Acquirer's pre-tax cost of new debt = 6%, tax = 25% (after-tax = 4.50%). Day-1 EPS impact?",
+      "choices": [
+        "Accretive",
+        "Dilutive",
+        "Neutral",
+        "Indeterminate without share count"
+      ],
+      "answer": 0,
+      "explanation": "Accretive if target earnings yield (5.00%) > after-tax cost of debt (4.50%); else dilutive. Here: accretive.",
+      "reference": "Rosenbaum & Pearl, Ch. 6"
+    },
+    {
+      "id": "ma-p198",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "All-cash, all-debt deal. Target P/E = 18x (earnings yield = 5.56%). Acquirer's pre-tax cost of new debt = 4%, tax = 25% (after-tax = 3.00%). Day-1 EPS impact?",
+      "choices": [
+        "Accretive",
+        "Dilutive",
+        "Neutral",
+        "Indeterminate without share count"
+      ],
+      "answer": 0,
+      "explanation": "Accretive if target earnings yield (5.56%) > after-tax cost of debt (3.00%); else dilutive. Here: accretive.",
+      "reference": "Rosenbaum & Pearl, Ch. 6"
+    },
+    {
+      "id": "ma-p199",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "All-cash, all-debt deal. Target P/E = 20x (earnings yield = 5.00%). Acquirer's pre-tax cost of new debt = 6%, tax = 20% (after-tax = 4.80%). Day-1 EPS impact?",
+      "choices": [
+        "Accretive",
+        "Dilutive",
+        "Neutral",
+        "Indeterminate without share count"
+      ],
+      "answer": 0,
+      "explanation": "Accretive if target earnings yield (5.00%) > after-tax cost of debt (4.80%); else dilutive. Here: accretive.",
+      "reference": "Rosenbaum & Pearl, Ch. 6"
     }
   ]
 }

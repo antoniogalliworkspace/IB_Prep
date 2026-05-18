@@ -225,6 +225,1586 @@
       "answer": 2,
       "explanation": "The BOJ implemented YCC starting in 2016, capping the 10Y JGB yield. It substantially modified the program in 2023–24. YCC has been a defining tool of BOJ unconventional policy.",
       "reference": "BOJ policy"
+    },
+    {
+      "id": "ma-m-016",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "'r-star' (r*) in monetary policy refers to:",
+      "choices": [
+        "Fed funds upper bound",
+        "The neutral real interest rate consistent with potential GDP and 2% inflation",
+        "Real prime rate",
+        "Bond yields"
+      ],
+      "answer": 1,
+      "explanation": "r* is the theoretical neutral real rate. FOMC participants publish their estimates; recent SEP estimates have ranged ~0.5–1.0%.",
+      "reference": "Macroeconomic indicators"
+    },
+    {
+      "id": "ma-m-017",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Phillips curve describes:",
+      "choices": [
+        "The trade-off between unemployment and inflation (often flatter in recent decades)",
+        "GDP vs. capacity",
+        "Bond yields vs. duration",
+        "Wage vs. profit shares"
+      ],
+      "answer": 0,
+      "explanation": "Classic Phillips curve relates labor-market slack to inflation. Empirically flatter post-1990s but reappeared in 2021–22.",
+      "reference": "Macroeconomic indicators"
+    },
+    {
+      "id": "ma-m-018",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Taylor Rule prescribes the policy rate based on:",
+      "choices": [
+        "Money supply only",
+        "Inflation gap and output (unemployment) gap, with weights typically 0.5 each on each gap above neutral",
+        "Fiscal deficit only",
+        "Stock-market returns"
+      ],
+      "answer": 1,
+      "explanation": "Taylor (1993): r = r* + π + 0.5(π−π*) + 0.5(output gap).",
+      "reference": "Macroeconomic indicators"
+    },
+    {
+      "id": "ma-m-019",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Term premium on long-dated Treasuries is:",
+      "choices": [
+        "The excess yield demanded over the expected path of short rates, compensating for duration/uncertainty",
+        "The coupon rate",
+        "The convexity adjustment only",
+        "The break-even inflation"
+      ],
+      "answer": 0,
+      "explanation": "Term premium decomposition isolates risk-adjusted carry. ACM and KW models are the canonical estimates.",
+      "reference": "Macroeconomic indicators"
+    },
+    {
+      "id": "ma-m-020",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "FRA-OIS spread widening signals:",
+      "choices": [
+        "Improving liquidity",
+        "Funding stress in the banking system / dollar liquidity stress",
+        "Slowing growth only",
+        "Currency appreciation"
+      ],
+      "answer": 1,
+      "explanation": "FRA-OIS gauges interbank funding stress; spiked during 2008, March 2020, and select stress episodes.",
+      "reference": "Macroeconomic indicators"
+    },
+    {
+      "id": "ma-m-021",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "USD DXY index UPSIDE implications for emerging markets:",
+      "choices": [
+        "EM currencies appreciate",
+        "EM USD-denominated debt service burdens rise; capital outflows pressure EM equities and currencies",
+        "EM growth always accelerates",
+        "No impact"
+      ],
+      "answer": 1,
+      "explanation": "Strong dollar → tighter EM financial conditions, dollar funding stress, and FX pass-through inflation.",
+      "reference": "Macroeconomic indicators"
+    },
+    {
+      "id": "ma-m-022",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "VIX is best described as:",
+      "choices": [
+        "Realized volatility over the past year",
+        "Market-implied 30-day forward volatility for S&P 500 options",
+        "Bond duration",
+        "Real risk-free rate"
+      ],
+      "answer": 1,
+      "explanation": "VIX is option-implied volatility, expressed as annualized 30-day standard deviation in S&P 500 returns.",
+      "reference": "Macroeconomic indicators"
+    },
+    {
+      "id": "ma-m-023",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Inverted yield curve mechanism:",
+      "choices": [
+        "Banks shrink NIM, lending tightens, demand weakens — historically precedes recession",
+        "Wages rise",
+        "Stocks rally",
+        "USD weakens"
+      ],
+      "answer": 0,
+      "explanation": "Curve inversion compresses bank NIM, tightens lending, and signals expected rate cuts (which the market only prices when growth/inflation slow).",
+      "reference": "Macroeconomic indicators"
+    },
+    {
+      "id": "ma-m-024",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Quantitative Easing (QE) primarily affects:",
+      "choices": [
+        "Short rates only",
+        "Term premia and long-end yields, balance-sheet composition, and risk-asset prices",
+        "Fed funds rate only",
+        "Currency only"
+      ],
+      "answer": 1,
+      "explanation": "Empirical studies find QE lowers term premia and long yields, supporting risk assets via portfolio-rebalancing channels.",
+      "reference": "Macroeconomic indicators"
+    },
+    {
+      "id": "ma-m-025",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Output gap is:",
+      "choices": [
+        "Difference between actual and potential GDP, typically expressed as % of potential",
+        "Capital expenditure",
+        "Trade deficit",
+        "Money supply growth"
+      ],
+      "answer": 0,
+      "explanation": "Negative output gap = slack (below potential), positive = overheating. CBO and IMF publish estimates.",
+      "reference": "Macroeconomic indicators"
+    },
+    {
+      "id": "ma-m-026",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Which is the closest match for 'forward guidance'?",
+      "choices": [
+        "Central bank communication signaling the likely path of policy, conditional or calendar-based",
+        "Interest rate level alone",
+        "FX intervention",
+        "Bank stress tests"
+      ],
+      "answer": 0,
+      "explanation": "Forward guidance shapes expectations about future policy; can be Delphic (purely informational) or Odyssean (committal).",
+      "reference": "Macroeconomic indicators"
+    },
+    {
+      "id": "ma-m-027",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Negative interest rate policy (NIRP) is associated with:",
+      "choices": [
+        "The Fed's traditional toolkit",
+        "ECB, BOJ, Riksbank, SNB during the 2010s — encouraging lending and discouraging excess reserves",
+        "Hyperinflation only",
+        "Pegged currencies only"
+      ],
+      "answer": 1,
+      "explanation": "NIRP charged commercial banks for reserves held at central banks; ECB only exited the negative deposit rate in 2022.",
+      "reference": "Macroeconomic indicators"
+    },
+    {
+      "id": "ma-m-028",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Stagflation refers to:",
+      "choices": [
+        "Strong growth + low inflation",
+        "Low / negative growth + persistent high inflation",
+        "Asset bubbles only",
+        "Negative real rates only"
+      ],
+      "answer": 1,
+      "explanation": "Stagflation = stagnant growth + elevated inflation (1970s benchmark). Difficult policy environment for central banks.",
+      "reference": "Macroeconomic indicators"
+    },
+    {
+      "id": "ma-m-029",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Cobweb model in markets describes:",
+      "choices": [
+        "Cyclical price overshooting where producers respond with lagged supply (agriculture, commodities)",
+        "Currency pegs",
+        "Yield curve dynamics",
+        "Capital structure"
+      ],
+      "answer": 0,
+      "explanation": "Cobweb: lagged supply response amplifies price cycles; analogous to capacity cycles in commodity markets.",
+      "reference": "Macroeconomic indicators"
+    },
+    {
+      "id": "ma-m-030",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "Sovereign CDS spreads are best read as:",
+      "choices": [
+        "The market's pricing of sovereign default probability over a tenor (typically 5Y)",
+        "Inflation expectations",
+        "FX reserves",
+        "Yield curve slope"
+      ],
+      "answer": 0,
+      "explanation": "CDS spreads (bps p.a.) imply hazard rates and recovery assumptions; widely watched for sovereign stress (e.g., Italy, Argentina, Turkey).",
+      "reference": "Macroeconomic indicators"
+    },
+    {
+      "id": "ma-m-031",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "Money supply M2 includes:",
+      "choices": [
+        "Coins only",
+        "Currency + checkable deposits + savings + small time deposits + retail money funds",
+        "Bonds only",
+        "M0 only"
+      ],
+      "answer": 1,
+      "explanation": "M2 captures broader money including savings. Watched as one indicator of monetary conditions.",
+      "reference": "Macroeconomic indicators"
+    },
+    {
+      "id": "ma-m-032",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "BREAKEVEN inflation rate from TIPS:",
+      "choices": [
+        "Nominal Treasury yield − TIPS real yield = market-implied inflation",
+        "TIPS coupon only",
+        "Headline CPI",
+        "Real wages"
+      ],
+      "answer": 0,
+      "explanation": "Breakevens are derived from the yield spread between nominal Treasuries and TIPS of similar maturities.",
+      "reference": "Macroeconomic indicators"
+    },
+    {
+      "id": "ma-m-033",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "Curve STEEPENING typically signals:",
+      "choices": [
+        "Faster growth / inflation expectations / less aggressive future Fed cuts",
+        "Imminent recession",
+        "No information",
+        "Bank consolidation"
+      ],
+      "answer": 0,
+      "explanation": "Bear steepeners signal hot growth/inflation; bull steepeners often precede cycle troughs (front-end rallies).",
+      "reference": "Macroeconomic indicators"
+    },
+    {
+      "id": "ma-m-034",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "Real Estate cycle sensitivity to rates is:",
+      "choices": [
+        "Inversely strong — REIT NAVs and home affordability fall as rates rise",
+        "Independent of rates",
+        "Positively correlated",
+        "Inflation-neutral"
+      ],
+      "answer": 0,
+      "explanation": "Real estate is rate-sensitive via mortgage rates and cap-rate compression/widening.",
+      "reference": "Macroeconomic indicators"
+    },
+    {
+      "id": "ma-m-035",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "Trade deficit + capital account surplus relationship:",
+      "choices": [
+        "A persistent current-account deficit must be financed by net capital inflows (capital surplus)",
+        "Unrelated",
+        "Always offset by gold reserves",
+        "Reflects only goods trade"
+      ],
+      "answer": 0,
+      "explanation": "Balance of payments identity: CA + KA + FA ≈ 0. Current-account deficits require capital-account inflows.",
+      "reference": "Macroeconomic indicators"
+    },
+    {
+      "id": "ma-m-036",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "Carry trade involves:",
+      "choices": [
+        "Borrowing in low-yield currency, investing in higher-yield currency, capturing the yield differential",
+        "Buying domestic stocks",
+        "Arbitraging tax brackets",
+        "Pegging currencies"
+      ],
+      "answer": 0,
+      "explanation": "Carry trades are sensitive to volatility (VIX) and central-bank shifts — unwinds can be violent (e.g., JPY-funded carry collapses).",
+      "reference": "Macroeconomic indicators"
+    },
+    {
+      "id": "ma-m-037",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "Eurozone fragmentation risk shows up most in:",
+      "choices": [
+        "BTP-Bund spreads (Italian sovereign yield spread over Germany)",
+        "EUR/USD only",
+        "Stoxx 50",
+        "ECB balance sheet"
+      ],
+      "answer": 0,
+      "explanation": "Fragmentation = peripheral spreads widening vs. core. ECB created TPI in 2022 partly to address this.",
+      "reference": "Macroeconomic indicators"
+    },
+    {
+      "id": "ma-m-038",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "China's policy easing typically transmits to global growth via:",
+      "choices": [
+        "FX manipulation only",
+        "Credit impulse, commodity demand (iron ore, copper), and global trade flows",
+        "Domestic tax cuts only",
+        "M0 expansion"
+      ],
+      "answer": 1,
+      "explanation": "China credit impulse leads global manufacturing cycles by 6–12 months historically.",
+      "reference": "Macroeconomic indicators"
+    },
+    {
+      "id": "ma-m-039",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "Commodity supercycles are characterized by:",
+      "choices": [
+        "Sustained price uptrends driven by structural supply-demand imbalances (e.g., 1970s, 2003–08)",
+        "Quarterly volatility only",
+        "Currency pegs",
+        "Tax policy only"
+      ],
+      "answer": 0,
+      "explanation": "Supercycles reflect under-investment + structural demand (industrialization, energy transition).",
+      "reference": "Macroeconomic indicators"
+    },
+    {
+      "id": "ma-m-040",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "Energy transition implications for valuation:",
+      "choices": [
+        "Stranded-asset risk for fossil-fuel reserves; capex shift to clean energy; sectoral re-rating",
+        "No impact",
+        "Higher cost of equity for everything",
+        "Pure tax issue"
+      ],
+      "answer": 0,
+      "explanation": "Energy transition has reshaped sector capex, M&A, and discount rates (climate risk premia).",
+      "reference": "Macroeconomic indicators"
+    },
+    {
+      "id": "ma-m-p100",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Nominal policy rate 3.0%, core PCE inflation 1.5%. Approximate real rate (% one decimal)?",
+      "answer": 1.5,
+      "tolerance": 0.05,
+      "explanation": "Real ≈ Nominal − Inflation = 3.0 − 1.5 = 1.5%.",
+      "reference": "Real vs. nominal rates",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p101",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Nominal policy rate 4.5%, core PCE inflation 3.5%. Approximate real rate (% one decimal)?",
+      "answer": 1.0,
+      "tolerance": 0.05,
+      "explanation": "Real ≈ Nominal − Inflation = 4.5 − 3.5 = 1.0%.",
+      "reference": "Real vs. nominal rates",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p102",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Nominal policy rate 3.0%, core PCE inflation 3.5%. Approximate real rate (% one decimal)?",
+      "answer": -0.5,
+      "tolerance": 0.05,
+      "explanation": "Real ≈ Nominal − Inflation = 3.0 − 3.5 = -0.5%.",
+      "reference": "Real vs. nominal rates",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p103",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Nominal policy rate 5.0%, core PCE inflation 3.0%. Approximate real rate (% one decimal)?",
+      "answer": 2.0,
+      "tolerance": 0.05,
+      "explanation": "Real ≈ Nominal − Inflation = 5.0 − 3.0 = 2.0%.",
+      "reference": "Real vs. nominal rates",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p104",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Nominal policy rate 5.25%, core PCE inflation 3.0%. Approximate real rate (% one decimal)?",
+      "answer": 2.25,
+      "tolerance": 0.05,
+      "explanation": "Real ≈ Nominal − Inflation = 5.25 − 3.0 = 2.25%.",
+      "reference": "Real vs. nominal rates",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p105",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Nominal policy rate 4.5%, core PCE inflation 2.0%. Approximate real rate (% one decimal)?",
+      "answer": 2.5,
+      "tolerance": 0.05,
+      "explanation": "Real ≈ Nominal − Inflation = 4.5 − 2.0 = 2.5%.",
+      "reference": "Real vs. nominal rates",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p106",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Nominal policy rate 4.0%, core PCE inflation 2.5%. Approximate real rate (% one decimal)?",
+      "answer": 1.5,
+      "tolerance": 0.05,
+      "explanation": "Real ≈ Nominal − Inflation = 4.0 − 2.5 = 1.5%.",
+      "reference": "Real vs. nominal rates",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p107",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Nominal policy rate 4.5%, core PCE inflation 3.0%. Approximate real rate (% one decimal)?",
+      "answer": 1.5,
+      "tolerance": 0.05,
+      "explanation": "Real ≈ Nominal − Inflation = 4.5 − 3.0 = 1.5%.",
+      "reference": "Real vs. nominal rates",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p108",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Nominal policy rate 4.0%, core PCE inflation 1.5%. Approximate real rate (% one decimal)?",
+      "answer": 2.5,
+      "tolerance": 0.05,
+      "explanation": "Real ≈ Nominal − Inflation = 4.0 − 1.5 = 2.5%.",
+      "reference": "Real vs. nominal rates",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p109",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Nominal policy rate 4.75%, core PCE inflation 2.5%. Approximate real rate (% one decimal)?",
+      "answer": 2.25,
+      "tolerance": 0.05,
+      "explanation": "Real ≈ Nominal − Inflation = 4.75 − 2.5 = 2.25%.",
+      "reference": "Real vs. nominal rates",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p110",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Nominal policy rate 3.0%, core PCE inflation 3.0%. Approximate real rate (% one decimal)?",
+      "answer": 0.0,
+      "tolerance": 0.05,
+      "explanation": "Real ≈ Nominal − Inflation = 3.0 − 3.0 = 0.0%.",
+      "reference": "Real vs. nominal rates",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p111",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Nominal policy rate 4.5%, core PCE inflation 2.5%. Approximate real rate (% one decimal)?",
+      "answer": 2.0,
+      "tolerance": 0.05,
+      "explanation": "Real ≈ Nominal − Inflation = 4.5 − 2.5 = 2.0%.",
+      "reference": "Real vs. nominal rates",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p112",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Nominal policy rate 5.25%, core PCE inflation 3.5%. Approximate real rate (% one decimal)?",
+      "answer": 1.75,
+      "tolerance": 0.05,
+      "explanation": "Real ≈ Nominal − Inflation = 5.25 − 3.5 = 1.75%.",
+      "reference": "Real vs. nominal rates",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p113",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Nominal policy rate 5.5%, core PCE inflation 3.0%. Approximate real rate (% one decimal)?",
+      "answer": 2.5,
+      "tolerance": 0.05,
+      "explanation": "Real ≈ Nominal − Inflation = 5.5 − 3.0 = 2.5%.",
+      "reference": "Real vs. nominal rates",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p114",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Nominal policy rate 5.25%, core PCE inflation 3.5%. Approximate real rate (% one decimal)?",
+      "answer": 1.75,
+      "tolerance": 0.05,
+      "explanation": "Real ≈ Nominal − Inflation = 5.25 − 3.5 = 1.75%.",
+      "reference": "Real vs. nominal rates",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p115",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Nominal policy rate 5.5%, core PCE inflation 3.5%. Approximate real rate (% one decimal)?",
+      "answer": 2.0,
+      "tolerance": 0.05,
+      "explanation": "Real ≈ Nominal − Inflation = 5.5 − 3.5 = 2.0%.",
+      "reference": "Real vs. nominal rates",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p116",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Nominal policy rate 5.0%, core PCE inflation 3.5%. Approximate real rate (% one decimal)?",
+      "answer": 1.5,
+      "tolerance": 0.05,
+      "explanation": "Real ≈ Nominal − Inflation = 5.0 − 3.5 = 1.5%.",
+      "reference": "Real vs. nominal rates",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p117",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Nominal policy rate 4.0%, core PCE inflation 2.0%. Approximate real rate (% one decimal)?",
+      "answer": 2.0,
+      "tolerance": 0.05,
+      "explanation": "Real ≈ Nominal − Inflation = 4.0 − 2.0 = 2.0%.",
+      "reference": "Real vs. nominal rates",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p118",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Nominal policy rate 5.25%, core PCE inflation 2.0%. Approximate real rate (% one decimal)?",
+      "answer": 3.25,
+      "tolerance": 0.05,
+      "explanation": "Real ≈ Nominal − Inflation = 5.25 − 2.0 = 3.25%.",
+      "reference": "Real vs. nominal rates",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p119",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Nominal policy rate 4.0%, core PCE inflation 3.0%. Approximate real rate (% one decimal)?",
+      "answer": 1.0,
+      "tolerance": 0.05,
+      "explanation": "Real ≈ Nominal − Inflation = 4.0 − 3.0 = 1.0%.",
+      "reference": "Real vs. nominal rates",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p120",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "10Y nominal Treasury yield = 4.5%. 10Y TIPS real yield = 1.8%. 10Y breakeven inflation (% two decimals)?",
+      "answer": 2.7,
+      "tolerance": 0.05,
+      "explanation": "Breakeven = Nominal − TIPS = 4.5 − 1.8 = 2.7%.",
+      "reference": "TIPS breakevens",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p121",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "10Y nominal Treasury yield = 4.0%. 10Y TIPS real yield = 2.2%. 10Y breakeven inflation (% two decimals)?",
+      "answer": 1.8,
+      "tolerance": 0.05,
+      "explanation": "Breakeven = Nominal − TIPS = 4.0 − 2.2 = 1.8%.",
+      "reference": "TIPS breakevens",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p122",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "10Y nominal Treasury yield = 4.5%. 10Y TIPS real yield = 1.8%. 10Y breakeven inflation (% two decimals)?",
+      "answer": 2.7,
+      "tolerance": 0.05,
+      "explanation": "Breakeven = Nominal − TIPS = 4.5 − 1.8 = 2.7%.",
+      "reference": "TIPS breakevens",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p123",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "10Y nominal Treasury yield = 4.5%. 10Y TIPS real yield = 1.5%. 10Y breakeven inflation (% two decimals)?",
+      "answer": 3.0,
+      "tolerance": 0.05,
+      "explanation": "Breakeven = Nominal − TIPS = 4.5 − 1.5 = 3.0%.",
+      "reference": "TIPS breakevens",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p124",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "10Y nominal Treasury yield = 4.0%. 10Y TIPS real yield = 1.8%. 10Y breakeven inflation (% two decimals)?",
+      "answer": 2.2,
+      "tolerance": 0.05,
+      "explanation": "Breakeven = Nominal − TIPS = 4.0 − 1.8 = 2.2%.",
+      "reference": "TIPS breakevens",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p125",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "10Y nominal Treasury yield = 4.5%. 10Y TIPS real yield = 1.8%. 10Y breakeven inflation (% two decimals)?",
+      "answer": 2.7,
+      "tolerance": 0.05,
+      "explanation": "Breakeven = Nominal − TIPS = 4.5 − 1.8 = 2.7%.",
+      "reference": "TIPS breakevens",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p126",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "10Y nominal Treasury yield = 4.0%. 10Y TIPS real yield = 2.2%. 10Y breakeven inflation (% two decimals)?",
+      "answer": 1.8,
+      "tolerance": 0.05,
+      "explanation": "Breakeven = Nominal − TIPS = 4.0 − 2.2 = 1.8%.",
+      "reference": "TIPS breakevens",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p127",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "10Y nominal Treasury yield = 4.75%. 10Y TIPS real yield = 1.5%. 10Y breakeven inflation (% two decimals)?",
+      "answer": 3.25,
+      "tolerance": 0.05,
+      "explanation": "Breakeven = Nominal − TIPS = 4.75 − 1.5 = 3.25%.",
+      "reference": "TIPS breakevens",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p128",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "10Y nominal Treasury yield = 4.0%. 10Y TIPS real yield = 1.0%. 10Y breakeven inflation (% two decimals)?",
+      "answer": 3.0,
+      "tolerance": 0.05,
+      "explanation": "Breakeven = Nominal − TIPS = 4.0 − 1.0 = 3.0%.",
+      "reference": "TIPS breakevens",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p129",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "10Y nominal Treasury yield = 4.5%. 10Y TIPS real yield = 1.0%. 10Y breakeven inflation (% two decimals)?",
+      "answer": 3.5,
+      "tolerance": 0.05,
+      "explanation": "Breakeven = Nominal − TIPS = 4.5 − 1.0 = 3.5%.",
+      "reference": "TIPS breakevens",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p130",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "10Y nominal Treasury yield = 3.5%. 10Y TIPS real yield = 1.5%. 10Y breakeven inflation (% two decimals)?",
+      "answer": 2.0,
+      "tolerance": 0.05,
+      "explanation": "Breakeven = Nominal − TIPS = 3.5 − 1.5 = 2.0%.",
+      "reference": "TIPS breakevens",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p131",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "10Y nominal Treasury yield = 3.5%. 10Y TIPS real yield = 1.5%. 10Y breakeven inflation (% two decimals)?",
+      "answer": 2.0,
+      "tolerance": 0.05,
+      "explanation": "Breakeven = Nominal − TIPS = 3.5 − 1.5 = 2.0%.",
+      "reference": "TIPS breakevens",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p132",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "10Y nominal Treasury yield = 4.75%. 10Y TIPS real yield = 2.0%. 10Y breakeven inflation (% two decimals)?",
+      "answer": 2.75,
+      "tolerance": 0.05,
+      "explanation": "Breakeven = Nominal − TIPS = 4.75 − 2.0 = 2.75%.",
+      "reference": "TIPS breakevens",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p133",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "10Y nominal Treasury yield = 4.75%. 10Y TIPS real yield = 2.0%. 10Y breakeven inflation (% two decimals)?",
+      "answer": 2.75,
+      "tolerance": 0.05,
+      "explanation": "Breakeven = Nominal − TIPS = 4.75 − 2.0 = 2.75%.",
+      "reference": "TIPS breakevens",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p134",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "10Y nominal Treasury yield = 3.5%. 10Y TIPS real yield = 1.8%. 10Y breakeven inflation (% two decimals)?",
+      "answer": 1.7,
+      "tolerance": 0.05,
+      "explanation": "Breakeven = Nominal − TIPS = 3.5 − 1.8 = 1.7%.",
+      "reference": "TIPS breakevens",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p135",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "2Y yield = 3.5%, 10Y yield = 3.4%. Describe the slope (10Y − 2Y = -0.10%).",
+      "choices": [
+        "Inverted (recession signal)",
+        "Steep (growth signal)",
+        "Flat (transition)",
+        "Cannot determine"
+      ],
+      "answer": 0,
+      "explanation": "10Y − 2Y = -0.10%. Negative spread = inverted (historical recession signal); positive = normal/steep.",
+      "reference": "Yield curve"
+    },
+    {
+      "id": "ma-m-p136",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "2Y yield = 3.5%, 10Y yield = 3.0%. Describe the slope (10Y − 2Y = -0.50%).",
+      "choices": [
+        "Inverted (recession signal)",
+        "Steep (growth signal)",
+        "Flat (transition)",
+        "Cannot determine"
+      ],
+      "answer": 0,
+      "explanation": "10Y − 2Y = -0.50%. Negative spread = inverted (historical recession signal); positive = normal/steep.",
+      "reference": "Yield curve"
+    },
+    {
+      "id": "ma-m-p137",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "2Y yield = 4.5%, 10Y yield = 4.0%. Describe the slope (10Y − 2Y = -0.50%).",
+      "choices": [
+        "Inverted (recession signal)",
+        "Steep (growth signal)",
+        "Flat (transition)",
+        "Cannot determine"
+      ],
+      "answer": 0,
+      "explanation": "10Y − 2Y = -0.50%. Negative spread = inverted (historical recession signal); positive = normal/steep.",
+      "reference": "Yield curve"
+    },
+    {
+      "id": "ma-m-p138",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "2Y yield = 5.0%, 10Y yield = 5.3%. Describe the slope (10Y − 2Y = +0.30%).",
+      "choices": [
+        "Inverted (recession signal)",
+        "Steep (growth signal)",
+        "Flat (transition)",
+        "Cannot determine"
+      ],
+      "answer": 1,
+      "explanation": "10Y − 2Y = +0.30%. Negative spread = inverted (historical recession signal); positive = normal/steep.",
+      "reference": "Yield curve"
+    },
+    {
+      "id": "ma-m-p139",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "2Y yield = 5.0%, 10Y yield = 5.8%. Describe the slope (10Y − 2Y = +0.80%).",
+      "choices": [
+        "Inverted (recession signal)",
+        "Steep (growth signal)",
+        "Flat (transition)",
+        "Cannot determine"
+      ],
+      "answer": 1,
+      "explanation": "10Y − 2Y = +0.80%. Negative spread = inverted (historical recession signal); positive = normal/steep.",
+      "reference": "Yield curve"
+    },
+    {
+      "id": "ma-m-p140",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "2Y yield = 5.0%, 10Y yield = 4.9%. Describe the slope (10Y − 2Y = -0.10%).",
+      "choices": [
+        "Inverted (recession signal)",
+        "Steep (growth signal)",
+        "Flat (transition)",
+        "Cannot determine"
+      ],
+      "answer": 0,
+      "explanation": "10Y − 2Y = -0.10%. Negative spread = inverted (historical recession signal); positive = normal/steep.",
+      "reference": "Yield curve"
+    },
+    {
+      "id": "ma-m-p141",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "2Y yield = 3.5%, 10Y yield = 3.6%. Describe the slope (10Y − 2Y = +0.10%).",
+      "choices": [
+        "Inverted (recession signal)",
+        "Steep (growth signal)",
+        "Flat (transition)",
+        "Cannot determine"
+      ],
+      "answer": 2,
+      "explanation": "10Y − 2Y = +0.10%. Negative spread = inverted (historical recession signal); positive = normal/steep.",
+      "reference": "Yield curve"
+    },
+    {
+      "id": "ma-m-p142",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "2Y yield = 4.5%, 10Y yield = 5.3%. Describe the slope (10Y − 2Y = +0.80%).",
+      "choices": [
+        "Inverted (recession signal)",
+        "Steep (growth signal)",
+        "Flat (transition)",
+        "Cannot determine"
+      ],
+      "answer": 1,
+      "explanation": "10Y − 2Y = +0.80%. Negative spread = inverted (historical recession signal); positive = normal/steep.",
+      "reference": "Yield curve"
+    },
+    {
+      "id": "ma-m-p143",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "2Y yield = 4.0%, 10Y yield = 3.9%. Describe the slope (10Y − 2Y = -0.10%).",
+      "choices": [
+        "Inverted (recession signal)",
+        "Steep (growth signal)",
+        "Flat (transition)",
+        "Cannot determine"
+      ],
+      "answer": 0,
+      "explanation": "10Y − 2Y = -0.10%. Negative spread = inverted (historical recession signal); positive = normal/steep.",
+      "reference": "Yield curve"
+    },
+    {
+      "id": "ma-m-p144",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "2Y yield = 4.5%, 10Y yield = 5.0%. Describe the slope (10Y − 2Y = +0.50%).",
+      "choices": [
+        "Inverted (recession signal)",
+        "Steep (growth signal)",
+        "Flat (transition)",
+        "Cannot determine"
+      ],
+      "answer": 1,
+      "explanation": "10Y − 2Y = +0.50%. Negative spread = inverted (historical recession signal); positive = normal/steep.",
+      "reference": "Yield curve"
+    },
+    {
+      "id": "ma-m-p145",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "2Y yield = 4.0%, 10Y yield = 4.8%. Describe the slope (10Y − 2Y = +0.80%).",
+      "choices": [
+        "Inverted (recession signal)",
+        "Steep (growth signal)",
+        "Flat (transition)",
+        "Cannot determine"
+      ],
+      "answer": 1,
+      "explanation": "10Y − 2Y = +0.80%. Negative spread = inverted (historical recession signal); positive = normal/steep.",
+      "reference": "Yield curve"
+    },
+    {
+      "id": "ma-m-p146",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "2Y yield = 5.0%, 10Y yield = 5.3%. Describe the slope (10Y − 2Y = +0.30%).",
+      "choices": [
+        "Inverted (recession signal)",
+        "Steep (growth signal)",
+        "Flat (transition)",
+        "Cannot determine"
+      ],
+      "answer": 1,
+      "explanation": "10Y − 2Y = +0.30%. Negative spread = inverted (historical recession signal); positive = normal/steep.",
+      "reference": "Yield curve"
+    },
+    {
+      "id": "ma-m-p147",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "2Y yield = 5.0%, 10Y yield = 5.5%. Describe the slope (10Y − 2Y = +0.50%).",
+      "choices": [
+        "Inverted (recession signal)",
+        "Steep (growth signal)",
+        "Flat (transition)",
+        "Cannot determine"
+      ],
+      "answer": 1,
+      "explanation": "10Y − 2Y = +0.50%. Negative spread = inverted (historical recession signal); positive = normal/steep.",
+      "reference": "Yield curve"
+    },
+    {
+      "id": "ma-m-p148",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "2Y yield = 5.0%, 10Y yield = 5.3%. Describe the slope (10Y − 2Y = +0.30%).",
+      "choices": [
+        "Inverted (recession signal)",
+        "Steep (growth signal)",
+        "Flat (transition)",
+        "Cannot determine"
+      ],
+      "answer": 1,
+      "explanation": "10Y − 2Y = +0.30%. Negative spread = inverted (historical recession signal); positive = normal/steep.",
+      "reference": "Yield curve"
+    },
+    {
+      "id": "ma-m-p149",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "2Y yield = 5.0%, 10Y yield = 4.7%. Describe the slope (10Y − 2Y = -0.30%).",
+      "choices": [
+        "Inverted (recession signal)",
+        "Steep (growth signal)",
+        "Flat (transition)",
+        "Cannot determine"
+      ],
+      "answer": 0,
+      "explanation": "10Y − 2Y = -0.30%. Negative spread = inverted (historical recession signal); positive = normal/steep.",
+      "reference": "Yield curve"
+    },
+    {
+      "id": "ma-m-p150",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "12-month low 3-month UR = 3.6%. Current 3-month UR = 4.2%. Sahm Rule status?",
+      "choices": [
+        "Triggered (recession signal)",
+        "Not triggered",
+        "Cannot determine without inflation",
+        "Sahm Rule does not apply"
+      ],
+      "answer": 0,
+      "explanation": "Δ = 0.6pp. Sahm threshold = 0.50pp. → Triggered.",
+      "reference": "Sahm Rule"
+    },
+    {
+      "id": "ma-m-p151",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "12-month low 3-month UR = 3.5%. Current 3-month UR = 3.8%. Sahm Rule status?",
+      "choices": [
+        "Triggered (recession signal)",
+        "Not triggered",
+        "Cannot determine without inflation",
+        "Sahm Rule does not apply"
+      ],
+      "answer": 1,
+      "explanation": "Δ = 0.3pp. Sahm threshold = 0.50pp. → Not triggered.",
+      "reference": "Sahm Rule"
+    },
+    {
+      "id": "ma-m-p152",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "12-month low 3-month UR = 3.5%. Current 3-month UR = 3.8%. Sahm Rule status?",
+      "choices": [
+        "Triggered (recession signal)",
+        "Not triggered",
+        "Cannot determine without inflation",
+        "Sahm Rule does not apply"
+      ],
+      "answer": 1,
+      "explanation": "Δ = 0.3pp. Sahm threshold = 0.50pp. → Not triggered.",
+      "reference": "Sahm Rule"
+    },
+    {
+      "id": "ma-m-p153",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "12-month low 3-month UR = 3.5%. Current 3-month UR = 3.8%. Sahm Rule status?",
+      "choices": [
+        "Triggered (recession signal)",
+        "Not triggered",
+        "Cannot determine without inflation",
+        "Sahm Rule does not apply"
+      ],
+      "answer": 1,
+      "explanation": "Δ = 0.3pp. Sahm threshold = 0.50pp. → Not triggered.",
+      "reference": "Sahm Rule"
+    },
+    {
+      "id": "ma-m-p154",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "12-month low 3-month UR = 3.5%. Current 3-month UR = 3.9%. Sahm Rule status?",
+      "choices": [
+        "Triggered (recession signal)",
+        "Not triggered",
+        "Cannot determine without inflation",
+        "Sahm Rule does not apply"
+      ],
+      "answer": 1,
+      "explanation": "Δ = 0.4pp. Sahm threshold = 0.50pp. → Not triggered.",
+      "reference": "Sahm Rule"
+    },
+    {
+      "id": "ma-m-p155",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "12-month low 3-month UR = 3.5%. Current 3-month UR = 4.0%. Sahm Rule status?",
+      "choices": [
+        "Triggered (recession signal)",
+        "Not triggered",
+        "Cannot determine without inflation",
+        "Sahm Rule does not apply"
+      ],
+      "answer": 0,
+      "explanation": "Δ = 0.5pp. Sahm threshold = 0.50pp. → Triggered.",
+      "reference": "Sahm Rule"
+    },
+    {
+      "id": "ma-m-p156",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "12-month low 3-month UR = 3.6%. Current 3-month UR = 3.8%. Sahm Rule status?",
+      "choices": [
+        "Triggered (recession signal)",
+        "Not triggered",
+        "Cannot determine without inflation",
+        "Sahm Rule does not apply"
+      ],
+      "answer": 1,
+      "explanation": "Δ = 0.2pp. Sahm threshold = 0.50pp. → Not triggered.",
+      "reference": "Sahm Rule"
+    },
+    {
+      "id": "ma-m-p157",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "12-month low 3-month UR = 3.6%. Current 3-month UR = 4.2%. Sahm Rule status?",
+      "choices": [
+        "Triggered (recession signal)",
+        "Not triggered",
+        "Cannot determine without inflation",
+        "Sahm Rule does not apply"
+      ],
+      "answer": 0,
+      "explanation": "Δ = 0.6pp. Sahm threshold = 0.50pp. → Triggered.",
+      "reference": "Sahm Rule"
+    },
+    {
+      "id": "ma-m-p158",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "12-month low 3-month UR = 3.4%. Current 3-month UR = 4.0%. Sahm Rule status?",
+      "choices": [
+        "Triggered (recession signal)",
+        "Not triggered",
+        "Cannot determine without inflation",
+        "Sahm Rule does not apply"
+      ],
+      "answer": 0,
+      "explanation": "Δ = 0.6pp. Sahm threshold = 0.50pp. → Triggered.",
+      "reference": "Sahm Rule"
+    },
+    {
+      "id": "ma-m-p159",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "12-month low 3-month UR = 3.4%. Current 3-month UR = 3.9%. Sahm Rule status?",
+      "choices": [
+        "Triggered (recession signal)",
+        "Not triggered",
+        "Cannot determine without inflation",
+        "Sahm Rule does not apply"
+      ],
+      "answer": 0,
+      "explanation": "Δ = 0.5pp. Sahm threshold = 0.50pp. → Triggered.",
+      "reference": "Sahm Rule"
+    },
+    {
+      "id": "ma-m-p160",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "12-month low 3-month UR = 3.6%. Current 3-month UR = 3.8%. Sahm Rule status?",
+      "choices": [
+        "Triggered (recession signal)",
+        "Not triggered",
+        "Cannot determine without inflation",
+        "Sahm Rule does not apply"
+      ],
+      "answer": 1,
+      "explanation": "Δ = 0.2pp. Sahm threshold = 0.50pp. → Not triggered.",
+      "reference": "Sahm Rule"
+    },
+    {
+      "id": "ma-m-p161",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "12-month low 3-month UR = 3.4%. Current 3-month UR = 3.7%. Sahm Rule status?",
+      "choices": [
+        "Triggered (recession signal)",
+        "Not triggered",
+        "Cannot determine without inflation",
+        "Sahm Rule does not apply"
+      ],
+      "answer": 1,
+      "explanation": "Δ = 0.3pp. Sahm threshold = 0.50pp. → Not triggered.",
+      "reference": "Sahm Rule"
+    },
+    {
+      "id": "ma-m-p162",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "12-month low 3-month UR = 3.4%. Current 3-month UR = 3.7%. Sahm Rule status?",
+      "choices": [
+        "Triggered (recession signal)",
+        "Not triggered",
+        "Cannot determine without inflation",
+        "Sahm Rule does not apply"
+      ],
+      "answer": 1,
+      "explanation": "Δ = 0.3pp. Sahm threshold = 0.50pp. → Not triggered.",
+      "reference": "Sahm Rule"
+    },
+    {
+      "id": "ma-m-p163",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "12-month low 3-month UR = 3.4%. Current 3-month UR = 3.8%. Sahm Rule status?",
+      "choices": [
+        "Triggered (recession signal)",
+        "Not triggered",
+        "Cannot determine without inflation",
+        "Sahm Rule does not apply"
+      ],
+      "answer": 1,
+      "explanation": "Δ = 0.4pp. Sahm threshold = 0.50pp. → Not triggered.",
+      "reference": "Sahm Rule"
+    },
+    {
+      "id": "ma-m-p164",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "12-month low 3-month UR = 3.6%. Current 3-month UR = 3.8%. Sahm Rule status?",
+      "choices": [
+        "Triggered (recession signal)",
+        "Not triggered",
+        "Cannot determine without inflation",
+        "Sahm Rule does not apply"
+      ],
+      "answer": 1,
+      "explanation": "Δ = 0.2pp. Sahm threshold = 0.50pp. → Not triggered.",
+      "reference": "Sahm Rule"
+    },
+    {
+      "id": "ma-m-p165",
+      "difficulty": "easy",
+      "type": "mc",
+      "prompt": "ISM Manufacturing PMI = 48. What does this signal?",
+      "choices": [
+        "Expansion",
+        "Contraction",
+        "Neutral / threshold",
+        "Cannot determine"
+      ],
+      "answer": 1,
+      "explanation": "PMI 48: above 50 = expansion, below 50 = contraction, exactly 50 = threshold. → Contraction.",
+      "reference": "ISM PMI"
+    },
+    {
+      "id": "ma-m-p166",
+      "difficulty": "easy",
+      "type": "mc",
+      "prompt": "ISM Manufacturing PMI = 48. What does this signal?",
+      "choices": [
+        "Expansion",
+        "Contraction",
+        "Neutral / threshold",
+        "Cannot determine"
+      ],
+      "answer": 1,
+      "explanation": "PMI 48: above 50 = expansion, below 50 = contraction, exactly 50 = threshold. → Contraction.",
+      "reference": "ISM PMI"
+    },
+    {
+      "id": "ma-m-p167",
+      "difficulty": "easy",
+      "type": "mc",
+      "prompt": "ISM Manufacturing PMI = 53. What does this signal?",
+      "choices": [
+        "Expansion",
+        "Contraction",
+        "Neutral / threshold",
+        "Cannot determine"
+      ],
+      "answer": 0,
+      "explanation": "PMI 53: above 50 = expansion, below 50 = contraction, exactly 50 = threshold. → Expansion.",
+      "reference": "ISM PMI"
+    },
+    {
+      "id": "ma-m-p168",
+      "difficulty": "easy",
+      "type": "mc",
+      "prompt": "ISM Manufacturing PMI = 46. What does this signal?",
+      "choices": [
+        "Expansion",
+        "Contraction",
+        "Neutral / threshold",
+        "Cannot determine"
+      ],
+      "answer": 1,
+      "explanation": "PMI 46: above 50 = expansion, below 50 = contraction, exactly 50 = threshold. → Contraction.",
+      "reference": "ISM PMI"
+    },
+    {
+      "id": "ma-m-p169",
+      "difficulty": "easy",
+      "type": "mc",
+      "prompt": "ISM Manufacturing PMI = 46. What does this signal?",
+      "choices": [
+        "Expansion",
+        "Contraction",
+        "Neutral / threshold",
+        "Cannot determine"
+      ],
+      "answer": 1,
+      "explanation": "PMI 46: above 50 = expansion, below 50 = contraction, exactly 50 = threshold. → Contraction.",
+      "reference": "ISM PMI"
+    },
+    {
+      "id": "ma-m-p170",
+      "difficulty": "easy",
+      "type": "mc",
+      "prompt": "ISM Manufacturing PMI = 51. What does this signal?",
+      "choices": [
+        "Expansion",
+        "Contraction",
+        "Neutral / threshold",
+        "Cannot determine"
+      ],
+      "answer": 0,
+      "explanation": "PMI 51: above 50 = expansion, below 50 = contraction, exactly 50 = threshold. → Expansion.",
+      "reference": "ISM PMI"
+    },
+    {
+      "id": "ma-m-p171",
+      "difficulty": "easy",
+      "type": "mc",
+      "prompt": "ISM Manufacturing PMI = 46. What does this signal?",
+      "choices": [
+        "Expansion",
+        "Contraction",
+        "Neutral / threshold",
+        "Cannot determine"
+      ],
+      "answer": 1,
+      "explanation": "PMI 46: above 50 = expansion, below 50 = contraction, exactly 50 = threshold. → Contraction.",
+      "reference": "ISM PMI"
+    },
+    {
+      "id": "ma-m-p172",
+      "difficulty": "easy",
+      "type": "mc",
+      "prompt": "ISM Manufacturing PMI = 50. What does this signal?",
+      "choices": [
+        "Expansion",
+        "Contraction",
+        "Neutral / threshold",
+        "Cannot determine"
+      ],
+      "answer": 2,
+      "explanation": "PMI 50: above 50 = expansion, below 50 = contraction, exactly 50 = threshold. → Neutral / threshold.",
+      "reference": "ISM PMI"
+    },
+    {
+      "id": "ma-m-p173",
+      "difficulty": "easy",
+      "type": "mc",
+      "prompt": "ISM Manufacturing PMI = 58. What does this signal?",
+      "choices": [
+        "Expansion",
+        "Contraction",
+        "Neutral / threshold",
+        "Cannot determine"
+      ],
+      "answer": 0,
+      "explanation": "PMI 58: above 50 = expansion, below 50 = contraction, exactly 50 = threshold. → Expansion.",
+      "reference": "ISM PMI"
+    },
+    {
+      "id": "ma-m-p174",
+      "difficulty": "easy",
+      "type": "mc",
+      "prompt": "ISM Manufacturing PMI = 48. What does this signal?",
+      "choices": [
+        "Expansion",
+        "Contraction",
+        "Neutral / threshold",
+        "Cannot determine"
+      ],
+      "answer": 1,
+      "explanation": "PMI 48: above 50 = expansion, below 50 = contraction, exactly 50 = threshold. → Contraction.",
+      "reference": "ISM PMI"
+    },
+    {
+      "id": "ma-m-p175",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Funding currency yield = 0.5%. Target currency yield = 13.0%. Annualized carry (% one decimal)?",
+      "answer": 12.5,
+      "tolerance": 0.05,
+      "explanation": "Carry = 13.0 − 0.5 = 12.5%.",
+      "reference": "FX carry trade",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p176",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Funding currency yield = 1.5%. Target currency yield = 8.0%. Annualized carry (% one decimal)?",
+      "answer": 6.5,
+      "tolerance": 0.05,
+      "explanation": "Carry = 8.0 − 1.5 = 6.5%.",
+      "reference": "FX carry trade",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p177",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Funding currency yield = 1.0%. Target currency yield = 11.0%. Annualized carry (% one decimal)?",
+      "answer": 10.0,
+      "tolerance": 0.05,
+      "explanation": "Carry = 11.0 − 1.0 = 10.0%.",
+      "reference": "FX carry trade",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p178",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Funding currency yield = 2.0%. Target currency yield = 11.0%. Annualized carry (% one decimal)?",
+      "answer": 9.0,
+      "tolerance": 0.05,
+      "explanation": "Carry = 11.0 − 2.0 = 9.0%.",
+      "reference": "FX carry trade",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p179",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Funding currency yield = 2.0%. Target currency yield = 7.0%. Annualized carry (% one decimal)?",
+      "answer": 5.0,
+      "tolerance": 0.05,
+      "explanation": "Carry = 7.0 − 2.0 = 5.0%.",
+      "reference": "FX carry trade",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p180",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Funding currency yield = 0.5%. Target currency yield = 9.0%. Annualized carry (% one decimal)?",
+      "answer": 8.5,
+      "tolerance": 0.05,
+      "explanation": "Carry = 9.0 − 0.5 = 8.5%.",
+      "reference": "FX carry trade",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p181",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Funding currency yield = 0.5%. Target currency yield = 13.0%. Annualized carry (% one decimal)?",
+      "answer": 12.5,
+      "tolerance": 0.05,
+      "explanation": "Carry = 13.0 − 0.5 = 12.5%.",
+      "reference": "FX carry trade",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p182",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Funding currency yield = 2.0%. Target currency yield = 8.0%. Annualized carry (% one decimal)?",
+      "answer": 6.0,
+      "tolerance": 0.05,
+      "explanation": "Carry = 8.0 − 2.0 = 6.0%.",
+      "reference": "FX carry trade",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p183",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Funding currency yield = 0.5%. Target currency yield = 11.0%. Annualized carry (% one decimal)?",
+      "answer": 10.5,
+      "tolerance": 0.05,
+      "explanation": "Carry = 11.0 − 0.5 = 10.5%.",
+      "reference": "FX carry trade",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p184",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Funding currency yield = 1.5%. Target currency yield = 7.0%. Annualized carry (% one decimal)?",
+      "answer": 5.5,
+      "tolerance": 0.05,
+      "explanation": "Carry = 7.0 − 1.5 = 5.5%.",
+      "reference": "FX carry trade",
+      "unit": "%"
+    },
+    {
+      "id": "ma-m-p185",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A zero-coupon bond has tenor 10 years. What is its Macaulay duration (years)?",
+      "answer": 10,
+      "tolerance": 0.01,
+      "explanation": "Zero-coupon bonds have only one cash flow at maturity → duration = tenor = 10 years.",
+      "reference": "Bond duration",
+      "unit": "y"
+    },
+    {
+      "id": "ma-m-p186",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A zero-coupon bond has tenor 5 years. What is its Macaulay duration (years)?",
+      "answer": 5,
+      "tolerance": 0.01,
+      "explanation": "Zero-coupon bonds have only one cash flow at maturity → duration = tenor = 5 years.",
+      "reference": "Bond duration",
+      "unit": "y"
+    },
+    {
+      "id": "ma-m-p187",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A zero-coupon bond has tenor 20 years. What is its Macaulay duration (years)?",
+      "answer": 20,
+      "tolerance": 0.01,
+      "explanation": "Zero-coupon bonds have only one cash flow at maturity → duration = tenor = 20 years.",
+      "reference": "Bond duration",
+      "unit": "y"
+    },
+    {
+      "id": "ma-m-p188",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A zero-coupon bond has tenor 3 years. What is its Macaulay duration (years)?",
+      "answer": 3,
+      "tolerance": 0.01,
+      "explanation": "Zero-coupon bonds have only one cash flow at maturity → duration = tenor = 3 years.",
+      "reference": "Bond duration",
+      "unit": "y"
+    },
+    {
+      "id": "ma-m-p189",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A zero-coupon bond has tenor 3 years. What is its Macaulay duration (years)?",
+      "answer": 3,
+      "tolerance": 0.01,
+      "explanation": "Zero-coupon bonds have only one cash flow at maturity → duration = tenor = 3 years.",
+      "reference": "Bond duration",
+      "unit": "y"
+    },
+    {
+      "id": "ma-m-p190",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A zero-coupon bond has tenor 15 years. What is its Macaulay duration (years)?",
+      "answer": 15,
+      "tolerance": 0.01,
+      "explanation": "Zero-coupon bonds have only one cash flow at maturity → duration = tenor = 15 years.",
+      "reference": "Bond duration",
+      "unit": "y"
+    },
+    {
+      "id": "ma-m-p191",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A zero-coupon bond has tenor 5 years. What is its Macaulay duration (years)?",
+      "answer": 5,
+      "tolerance": 0.01,
+      "explanation": "Zero-coupon bonds have only one cash flow at maturity → duration = tenor = 5 years.",
+      "reference": "Bond duration",
+      "unit": "y"
+    },
+    {
+      "id": "ma-m-p192",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A zero-coupon bond has tenor 20 years. What is its Macaulay duration (years)?",
+      "answer": 20,
+      "tolerance": 0.01,
+      "explanation": "Zero-coupon bonds have only one cash flow at maturity → duration = tenor = 20 years.",
+      "reference": "Bond duration",
+      "unit": "y"
+    },
+    {
+      "id": "ma-m-p193",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A zero-coupon bond has tenor 10 years. What is its Macaulay duration (years)?",
+      "answer": 10,
+      "tolerance": 0.01,
+      "explanation": "Zero-coupon bonds have only one cash flow at maturity → duration = tenor = 10 years.",
+      "reference": "Bond duration",
+      "unit": "y"
+    },
+    {
+      "id": "ma-m-p194",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A zero-coupon bond has tenor 7 years. What is its Macaulay duration (years)?",
+      "answer": 7,
+      "tolerance": 0.01,
+      "explanation": "Zero-coupon bonds have only one cash flow at maturity → duration = tenor = 7 years.",
+      "reference": "Bond duration",
+      "unit": "y"
     }
   ]
 }

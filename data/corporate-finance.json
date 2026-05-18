@@ -274,6 +274,1711 @@
       "unit": "m",
       "explanation": "Proceeds = 8 · $12 = $96m. Shares repurchased = 96 / 20 = 4.8m. Net new dilution = 8 − 4.8 = 3.2m. Diluted shares = 100 + 3.2 = 103.2m.",
       "reference": "Rosenbaum & Pearl, Ch. 1 — Treasury Stock Method"
+    },
+    {
+      "id": "cf-021",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Which is NOT typically considered part of a company's capital structure for WACC?",
+      "choices": [
+        "Common equity",
+        "Long-term debt",
+        "Preferred stock",
+        "Accounts payable"
+      ],
+      "answer": 3,
+      "explanation": "Operating liabilities like AP are part of working capital, not the firm's capital structure. Capital sources = debt, equity, preferred.",
+      "reference": "Rosenbaum & Pearl, Ch. 1–3"
+    },
+    {
+      "id": "cf-022",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "If a firm raises capital but cannot beat its cost of capital, value creation is:",
+      "choices": [
+        "Always positive",
+        "Always negative",
+        "Zero or negative",
+        "Independent of returns earned"
+      ],
+      "answer": 2,
+      "explanation": "Value is created only when returns on invested capital exceed WACC; otherwise capital is destroyed.",
+      "reference": "Rosenbaum & Pearl, Ch. 1–3"
+    },
+    {
+      "id": "cf-023",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Which is the most appropriate measure of operating profitability for cross-sector comparisons in capital-intensive industries?",
+      "choices": [
+        "Net Income",
+        "Gross Profit",
+        "EBITDA",
+        "EBIT after non-recurring items"
+      ],
+      "answer": 2,
+      "explanation": "EBITDA normalizes for D&A and capital-structure differences.",
+      "reference": "Rosenbaum & Pearl, Ch. 1–3"
+    },
+    {
+      "id": "cf-024",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Which one will INCREASE Free Cash Flow to the Firm, all else equal?",
+      "choices": [
+        "A rise in CapEx",
+        "A rise in working capital",
+        "A rise in non-cash D&A (tax shield)",
+        "A rise in interest expense"
+      ],
+      "answer": 2,
+      "explanation": "Higher D&A creates a tax shield that increases after-tax FCFF. Interest expense doesn't affect FCFF (it does affect FCFE).",
+      "reference": "Rosenbaum & Pearl, Ch. 1–3"
+    },
+    {
+      "id": "cf-025",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Which best describes the trade-off theory of capital structure?",
+      "choices": [
+        "More debt always lowers WACC indefinitely",
+        "Tax shield benefits of debt vs. financial-distress costs determine optimal leverage",
+        "Capital structure is irrelevant in all worlds",
+        "Equity is always cheaper than debt"
+      ],
+      "answer": 1,
+      "explanation": "Trade-off theory: optimal leverage balances tax shield against expected distress/agency costs.",
+      "reference": "Rosenbaum & Pearl, Ch. 1–3"
+    },
+    {
+      "id": "cf-026",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "A levered firm's cost of equity, relative to its unlevered counterpart, is:",
+      "choices": [
+        "Higher because equity holders bear residual claim on a leveraged base",
+        "Lower because debt reduces risk",
+        "Identical",
+        "Unrelated to leverage"
+      ],
+      "answer": 0,
+      "explanation": "Leverage amplifies equity-holder risk; cost of equity rises with leverage (MM Prop II).",
+      "reference": "Rosenbaum & Pearl, Ch. 1–3"
+    },
+    {
+      "id": "cf-027",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Pecking-order theory predicts firms prefer to fund investment using:",
+      "choices": [
+        "External equity, then external debt, then internal cash",
+        "Internal cash, then debt, then equity (issued last due to adverse-selection costs)",
+        "Equity in all cases",
+        "Whichever is cheapest in a given quarter"
+      ],
+      "answer": 1,
+      "explanation": "Pecking order (Myers/Majluf): firms use retained earnings first, then debt, then equity, to avoid adverse-selection costs.",
+      "reference": "Rosenbaum & Pearl, Ch. 1–3"
+    },
+    {
+      "id": "cf-028",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Which line item is generally INCLUDED in Net Debt?",
+      "choices": [
+        "Customer deposits",
+        "Operating lease liabilities (post ASC 842/IFRS 16, often)",
+        "Inventory",
+        "Goodwill"
+      ],
+      "answer": 1,
+      "explanation": "Many practitioners include operating lease liabilities in net debt now that they're on-balance-sheet.",
+      "reference": "Rosenbaum & Pearl, Ch. 1–3"
+    },
+    {
+      "id": "cf-029",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Which item is typically a 'cash equivalent' on the balance sheet?",
+      "choices": [
+        "3-year corporate bond holding",
+        "Money-market funds with original maturity ≤ 90 days",
+        "Mortgage receivable",
+        "Customer prepayment"
+      ],
+      "answer": 1,
+      "explanation": "Cash equivalents are highly liquid investments with original maturity ≤ 90 days.",
+      "reference": "Rosenbaum & Pearl, Ch. 1–3"
+    },
+    {
+      "id": "cf-030",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "The 'sustainable growth rate' g* approximates:",
+      "choices": [
+        "ROE × retention ratio",
+        "Sales growth × dividend yield",
+        "WACC − inflation",
+        "Operating margin × asset turnover × leverage"
+      ],
+      "answer": 0,
+      "explanation": "g* = ROE · b, where b is the retention ratio (1 − dividend payout).",
+      "reference": "Rosenbaum & Pearl, Ch. 1–3"
+    },
+    {
+      "id": "cf-031",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Operating leverage measures sensitivity of:",
+      "choices": [
+        "EBIT to changes in revenue, driven by fixed-cost intensity",
+        "EPS to changes in interest rates",
+        "FCF to working capital",
+        "Net income to taxes"
+      ],
+      "answer": 0,
+      "explanation": "DOL = %ΔEBIT / %ΔRevenue. Higher fixed costs → higher DOL.",
+      "reference": "Rosenbaum & Pearl, Ch. 1–3"
+    },
+    {
+      "id": "cf-032",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Combined (total) leverage equals:",
+      "choices": [
+        "DOL + DFL",
+        "DOL × DFL",
+        "DFL / DOL",
+        "DOL − DFL"
+      ],
+      "answer": 1,
+      "explanation": "DTL = DOL · DFL = (%ΔEPS / %ΔRevenue).",
+      "reference": "Rosenbaum & Pearl, Ch. 1–3"
+    },
+    {
+      "id": "cf-033",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "EBITDA−CapEx is sometimes used as a proxy for:",
+      "choices": [
+        "Free Cash Flow before working capital, taxes, and interest",
+        "Operating Cash Flow",
+        "Net Income",
+        "Owners' Earnings"
+      ],
+      "answer": 0,
+      "explanation": "EBITDA−CapEx approximates the cash a business produces from operations before WC and financing.",
+      "reference": "Rosenbaum & Pearl, Ch. 1–3"
+    },
+    {
+      "id": "cf-034",
+      "difficulty": "medium",
+      "type": "mc",
+      "prompt": "Which is a non-operating item typically excluded from operating NWC?",
+      "choices": [
+        "Accrued payroll",
+        "Inventory",
+        "Short-term debt (and current portion of LT debt)",
+        "Accounts payable"
+      ],
+      "answer": 2,
+      "explanation": "Short-term debt is part of financing/net debt, not operating NWC.",
+      "reference": "Rosenbaum & Pearl, Ch. 1–3"
+    },
+    {
+      "id": "cf-035",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "Pre-tax cost of debt is typically estimated using:",
+      "choices": [
+        "Coupon rate on the most recent bond issue",
+        "Yield-to-maturity on outstanding bonds, or a synthetic rating spread + risk-free rate",
+        "Net interest expense / total assets",
+        "Effective tax rate × debt"
+      ],
+      "answer": 1,
+      "explanation": "Cost of debt should reflect current market yields, not historical coupons. Use YTMs or synthetic spread methods.",
+      "reference": "Rosenbaum & Pearl, Ch. 1–3"
+    },
+    {
+      "id": "cf-036",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "Which is the standard market risk premium (ERP) construct?",
+      "choices": [
+        "Expected return on the market minus risk-free rate (forward-looking, often 5–6% in US)",
+        "Historical CPI",
+        "Treasury bill yield",
+        "Levered beta times unlevered beta"
+      ],
+      "answer": 0,
+      "explanation": "ERP = E(Rm) − Rf. Practitioners use historical realized premia or implied (DCF-derived) premia.",
+      "reference": "Rosenbaum & Pearl, Ch. 1–3"
+    },
+    {
+      "id": "cf-037",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "Why might bankers add a 'size premium' to small-cap cost of equity?",
+      "choices": [
+        "IRS requirement",
+        "To capture documented historical excess returns of small caps (Banz/Fama-French)",
+        "To reduce DCF complexity",
+        "Always required by GAAP"
+      ],
+      "answer": 1,
+      "explanation": "Many practitioners add a size premium (Ibbotson/Duff & Phelps tables) for smaller targets.",
+      "reference": "Rosenbaum & Pearl, Ch. 1–3"
+    },
+    {
+      "id": "cf-038",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "Levered FCF (FCFE) is typically discounted at:",
+      "choices": [
+        "WACC",
+        "Pre-tax cost of debt",
+        "Cost of equity",
+        "Risk-free rate"
+      ],
+      "answer": 2,
+      "explanation": "FCFE goes to equity holders; discount at cost of equity to derive equity value directly.",
+      "reference": "Rosenbaum & Pearl, Ch. 1–3"
+    },
+    {
+      "id": "cf-039",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "Which is true of dividend policy under Modigliani-Miller (no taxes/frictions)?",
+      "choices": [
+        "Dividend policy is irrelevant to firm value",
+        "Higher dividends always lower firm value",
+        "Dividends fully determine firm value",
+        "Only payout ratio matters"
+      ],
+      "answer": 0,
+      "explanation": "MM: in perfect markets, dividends and retained earnings are perfect substitutes; investors can replicate any payout.",
+      "reference": "Rosenbaum & Pearl, Ch. 1–3"
+    },
+    {
+      "id": "cf-040",
+      "difficulty": "hard",
+      "type": "mc",
+      "prompt": "Negative goodwill (bargain purchase) is:",
+      "choices": [
+        "Recognized as a deferred liability",
+        "Recognized immediately in earnings on the acquisition date",
+        "Amortized over 10 years",
+        "Capitalized into intangibles"
+      ],
+      "answer": 1,
+      "explanation": "Under ASC 805, negative goodwill (bargain purchase) is recognized as a gain in earnings on the acquisition date.",
+      "reference": "Rosenbaum & Pearl, Ch. 1–3"
+    },
+    {
+      "id": "cf-p100",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A firm has equity at 50% of capital with cost of equity 9%, and debt at 50% with pre-tax cost 5%. Tax rate 25%. What is WACC (% to one decimal)?",
+      "answer": 6.4,
+      "tolerance": 0.1,
+      "explanation": "WACC = 0.50·9% + 0.50·5%·(1−0.25) = 4.50% + 1.88% = 6.4%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p101",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A firm has equity at 30% of capital with cost of equity 8%, and debt at 70% with pre-tax cost 8%. Tax rate 25%. What is WACC (% to one decimal)?",
+      "answer": 6.6,
+      "tolerance": 0.1,
+      "explanation": "WACC = 0.30·8% + 0.70·8%·(1−0.25) = 2.40% + 4.20% = 6.6%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p102",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A firm has equity at 60% of capital with cost of equity 9%, and debt at 40% with pre-tax cost 4%. Tax rate 25%. What is WACC (% to one decimal)?",
+      "answer": 6.6,
+      "tolerance": 0.1,
+      "explanation": "WACC = 0.60·9% + 0.40·4%·(1−0.25) = 5.40% + 1.20% = 6.6%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p103",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A firm has equity at 30% of capital with cost of equity 12%, and debt at 70% with pre-tax cost 5%. Tax rate 20%. What is WACC (% to one decimal)?",
+      "answer": 6.4,
+      "tolerance": 0.1,
+      "explanation": "WACC = 0.30·12% + 0.70·5%·(1−0.20) = 3.60% + 2.80% = 6.4%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p104",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A firm has equity at 50% of capital with cost of equity 8%, and debt at 50% with pre-tax cost 8%. Tax rate 28%. What is WACC (% to one decimal)?",
+      "answer": 6.9,
+      "tolerance": 0.1,
+      "explanation": "WACC = 0.50·8% + 0.50·8%·(1−0.28) = 4.00% + 2.88% = 6.9%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p105",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A firm has equity at 60% of capital with cost of equity 13%, and debt at 40% with pre-tax cost 5%. Tax rate 21%. What is WACC (% to one decimal)?",
+      "answer": 9.4,
+      "tolerance": 0.1,
+      "explanation": "WACC = 0.60·13% + 0.40·5%·(1−0.21) = 7.80% + 1.58% = 9.4%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p106",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A firm has equity at 70% of capital with cost of equity 10%, and debt at 30% with pre-tax cost 8%. Tax rate 28%. What is WACC (% to one decimal)?",
+      "answer": 8.7,
+      "tolerance": 0.1,
+      "explanation": "WACC = 0.70·10% + 0.30·8%·(1−0.28) = 7.00% + 1.73% = 8.7%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p107",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A firm has equity at 70% of capital with cost of equity 11%, and debt at 30% with pre-tax cost 7%. Tax rate 25%. What is WACC (% to one decimal)?",
+      "answer": 9.3,
+      "tolerance": 0.1,
+      "explanation": "WACC = 0.70·11% + 0.30·7%·(1−0.25) = 7.70% + 1.57% = 9.3%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p108",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A firm has equity at 30% of capital with cost of equity 11%, and debt at 70% with pre-tax cost 8%. Tax rate 20%. What is WACC (% to one decimal)?",
+      "answer": 7.8,
+      "tolerance": 0.1,
+      "explanation": "WACC = 0.30·11% + 0.70·8%·(1−0.20) = 3.30% + 4.48% = 7.8%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p109",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A firm has equity at 30% of capital with cost of equity 12%, and debt at 70% with pre-tax cost 6%. Tax rate 25%. What is WACC (% to one decimal)?",
+      "answer": 6.8,
+      "tolerance": 0.1,
+      "explanation": "WACC = 0.30·12% + 0.70·6%·(1−0.25) = 3.60% + 3.15% = 6.8%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p110",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A firm has equity at 60% of capital with cost of equity 8%, and debt at 40% with pre-tax cost 7%. Tax rate 20%. What is WACC (% to one decimal)?",
+      "answer": 7.0,
+      "tolerance": 0.1,
+      "explanation": "WACC = 0.60·8% + 0.40·7%·(1−0.20) = 4.80% + 2.24% = 7.0%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p111",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A firm has equity at 40% of capital with cost of equity 12%, and debt at 60% with pre-tax cost 5%. Tax rate 25%. What is WACC (% to one decimal)?",
+      "answer": 7.1,
+      "tolerance": 0.1,
+      "explanation": "WACC = 0.40·12% + 0.60·5%·(1−0.25) = 4.80% + 2.25% = 7.1%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p112",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A firm has equity at 60% of capital with cost of equity 11%, and debt at 40% with pre-tax cost 4%. Tax rate 20%. What is WACC (% to one decimal)?",
+      "answer": 7.9,
+      "tolerance": 0.1,
+      "explanation": "WACC = 0.60·11% + 0.40·4%·(1−0.20) = 6.60% + 1.28% = 7.9%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p113",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A firm has equity at 30% of capital with cost of equity 9%, and debt at 70% with pre-tax cost 8%. Tax rate 21%. What is WACC (% to one decimal)?",
+      "answer": 7.1,
+      "tolerance": 0.1,
+      "explanation": "WACC = 0.30·9% + 0.70·8%·(1−0.21) = 2.70% + 4.42% = 7.1%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p114",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A firm has equity at 70% of capital with cost of equity 10%, and debt at 30% with pre-tax cost 4%. Tax rate 21%. What is WACC (% to one decimal)?",
+      "answer": 7.9,
+      "tolerance": 0.1,
+      "explanation": "WACC = 0.70·10% + 0.30·4%·(1−0.21) = 7.00% + 0.95% = 7.9%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p115",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A firm has equity at 40% of capital with cost of equity 12%, and debt at 60% with pre-tax cost 6%. Tax rate 21%. What is WACC (% to one decimal)?",
+      "answer": 7.6,
+      "tolerance": 0.1,
+      "explanation": "WACC = 0.40·12% + 0.60·6%·(1−0.21) = 4.80% + 2.84% = 7.6%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p116",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A firm has equity at 40% of capital with cost of equity 12%, and debt at 60% with pre-tax cost 5%. Tax rate 21%. What is WACC (% to one decimal)?",
+      "answer": 7.2,
+      "tolerance": 0.1,
+      "explanation": "WACC = 0.40·12% + 0.60·5%·(1−0.21) = 4.80% + 2.37% = 7.2%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p117",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A firm has equity at 30% of capital with cost of equity 9%, and debt at 70% with pre-tax cost 6%. Tax rate 28%. What is WACC (% to one decimal)?",
+      "answer": 5.7,
+      "tolerance": 0.1,
+      "explanation": "WACC = 0.30·9% + 0.70·6%·(1−0.28) = 2.70% + 3.02% = 5.7%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p118",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A firm has equity at 60% of capital with cost of equity 8%, and debt at 40% with pre-tax cost 4%. Tax rate 20%. What is WACC (% to one decimal)?",
+      "answer": 6.1,
+      "tolerance": 0.1,
+      "explanation": "WACC = 0.60·8% + 0.40·4%·(1−0.20) = 4.80% + 1.28% = 6.1%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p119",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A firm has equity at 40% of capital with cost of equity 12%, and debt at 60% with pre-tax cost 8%. Tax rate 21%. What is WACC (% to one decimal)?",
+      "answer": 8.6,
+      "tolerance": 0.1,
+      "explanation": "WACC = 0.40·12% + 0.60·8%·(1−0.21) = 4.80% + 3.79% = 8.6%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p120",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A peer has levered beta 1.12, D/E = 1.0, tax rate 20%. What is its unlevered beta (two decimals)?",
+      "answer": 0.62,
+      "tolerance": 0.03,
+      "explanation": "βU = 1.12 / [1 + (1 − 0.20) · 1.0] = 1.12 / 1.8000 ≈ 0.62.",
+      "reference": "Rosenbaum & Pearl, Ch. 3 — Hamada"
+    },
+    {
+      "id": "cf-p121",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A peer has levered beta 0.98, D/E = 1.0, tax rate 25%. What is its unlevered beta (two decimals)?",
+      "answer": 0.56,
+      "tolerance": 0.03,
+      "explanation": "βU = 0.98 / [1 + (1 − 0.25) · 1.0] = 0.98 / 1.7500 ≈ 0.56.",
+      "reference": "Rosenbaum & Pearl, Ch. 3 — Hamada"
+    },
+    {
+      "id": "cf-p122",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A peer has levered beta 1.31, D/E = 1.0, tax rate 25%. What is its unlevered beta (two decimals)?",
+      "answer": 0.75,
+      "tolerance": 0.03,
+      "explanation": "βU = 1.31 / [1 + (1 − 0.25) · 1.0] = 1.31 / 1.7500 ≈ 0.75.",
+      "reference": "Rosenbaum & Pearl, Ch. 3 — Hamada"
+    },
+    {
+      "id": "cf-p123",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A peer has levered beta 1.41, D/E = 0.3, tax rate 25%. What is its unlevered beta (two decimals)?",
+      "answer": 1.15,
+      "tolerance": 0.03,
+      "explanation": "βU = 1.41 / [1 + (1 − 0.25) · 0.3] = 1.41 / 1.2250 ≈ 1.15.",
+      "reference": "Rosenbaum & Pearl, Ch. 3 — Hamada"
+    },
+    {
+      "id": "cf-p124",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A peer has levered beta 1.11, D/E = 0.6, tax rate 25%. What is its unlevered beta (two decimals)?",
+      "answer": 0.77,
+      "tolerance": 0.03,
+      "explanation": "βU = 1.11 / [1 + (1 − 0.25) · 0.6] = 1.11 / 1.4500 ≈ 0.77.",
+      "reference": "Rosenbaum & Pearl, Ch. 3 — Hamada"
+    },
+    {
+      "id": "cf-p125",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A peer has levered beta 0.87, D/E = 0.4, tax rate 20%. What is its unlevered beta (two decimals)?",
+      "answer": 0.66,
+      "tolerance": 0.03,
+      "explanation": "βU = 0.87 / [1 + (1 − 0.20) · 0.4] = 0.87 / 1.3200 ≈ 0.66.",
+      "reference": "Rosenbaum & Pearl, Ch. 3 — Hamada"
+    },
+    {
+      "id": "cf-p126",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A peer has levered beta 1.08, D/E = 0.3, tax rate 25%. What is its unlevered beta (two decimals)?",
+      "answer": 0.88,
+      "tolerance": 0.03,
+      "explanation": "βU = 1.08 / [1 + (1 − 0.25) · 0.3] = 1.08 / 1.2250 ≈ 0.88.",
+      "reference": "Rosenbaum & Pearl, Ch. 3 — Hamada"
+    },
+    {
+      "id": "cf-p127",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A peer has levered beta 1.3, D/E = 1.0, tax rate 25%. What is its unlevered beta (two decimals)?",
+      "answer": 0.74,
+      "tolerance": 0.03,
+      "explanation": "βU = 1.3 / [1 + (1 − 0.25) · 1.0] = 1.3 / 1.7500 ≈ 0.74.",
+      "reference": "Rosenbaum & Pearl, Ch. 3 — Hamada"
+    },
+    {
+      "id": "cf-p128",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A peer has levered beta 1.29, D/E = 0.5, tax rate 28%. What is its unlevered beta (two decimals)?",
+      "answer": 0.95,
+      "tolerance": 0.03,
+      "explanation": "βU = 1.29 / [1 + (1 − 0.28) · 0.5] = 1.29 / 1.3600 ≈ 0.95.",
+      "reference": "Rosenbaum & Pearl, Ch. 3 — Hamada"
+    },
+    {
+      "id": "cf-p129",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A peer has levered beta 1.57, D/E = 0.5, tax rate 28%. What is its unlevered beta (two decimals)?",
+      "answer": 1.15,
+      "tolerance": 0.03,
+      "explanation": "βU = 1.57 / [1 + (1 − 0.28) · 0.5] = 1.57 / 1.3600 ≈ 1.15.",
+      "reference": "Rosenbaum & Pearl, Ch. 3 — Hamada"
+    },
+    {
+      "id": "cf-p130",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A peer has levered beta 1.27, D/E = 0.4, tax rate 28%. What is its unlevered beta (two decimals)?",
+      "answer": 0.99,
+      "tolerance": 0.03,
+      "explanation": "βU = 1.27 / [1 + (1 − 0.28) · 0.4] = 1.27 / 1.2880 ≈ 0.99.",
+      "reference": "Rosenbaum & Pearl, Ch. 3 — Hamada"
+    },
+    {
+      "id": "cf-p131",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A peer has levered beta 1.46, D/E = 0.4, tax rate 20%. What is its unlevered beta (two decimals)?",
+      "answer": 1.11,
+      "tolerance": 0.03,
+      "explanation": "βU = 1.46 / [1 + (1 − 0.20) · 0.4] = 1.46 / 1.3200 ≈ 1.11.",
+      "reference": "Rosenbaum & Pearl, Ch. 3 — Hamada"
+    },
+    {
+      "id": "cf-p132",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A peer has levered beta 1.1, D/E = 1.0, tax rate 20%. What is its unlevered beta (two decimals)?",
+      "answer": 0.61,
+      "tolerance": 0.03,
+      "explanation": "βU = 1.1 / [1 + (1 − 0.20) · 1.0] = 1.1 / 1.8000 ≈ 0.61.",
+      "reference": "Rosenbaum & Pearl, Ch. 3 — Hamada"
+    },
+    {
+      "id": "cf-p133",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A peer has levered beta 0.81, D/E = 0.6, tax rate 25%. What is its unlevered beta (two decimals)?",
+      "answer": 0.56,
+      "tolerance": 0.03,
+      "explanation": "βU = 0.81 / [1 + (1 − 0.25) · 0.6] = 0.81 / 1.4500 ≈ 0.56.",
+      "reference": "Rosenbaum & Pearl, Ch. 3 — Hamada"
+    },
+    {
+      "id": "cf-p134",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "A peer has levered beta 1.6, D/E = 1.0, tax rate 20%. What is its unlevered beta (two decimals)?",
+      "answer": 0.89,
+      "tolerance": 0.03,
+      "explanation": "βU = 1.6 / [1 + (1 − 0.20) · 1.0] = 1.6 / 1.8000 ≈ 0.89.",
+      "reference": "Rosenbaum & Pearl, Ch. 3 — Hamada"
+    },
+    {
+      "id": "cf-p135",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Average peer unlevered beta is 1.25. Target capital structure has D/E = 0.8, tax rate 28%. Re-lever beta for the target (two decimals).",
+      "answer": 1.97,
+      "tolerance": 0.03,
+      "explanation": "βL = 1.25 · [1 + (1 − 0.28) · 0.8] = 1.25 · 1.5760 ≈ 1.97.",
+      "reference": "Rosenbaum & Pearl, Ch. 3"
+    },
+    {
+      "id": "cf-p136",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Average peer unlevered beta is 1.06. Target capital structure has D/E = 0.5, tax rate 25%. Re-lever beta for the target (two decimals).",
+      "answer": 1.46,
+      "tolerance": 0.03,
+      "explanation": "βL = 1.06 · [1 + (1 − 0.25) · 0.5] = 1.06 · 1.3750 ≈ 1.46.",
+      "reference": "Rosenbaum & Pearl, Ch. 3"
+    },
+    {
+      "id": "cf-p137",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Average peer unlevered beta is 0.7. Target capital structure has D/E = 0.4, tax rate 20%. Re-lever beta for the target (two decimals).",
+      "answer": 0.92,
+      "tolerance": 0.03,
+      "explanation": "βL = 0.7 · [1 + (1 − 0.20) · 0.4] = 0.7 · 1.3200 ≈ 0.92.",
+      "reference": "Rosenbaum & Pearl, Ch. 3"
+    },
+    {
+      "id": "cf-p138",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Average peer unlevered beta is 0.89. Target capital structure has D/E = 0.8, tax rate 28%. Re-lever beta for the target (two decimals).",
+      "answer": 1.4,
+      "tolerance": 0.03,
+      "explanation": "βL = 0.89 · [1 + (1 − 0.28) · 0.8] = 0.89 · 1.5760 ≈ 1.4.",
+      "reference": "Rosenbaum & Pearl, Ch. 3"
+    },
+    {
+      "id": "cf-p139",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Average peer unlevered beta is 1.03. Target capital structure has D/E = 0.8, tax rate 28%. Re-lever beta for the target (two decimals).",
+      "answer": 1.62,
+      "tolerance": 0.03,
+      "explanation": "βL = 1.03 · [1 + (1 − 0.28) · 0.8] = 1.03 · 1.5760 ≈ 1.62.",
+      "reference": "Rosenbaum & Pearl, Ch. 3"
+    },
+    {
+      "id": "cf-p140",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Average peer unlevered beta is 1.3. Target capital structure has D/E = 1.0, tax rate 25%. Re-lever beta for the target (two decimals).",
+      "answer": 2.27,
+      "tolerance": 0.03,
+      "explanation": "βL = 1.3 · [1 + (1 − 0.25) · 1.0] = 1.3 · 1.7500 ≈ 2.27.",
+      "reference": "Rosenbaum & Pearl, Ch. 3"
+    },
+    {
+      "id": "cf-p141",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Average peer unlevered beta is 1.29. Target capital structure has D/E = 0.5, tax rate 28%. Re-lever beta for the target (two decimals).",
+      "answer": 1.75,
+      "tolerance": 0.03,
+      "explanation": "βL = 1.29 · [1 + (1 − 0.28) · 0.5] = 1.29 · 1.3600 ≈ 1.75.",
+      "reference": "Rosenbaum & Pearl, Ch. 3"
+    },
+    {
+      "id": "cf-p142",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Average peer unlevered beta is 0.71. Target capital structure has D/E = 0.6, tax rate 25%. Re-lever beta for the target (two decimals).",
+      "answer": 1.03,
+      "tolerance": 0.03,
+      "explanation": "βL = 0.71 · [1 + (1 − 0.25) · 0.6] = 0.71 · 1.4500 ≈ 1.03.",
+      "reference": "Rosenbaum & Pearl, Ch. 3"
+    },
+    {
+      "id": "cf-p143",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Average peer unlevered beta is 0.73. Target capital structure has D/E = 0.5, tax rate 25%. Re-lever beta for the target (two decimals).",
+      "answer": 1.0,
+      "tolerance": 0.03,
+      "explanation": "βL = 0.73 · [1 + (1 − 0.25) · 0.5] = 0.73 · 1.3750 ≈ 1.0.",
+      "reference": "Rosenbaum & Pearl, Ch. 3"
+    },
+    {
+      "id": "cf-p144",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Average peer unlevered beta is 0.81. Target capital structure has D/E = 0.25, tax rate 25%. Re-lever beta for the target (two decimals).",
+      "answer": 0.96,
+      "tolerance": 0.03,
+      "explanation": "βL = 0.81 · [1 + (1 − 0.25) · 0.25] = 0.81 · 1.1875 ≈ 0.96.",
+      "reference": "Rosenbaum & Pearl, Ch. 3"
+    },
+    {
+      "id": "cf-p145",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "CAPM cost of equity: Rf = 4.25%, β = 0.82, ERP = 5.5%. Compute cost of equity (% to one decimal).",
+      "answer": 8.8,
+      "tolerance": 0.1,
+      "explanation": "Re = Rf + β·ERP = 4.25 + 0.82·5.5 = 8.8%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p146",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "CAPM cost of equity: Rf = 4.25%, β = 0.78, ERP = 5.5%. Compute cost of equity (% to one decimal).",
+      "answer": 8.5,
+      "tolerance": 0.1,
+      "explanation": "Re = Rf + β·ERP = 4.25 + 0.78·5.5 = 8.5%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p147",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "CAPM cost of equity: Rf = 3.5%, β = 1.34, ERP = 5.0%. Compute cost of equity (% to one decimal).",
+      "answer": 10.2,
+      "tolerance": 0.1,
+      "explanation": "Re = Rf + β·ERP = 3.5 + 1.34·5.0 = 10.2%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p148",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "CAPM cost of equity: Rf = 4.25%, β = 0.96, ERP = 5.0%. Compute cost of equity (% to one decimal).",
+      "answer": 9.1,
+      "tolerance": 0.1,
+      "explanation": "Re = Rf + β·ERP = 4.25 + 0.96·5.0 = 9.1%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p149",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "CAPM cost of equity: Rf = 4.0%, β = 1.19, ERP = 5.0%. Compute cost of equity (% to one decimal).",
+      "answer": 9.9,
+      "tolerance": 0.1,
+      "explanation": "Re = Rf + β·ERP = 4.0 + 1.19·5.0 = 9.9%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p150",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "CAPM cost of equity: Rf = 4.25%, β = 1.44, ERP = 5.5%. Compute cost of equity (% to one decimal).",
+      "answer": 12.2,
+      "tolerance": 0.1,
+      "explanation": "Re = Rf + β·ERP = 4.25 + 1.44·5.5 = 12.2%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p151",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "CAPM cost of equity: Rf = 3.5%, β = 1.04, ERP = 5.0%. Compute cost of equity (% to one decimal).",
+      "answer": 8.7,
+      "tolerance": 0.1,
+      "explanation": "Re = Rf + β·ERP = 3.5 + 1.04·5.0 = 8.7%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p152",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "CAPM cost of equity: Rf = 4.5%, β = 0.77, ERP = 5.0%. Compute cost of equity (% to one decimal).",
+      "answer": 8.3,
+      "tolerance": 0.1,
+      "explanation": "Re = Rf + β·ERP = 4.5 + 0.77·5.0 = 8.3%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p153",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "CAPM cost of equity: Rf = 3.5%, β = 1.53, ERP = 5.5%. Compute cost of equity (% to one decimal).",
+      "answer": 11.9,
+      "tolerance": 0.1,
+      "explanation": "Re = Rf + β·ERP = 3.5 + 1.53·5.5 = 11.9%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p154",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "CAPM cost of equity: Rf = 4.25%, β = 1.43, ERP = 5.5%. Compute cost of equity (% to one decimal).",
+      "answer": 12.1,
+      "tolerance": 0.1,
+      "explanation": "Re = Rf + β·ERP = 4.25 + 1.43·5.5 = 12.1%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p155",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "CAPM cost of equity: Rf = 4.5%, β = 1.4, ERP = 5.0%. Compute cost of equity (% to one decimal).",
+      "answer": 11.5,
+      "tolerance": 0.1,
+      "explanation": "Re = Rf + β·ERP = 4.5 + 1.4·5.0 = 11.5%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p156",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "CAPM cost of equity: Rf = 4.0%, β = 0.95, ERP = 5.5%. Compute cost of equity (% to one decimal).",
+      "answer": 9.2,
+      "tolerance": 0.1,
+      "explanation": "Re = Rf + β·ERP = 4.0 + 0.95·5.5 = 9.2%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p157",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "CAPM cost of equity: Rf = 4.0%, β = 1.6, ERP = 6.0%. Compute cost of equity (% to one decimal).",
+      "answer": 13.6,
+      "tolerance": 0.1,
+      "explanation": "Re = Rf + β·ERP = 4.0 + 1.6·6.0 = 13.6%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p158",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "CAPM cost of equity: Rf = 4.25%, β = 0.82, ERP = 5.0%. Compute cost of equity (% to one decimal).",
+      "answer": 8.3,
+      "tolerance": 0.1,
+      "explanation": "Re = Rf + β·ERP = 4.25 + 0.82·5.0 = 8.3%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p159",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "CAPM cost of equity: Rf = 4.0%, β = 1.27, ERP = 6.0%. Compute cost of equity (% to one decimal).",
+      "answer": 11.6,
+      "tolerance": 0.1,
+      "explanation": "Re = Rf + β·ERP = 4.0 + 1.27·6.0 = 11.6%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p160",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Pre-tax cost of debt 4.5%, tax rate 21%. After-tax cost of debt (% to one decimal)?",
+      "answer": 3.6,
+      "tolerance": 0.05,
+      "explanation": "Kd·(1−t) = 4.5% · 0.79 = 3.6%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p161",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Pre-tax cost of debt 7.0%, tax rate 21%. After-tax cost of debt (% to one decimal)?",
+      "answer": 5.5,
+      "tolerance": 0.05,
+      "explanation": "Kd·(1−t) = 7.0% · 0.79 = 5.5%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p162",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Pre-tax cost of debt 4.0%, tax rate 21%. After-tax cost of debt (% to one decimal)?",
+      "answer": 3.2,
+      "tolerance": 0.05,
+      "explanation": "Kd·(1−t) = 4.0% · 0.79 = 3.2%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p163",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Pre-tax cost of debt 4.0%, tax rate 21%. After-tax cost of debt (% to one decimal)?",
+      "answer": 3.2,
+      "tolerance": 0.05,
+      "explanation": "Kd·(1−t) = 4.0% · 0.79 = 3.2%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p164",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Pre-tax cost of debt 5.0%, tax rate 25%. After-tax cost of debt (% to one decimal)?",
+      "answer": 3.8,
+      "tolerance": 0.05,
+      "explanation": "Kd·(1−t) = 5.0% · 0.75 = 3.8%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p165",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Pre-tax cost of debt 6.0%, tax rate 21%. After-tax cost of debt (% to one decimal)?",
+      "answer": 4.7,
+      "tolerance": 0.05,
+      "explanation": "Kd·(1−t) = 6.0% · 0.79 = 4.7%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p166",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Pre-tax cost of debt 6.5%, tax rate 25%. After-tax cost of debt (% to one decimal)?",
+      "answer": 4.9,
+      "tolerance": 0.05,
+      "explanation": "Kd·(1−t) = 6.5% · 0.75 = 4.9%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p167",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Pre-tax cost of debt 6.5%, tax rate 21%. After-tax cost of debt (% to one decimal)?",
+      "answer": 5.1,
+      "tolerance": 0.05,
+      "explanation": "Kd·(1−t) = 6.5% · 0.79 = 5.1%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p168",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Pre-tax cost of debt 7.0%, tax rate 21%. After-tax cost of debt (% to one decimal)?",
+      "answer": 5.5,
+      "tolerance": 0.05,
+      "explanation": "Kd·(1−t) = 7.0% · 0.79 = 5.5%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p169",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Pre-tax cost of debt 5.0%, tax rate 20%. After-tax cost of debt (% to one decimal)?",
+      "answer": 4.0,
+      "tolerance": 0.05,
+      "explanation": "Kd·(1−t) = 5.0% · 0.80 = 4.0%.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "%"
+    },
+    {
+      "id": "cf-p170",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Enterprise Value = $1,000; Total Debt = $141; Preferred = $40; Minority Interest = $0; Cash = $33. Compute equity value (whole $).",
+      "answer": 852,
+      "tolerance": 1,
+      "explanation": "Equity = EV − Debt − Preferred − MI + Cash = 1000 − 141 − 40 − 0 + 33 = 852.",
+      "reference": "Rosenbaum & Pearl, Ch. 1",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p171",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Enterprise Value = $1,967; Total Debt = $435; Preferred = $0; Minority Interest = $40; Cash = $147. Compute equity value (whole $).",
+      "answer": 1639,
+      "tolerance": 1,
+      "explanation": "Equity = EV − Debt − Preferred − MI + Cash = 1967 − 435 − 0 − 40 + 147 = 1639.",
+      "reference": "Rosenbaum & Pearl, Ch. 1",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p172",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Enterprise Value = $2,327; Total Debt = $270; Preferred = $40; Minority Interest = $0; Cash = $24. Compute equity value (whole $).",
+      "answer": 2041,
+      "tolerance": 1,
+      "explanation": "Equity = EV − Debt − Preferred − MI + Cash = 2327 − 270 − 40 − 0 + 24 = 2041.",
+      "reference": "Rosenbaum & Pearl, Ch. 1",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p173",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Enterprise Value = $3,826; Total Debt = $777; Preferred = $60; Minority Interest = $40; Cash = $98. Compute equity value (whole $).",
+      "answer": 3047,
+      "tolerance": 1,
+      "explanation": "Equity = EV − Debt − Preferred − MI + Cash = 3826 − 777 − 60 − 40 + 98 = 3047.",
+      "reference": "Rosenbaum & Pearl, Ch. 1",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p174",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Enterprise Value = $4,652; Total Debt = $305; Preferred = $25; Minority Interest = $40; Cash = $123. Compute equity value (whole $).",
+      "answer": 4405,
+      "tolerance": 1,
+      "explanation": "Equity = EV − Debt − Preferred − MI + Cash = 4652 − 305 − 25 − 40 + 123 = 4405.",
+      "reference": "Rosenbaum & Pearl, Ch. 1",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p175",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Enterprise Value = $1,895; Total Debt = $65; Preferred = $0; Minority Interest = $0; Cash = $27. Compute equity value (whole $).",
+      "answer": 1857,
+      "tolerance": 1,
+      "explanation": "Equity = EV − Debt − Preferred − MI + Cash = 1895 − 65 − 0 − 0 + 27 = 1857.",
+      "reference": "Rosenbaum & Pearl, Ch. 1",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p176",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Enterprise Value = $3,811; Total Debt = $687; Preferred = $60; Minority Interest = $10; Cash = $45. Compute equity value (whole $).",
+      "answer": 3099,
+      "tolerance": 1,
+      "explanation": "Equity = EV − Debt − Preferred − MI + Cash = 3811 − 687 − 60 − 10 + 45 = 3099.",
+      "reference": "Rosenbaum & Pearl, Ch. 1",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p177",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Enterprise Value = $2,575; Total Debt = $724; Preferred = $25; Minority Interest = $25; Cash = $13. Compute equity value (whole $).",
+      "answer": 1814,
+      "tolerance": 1,
+      "explanation": "Equity = EV − Debt − Preferred − MI + Cash = 2575 − 724 − 25 − 25 + 13 = 1814.",
+      "reference": "Rosenbaum & Pearl, Ch. 1",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p178",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Enterprise Value = $925; Total Debt = $52; Preferred = $0; Minority Interest = $0; Cash = $20. Compute equity value (whole $).",
+      "answer": 893,
+      "tolerance": 1,
+      "explanation": "Equity = EV − Debt − Preferred − MI + Cash = 925 − 52 − 0 − 0 + 20 = 893.",
+      "reference": "Rosenbaum & Pearl, Ch. 1",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p179",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Enterprise Value = $4,578; Total Debt = $991; Preferred = $40; Minority Interest = $0; Cash = $416. Compute equity value (whole $).",
+      "answer": 3963,
+      "tolerance": 1,
+      "explanation": "Equity = EV − Debt − Preferred − MI + Cash = 4578 − 991 − 40 − 0 + 416 = 3963.",
+      "reference": "Rosenbaum & Pearl, Ch. 1",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p180",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Enterprise Value = $636; Total Debt = $154; Preferred = $25; Minority Interest = $25; Cash = $40. Compute equity value (whole $).",
+      "answer": 472,
+      "tolerance": 1,
+      "explanation": "Equity = EV − Debt − Preferred − MI + Cash = 636 − 154 − 25 − 25 + 40 = 472.",
+      "reference": "Rosenbaum & Pearl, Ch. 1",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p181",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Enterprise Value = $3,420; Total Debt = $811; Preferred = $0; Minority Interest = $0; Cash = $358. Compute equity value (whole $).",
+      "answer": 2967,
+      "tolerance": 1,
+      "explanation": "Equity = EV − Debt − Preferred − MI + Cash = 3420 − 811 − 0 − 0 + 358 = 2967.",
+      "reference": "Rosenbaum & Pearl, Ch. 1",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p182",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Enterprise Value = $4,825; Total Debt = $847; Preferred = $25; Minority Interest = $40; Cash = $391. Compute equity value (whole $).",
+      "answer": 4304,
+      "tolerance": 1,
+      "explanation": "Equity = EV − Debt − Preferred − MI + Cash = 4825 − 847 − 25 − 40 + 391 = 4304.",
+      "reference": "Rosenbaum & Pearl, Ch. 1",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p183",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Enterprise Value = $3,159; Total Debt = $766; Preferred = $0; Minority Interest = $0; Cash = $66. Compute equity value (whole $).",
+      "answer": 2459,
+      "tolerance": 1,
+      "explanation": "Equity = EV − Debt − Preferred − MI + Cash = 3159 − 766 − 0 − 0 + 66 = 2459.",
+      "reference": "Rosenbaum & Pearl, Ch. 1",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p184",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "Enterprise Value = $1,864; Total Debt = $356; Preferred = $0; Minority Interest = $25; Cash = $156. Compute equity value (whole $).",
+      "answer": 1639,
+      "tolerance": 1,
+      "explanation": "Equity = EV − Debt − Preferred − MI + Cash = 1864 − 356 − 0 − 25 + 156 = 1639.",
+      "reference": "Rosenbaum & Pearl, Ch. 1",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p185",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Basic shares = 150m, share price = $32, options = 8m at strike $20. Compute diluted share count under the treasury stock method (millions, one decimal).",
+      "answer": 153.0,
+      "tolerance": 0.2,
+      "explanation": "Proceeds = 8·20 = $160m. Shares repurchased = 160/32 = 5.00m. Net dilution = 8 − 5.00 = 3.00m. Diluted = 150 + 3.00 ≈ 153.0m.",
+      "reference": "Rosenbaum & Pearl, Ch. 1",
+      "unit": "m"
+    },
+    {
+      "id": "cf-p186",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Basic shares = 50m, share price = $16, options = 10m at strike $10. Compute diluted share count under the treasury stock method (millions, one decimal).",
+      "answer": 53.8,
+      "tolerance": 0.2,
+      "explanation": "Proceeds = 10·10 = $100m. Shares repurchased = 100/16 = 6.25m. Net dilution = 10 − 6.25 = 3.75m. Diluted = 50 + 3.75 ≈ 53.8m.",
+      "reference": "Rosenbaum & Pearl, Ch. 1",
+      "unit": "m"
+    },
+    {
+      "id": "cf-p187",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Basic shares = 120m, share price = $23, options = 8m at strike $15. Compute diluted share count under the treasury stock method (millions, one decimal).",
+      "answer": 122.8,
+      "tolerance": 0.2,
+      "explanation": "Proceeds = 8·15 = $120m. Shares repurchased = 120/23 = 5.22m. Net dilution = 8 − 5.22 = 2.78m. Diluted = 120 + 2.78 ≈ 122.8m.",
+      "reference": "Rosenbaum & Pearl, Ch. 1",
+      "unit": "m"
+    },
+    {
+      "id": "cf-p188",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Basic shares = 100m, share price = $24, options = 4m at strike $12. Compute diluted share count under the treasury stock method (millions, one decimal).",
+      "answer": 102.0,
+      "tolerance": 0.2,
+      "explanation": "Proceeds = 4·12 = $48m. Shares repurchased = 48/24 = 2.00m. Net dilution = 4 − 2.00 = 2.00m. Diluted = 100 + 2.00 ≈ 102.0m.",
+      "reference": "Rosenbaum & Pearl, Ch. 1",
+      "unit": "m"
+    },
+    {
+      "id": "cf-p189",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Basic shares = 100m, share price = $18, options = 6m at strike $12. Compute diluted share count under the treasury stock method (millions, one decimal).",
+      "answer": 102.0,
+      "tolerance": 0.2,
+      "explanation": "Proceeds = 6·12 = $72m. Shares repurchased = 72/18 = 4.00m. Net dilution = 6 − 4.00 = 2.00m. Diluted = 100 + 2.00 ≈ 102.0m.",
+      "reference": "Rosenbaum & Pearl, Ch. 1",
+      "unit": "m"
+    },
+    {
+      "id": "cf-p190",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Basic shares = 100m, share price = $21, options = 12m at strike $15. Compute diluted share count under the treasury stock method (millions, one decimal).",
+      "answer": 103.4,
+      "tolerance": 0.2,
+      "explanation": "Proceeds = 12·15 = $180m. Shares repurchased = 180/21 = 8.57m. Net dilution = 12 − 8.57 = 3.43m. Diluted = 100 + 3.43 ≈ 103.4m.",
+      "reference": "Rosenbaum & Pearl, Ch. 1",
+      "unit": "m"
+    },
+    {
+      "id": "cf-p191",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Basic shares = 100m, share price = $20, options = 12m at strike $10. Compute diluted share count under the treasury stock method (millions, one decimal).",
+      "answer": 106.0,
+      "tolerance": 0.2,
+      "explanation": "Proceeds = 12·10 = $120m. Shares repurchased = 120/20 = 6.00m. Net dilution = 12 − 6.00 = 6.00m. Diluted = 100 + 6.00 ≈ 106.0m.",
+      "reference": "Rosenbaum & Pearl, Ch. 1",
+      "unit": "m"
+    },
+    {
+      "id": "cf-p192",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Basic shares = 75m, share price = $22, options = 4m at strike $12. Compute diluted share count under the treasury stock method (millions, one decimal).",
+      "answer": 76.8,
+      "tolerance": 0.2,
+      "explanation": "Proceeds = 4·12 = $48m. Shares repurchased = 48/22 = 2.18m. Net dilution = 4 − 2.18 = 1.82m. Diluted = 75 + 1.82 ≈ 76.8m.",
+      "reference": "Rosenbaum & Pearl, Ch. 1",
+      "unit": "m"
+    },
+    {
+      "id": "cf-p193",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Basic shares = 150m, share price = $26, options = 4m at strike $18. Compute diluted share count under the treasury stock method (millions, one decimal).",
+      "answer": 151.2,
+      "tolerance": 0.2,
+      "explanation": "Proceeds = 4·18 = $72m. Shares repurchased = 72/26 = 2.77m. Net dilution = 4 − 2.77 = 1.23m. Diluted = 150 + 1.23 ≈ 151.2m.",
+      "reference": "Rosenbaum & Pearl, Ch. 1",
+      "unit": "m"
+    },
+    {
+      "id": "cf-p194",
+      "difficulty": "hard",
+      "type": "numeric",
+      "prompt": "Basic shares = 100m, share price = $19, options = 8m at strike $15. Compute diluted share count under the treasury stock method (millions, one decimal).",
+      "answer": 101.7,
+      "tolerance": 0.2,
+      "explanation": "Proceeds = 8·15 = $120m. Shares repurchased = 120/19 = 6.32m. Net dilution = 8 − 6.32 = 1.68m. Diluted = 100 + 1.68 ≈ 101.7m.",
+      "reference": "Rosenbaum & Pearl, Ch. 1",
+      "unit": "m"
+    },
+    {
+      "id": "cf-p195",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Debt outstanding = $1000. Pre-tax cost of debt 4%, tax rate 21%. Annual interest tax shield (whole $)?",
+      "answer": 8.0,
+      "tolerance": 1,
+      "explanation": "Tax shield = D·Kd·t = 1000·0.04·0.21 = $8.40.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p196",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Debt outstanding = $200. Pre-tax cost of debt 4%, tax rate 25%. Annual interest tax shield (whole $)?",
+      "answer": 2.0,
+      "tolerance": 1,
+      "explanation": "Tax shield = D·Kd·t = 200·0.04·0.25 = $2.00.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p197",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Debt outstanding = $200. Pre-tax cost of debt 6%, tax rate 25%. Annual interest tax shield (whole $)?",
+      "answer": 3.0,
+      "tolerance": 1,
+      "explanation": "Tax shield = D·Kd·t = 200·0.06·0.25 = $3.00.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p198",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Debt outstanding = $200. Pre-tax cost of debt 4%, tax rate 20%. Annual interest tax shield (whole $)?",
+      "answer": 2.0,
+      "tolerance": 1,
+      "explanation": "Tax shield = D·Kd·t = 200·0.04·0.20 = $1.60.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p199",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Debt outstanding = $1000. Pre-tax cost of debt 4%, tax rate 25%. Annual interest tax shield (whole $)?",
+      "answer": 10.0,
+      "tolerance": 1,
+      "explanation": "Tax shield = D·Kd·t = 1000·0.04·0.25 = $10.00.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p200",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Debt outstanding = $100. Pre-tax cost of debt 6%, tax rate 20%. Annual interest tax shield (whole $)?",
+      "answer": 1.0,
+      "tolerance": 1,
+      "explanation": "Tax shield = D·Kd·t = 100·0.06·0.20 = $1.20.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p201",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Debt outstanding = $300. Pre-tax cost of debt 5%, tax rate 21%. Annual interest tax shield (whole $)?",
+      "answer": 3.0,
+      "tolerance": 1,
+      "explanation": "Tax shield = D·Kd·t = 300·0.05·0.21 = $3.15.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p202",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Debt outstanding = $300. Pre-tax cost of debt 5%, tax rate 20%. Annual interest tax shield (whole $)?",
+      "answer": 3.0,
+      "tolerance": 1,
+      "explanation": "Tax shield = D·Kd·t = 300·0.05·0.20 = $3.00.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p203",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Debt outstanding = $300. Pre-tax cost of debt 6%, tax rate 21%. Annual interest tax shield (whole $)?",
+      "answer": 4.0,
+      "tolerance": 1,
+      "explanation": "Tax shield = D·Kd·t = 300·0.06·0.21 = $3.78.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p204",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "Debt outstanding = $200. Pre-tax cost of debt 4%, tax rate 21%. Annual interest tax shield (whole $)?",
+      "answer": 2.0,
+      "tolerance": 1,
+      "explanation": "Tax shield = D·Kd·t = 200·0.04·0.21 = $1.68.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p205",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "AR = 132, Inventory = 89, AP = 166, Accrued expenses = 55. Compute operating Net Working Capital (whole $).",
+      "answer": 0,
+      "tolerance": 1,
+      "explanation": "NWC = AR + Inv − AP − Accruals = 132 + 89 − 166 − 55 = 0.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p206",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "AR = 226, Inventory = 187, AP = 185, Accrued expenses = 43. Compute operating Net Working Capital (whole $).",
+      "answer": 185,
+      "tolerance": 1,
+      "explanation": "NWC = AR + Inv − AP − Accruals = 226 + 187 − 185 − 43 = 185.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p207",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "AR = 239, Inventory = 141, AP = 172, Accrued expenses = 69. Compute operating Net Working Capital (whole $).",
+      "answer": 139,
+      "tolerance": 1,
+      "explanation": "NWC = AR + Inv − AP − Accruals = 239 + 141 − 172 − 69 = 139.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p208",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "AR = 203, Inventory = 92, AP = 127, Accrued expenses = 74. Compute operating Net Working Capital (whole $).",
+      "answer": 94,
+      "tolerance": 1,
+      "explanation": "NWC = AR + Inv − AP − Accruals = 203 + 92 − 127 − 74 = 94.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p209",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "AR = 151, Inventory = 87, AP = 93, Accrued expenses = 99. Compute operating Net Working Capital (whole $).",
+      "answer": 46,
+      "tolerance": 1,
+      "explanation": "NWC = AR + Inv − AP − Accruals = 151 + 87 − 93 − 99 = 46.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p210",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "AR = 258, Inventory = 190, AP = 126, Accrued expenses = 56. Compute operating Net Working Capital (whole $).",
+      "answer": 266,
+      "tolerance": 1,
+      "explanation": "NWC = AR + Inv − AP − Accruals = 258 + 190 − 126 − 56 = 266.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p211",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "AR = 279, Inventory = 91, AP = 155, Accrued expenses = 72. Compute operating Net Working Capital (whole $).",
+      "answer": 143,
+      "tolerance": 1,
+      "explanation": "NWC = AR + Inv − AP − Accruals = 279 + 91 − 155 − 72 = 143.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p212",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "AR = 161, Inventory = 103, AP = 88, Accrued expenses = 42. Compute operating Net Working Capital (whole $).",
+      "answer": 134,
+      "tolerance": 1,
+      "explanation": "NWC = AR + Inv − AP − Accruals = 161 + 103 − 88 − 42 = 134.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p213",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "AR = 287, Inventory = 100, AP = 75, Accrued expenses = 35. Compute operating Net Working Capital (whole $).",
+      "answer": 277,
+      "tolerance": 1,
+      "explanation": "NWC = AR + Inv − AP − Accruals = 287 + 100 − 75 − 35 = 277.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p214",
+      "difficulty": "easy",
+      "type": "numeric",
+      "prompt": "AR = 160, Inventory = 63, AP = 86, Accrued expenses = 56. Compute operating Net Working Capital (whole $).",
+      "answer": 81,
+      "tolerance": 1,
+      "explanation": "NWC = AR + Inv − AP − Accruals = 160 + 63 − 86 − 56 = 81.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p215",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "EBIT = $302, D&A = $80, CapEx = $132, ΔNWC = $50, tax rate 25%. Unlevered FCF (whole $)?",
+      "answer": 124.0,
+      "tolerance": 2,
+      "explanation": "UFCF = EBIT·(1−t) + D&A − CapEx − ΔNWC = 302·0.75 + 80 − 132 − (50) = 124.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p216",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "EBIT = $176, D&A = $42, CapEx = $48, ΔNWC = $-20, tax rate 28%. Unlevered FCF (whole $)?",
+      "answer": 141.0,
+      "tolerance": 2,
+      "explanation": "UFCF = EBIT·(1−t) + D&A − CapEx − ΔNWC = 176·0.72 + 42 − 48 − (-20) = 141.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p217",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "EBIT = $460, D&A = $107, CapEx = $37, ΔNWC = $20, tax rate 20%. Unlevered FCF (whole $)?",
+      "answer": 418.0,
+      "tolerance": 2,
+      "explanation": "UFCF = EBIT·(1−t) + D&A − CapEx − ΔNWC = 460·0.80 + 107 − 37 − (20) = 418.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p218",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "EBIT = $521, D&A = $54, CapEx = $134, ΔNWC = $0, tax rate 20%. Unlevered FCF (whole $)?",
+      "answer": 337.0,
+      "tolerance": 2,
+      "explanation": "UFCF = EBIT·(1−t) + D&A − CapEx − ΔNWC = 521·0.80 + 54 − 134 − (0) = 337.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p219",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "EBIT = $183, D&A = $42, CapEx = $54, ΔNWC = $-20, tax rate 25%. Unlevered FCF (whole $)?",
+      "answer": 145.0,
+      "tolerance": 2,
+      "explanation": "UFCF = EBIT·(1−t) + D&A − CapEx − ΔNWC = 183·0.75 + 42 − 54 − (-20) = 145.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p220",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "EBIT = $903, D&A = $104, CapEx = $204, ΔNWC = $-10, tax rate 25%. Unlevered FCF (whole $)?",
+      "answer": 587.0,
+      "tolerance": 2,
+      "explanation": "UFCF = EBIT·(1−t) + D&A − CapEx − ΔNWC = 903·0.75 + 104 − 204 − (-10) = 587.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p221",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "EBIT = $603, D&A = $170, CapEx = $126, ΔNWC = $10, tax rate 20%. Unlevered FCF (whole $)?",
+      "answer": 516.0,
+      "tolerance": 2,
+      "explanation": "UFCF = EBIT·(1−t) + D&A − CapEx − ΔNWC = 603·0.80 + 170 − 126 − (10) = 516.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p222",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "EBIT = $607, D&A = $125, CapEx = $259, ΔNWC = $-20, tax rate 25%. Unlevered FCF (whole $)?",
+      "answer": 341.0,
+      "tolerance": 2,
+      "explanation": "UFCF = EBIT·(1−t) + D&A − CapEx − ΔNWC = 607·0.75 + 125 − 259 − (-20) = 341.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p223",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "EBIT = $1153, D&A = $371, CapEx = $198, ΔNWC = $10, tax rate 21%. Unlevered FCF (whole $)?",
+      "answer": 1074.0,
+      "tolerance": 2,
+      "explanation": "UFCF = EBIT·(1−t) + D&A − CapEx − ΔNWC = 1153·0.79 + 371 − 198 − (10) = 1074.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p224",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "EBIT = $274, D&A = $68, CapEx = $58, ΔNWC = $30, tax rate 25%. Unlevered FCF (whole $)?",
+      "answer": 186.0,
+      "tolerance": 2,
+      "explanation": "UFCF = EBIT·(1−t) + D&A − CapEx − ΔNWC = 274·0.75 + 68 − 58 − (30) = 186.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p225",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "EBIT = $455, D&A = $134, CapEx = $167, ΔNWC = $20, tax rate 21%. Unlevered FCF (whole $)?",
+      "answer": 306.0,
+      "tolerance": 2,
+      "explanation": "UFCF = EBIT·(1−t) + D&A − CapEx − ΔNWC = 455·0.79 + 134 − 167 − (20) = 306.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p226",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "EBIT = $766, D&A = $176, CapEx = $310, ΔNWC = $-10, tax rate 21%. Unlevered FCF (whole $)?",
+      "answer": 481.0,
+      "tolerance": 2,
+      "explanation": "UFCF = EBIT·(1−t) + D&A − CapEx − ΔNWC = 766·0.79 + 176 − 310 − (-10) = 481.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p227",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "EBIT = $846, D&A = $76, CapEx = $132, ΔNWC = $30, tax rate 25%. Unlevered FCF (whole $)?",
+      "answer": 548.0,
+      "tolerance": 2,
+      "explanation": "UFCF = EBIT·(1−t) + D&A − CapEx − ΔNWC = 846·0.75 + 76 − 132 − (30) = 548.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p228",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "EBIT = $848, D&A = $111, CapEx = $354, ΔNWC = $50, tax rate 25%. Unlevered FCF (whole $)?",
+      "answer": 343.0,
+      "tolerance": 2,
+      "explanation": "UFCF = EBIT·(1−t) + D&A − CapEx − ΔNWC = 848·0.75 + 111 − 354 − (50) = 343.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "$"
+    },
+    {
+      "id": "cf-p229",
+      "difficulty": "medium",
+      "type": "numeric",
+      "prompt": "EBIT = $905, D&A = $109, CapEx = $261, ΔNWC = $10, tax rate 21%. Unlevered FCF (whole $)?",
+      "answer": 553.0,
+      "tolerance": 2,
+      "explanation": "UFCF = EBIT·(1−t) + D&A − CapEx − ΔNWC = 905·0.79 + 109 − 261 − (10) = 553.",
+      "reference": "Rosenbaum & Pearl, Ch. 3",
+      "unit": "$"
     }
   ]
 }

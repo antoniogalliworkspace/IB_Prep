@@ -1,5 +1,5 @@
 /* IB Prep — minimal offline cache */
-const CACHE = "ibprep-v1";
+const CACHE = "ibprep-v2";
 const ASSETS = [
   "./",
   "./index.html",
